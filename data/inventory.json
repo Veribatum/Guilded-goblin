@@ -1331,10 +1331,10 @@
   },
   {
     "item": "Linguine",
-    "amount": "Unopened box",
+    "amount": "Not confirmed; chef cannot locate it Nov 28",
     "storage": "Snack/Dry shelf",
-    "priority": "Normal",
-    "notes": "Pasta option",
+    "priority": "Verify",
+    "notes": "Prior inventory claimed unopened box, but chef's current pantry photos do not confirm linguine. Do NOT plan meals assuming it is available.",
     "category": "Pantry",
     "location": "Snack/pasta shelf",
     "staple": false
@@ -3676,5 +3676,45 @@
     "storage": "Refrigerator or freezer (verify)",
     "priority": "Use soon",
     "notes": "Chef confirmed leftovers Nov 28; use with Manwich sloppy joes. Made Nov 26; do not assume frozen."
+  },
+  {
+    "item": "Great Value Thin Spaghetti",
+    "amount": "1 16 oz (1 lb) box shown Nov 28; remaining contents not established",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Chef's current pantry photo. Use in place of linguine for standard pasta meals.",
+    "category": "Pantry",
+    "location": "Pasta shelf",
+    "staple": false
+  },
+  {
+    "item": "Taste of Thai vermicelli rice noodles (angel hair)",
+    "amount": "1 8.8 oz (250 g) package shown Nov 28; remaining amount not established",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Chef's current photo; for cold spicy Thai noodle salads, spring roll bowls, soup.",
+    "category": "Pantry",
+    "location": "Pasta shelf",
+    "staple": false
+  },
+  {
+    "item": "Japanese thin wheat noodles (package in clear canister)",
+    "amount": "Package visible Nov 28; type/quantity not fully legible",
+    "storage": "Pantry",
+    "priority": "Verify",
+    "notes": "Long straight pale dried noodles with Japanese labeling. Confirm exact noodle type if needed; do not assume rice noodles.",
+    "category": "Pantry",
+    "location": "Pasta shelf",
+    "staple": false
+  },
+  {
+    "item": "Dry lasagna noodles in clear canister",
+    "amount": "Several broad wavy noodles visible Nov 28; number unverified",
+    "storage": "Pantry",
+    "priority": "Verify",
+    "notes": "Likely overlaps existing lasagna noodle sheets record; visual stock confirmation only, do not double count.",
+    "category": "Pantry",
+    "location": "Pasta shelf",
+    "staple": false
   }
 ]
