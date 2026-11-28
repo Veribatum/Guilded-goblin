@@ -1831,10 +1831,10 @@
   },
   {
     "item": "Manwich sloppy joe sauce",
-    "amount": "1 can",
+    "amount": "2 cans (chef confirmed 'a couple' for light-cooking week Nov 28)",
     "storage": "Canned goods",
     "priority": "Normal",
-    "notes": "Easy meal",
+    "notes": "Easy meal | Chef confirms at least two cans on hand; reserve for sloppy joes.",
     "category": "Pantry",
     "location": "Canned cabinet",
     "staple": false
@@ -3669,5 +3669,12 @@
     "storage": "Refrigerator",
     "priority": "Use first",
     "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending."
+  },
+  {
+    "item": "Leftover roasted Thanksgiving potato wedges",
+    "amount": "Large amount left over; exact portions unspecified",
+    "storage": "Refrigerator or freezer (verify)",
+    "priority": "Use soon",
+    "notes": "Chef confirmed leftovers Nov 28; use with Manwich sloppy joes. Made Nov 26; do not assume frozen."
   }
 ]
