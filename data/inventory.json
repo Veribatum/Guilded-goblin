@@ -261,10 +261,10 @@
   },
   {
     "item": "Snack cucumbers",
-    "amount": "3",
+    "amount": "0 — chef confirms no usable cucumber on hand Nov 28",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Ami snack/cucumber salad",
+    "priority": "Out / buy",
+    "notes": "Earlier fridge record was stale; do not assume available. Buy 1 cucumber for spicy Thai vermicelli salad.",
     "category": "Fridge",
     "location": "Bottom shelf",
     "staple": true
@@ -401,10 +401,10 @@
   },
   {
     "item": "Full cucumber",
-    "amount": "1",
+    "amount": "0 — chef confirms no usable cucumber on hand Nov 28",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Ami snack/cucumber salad",
+    "priority": "Out / buy",
+    "notes": "Earlier fridge record was stale; do not assume available. Buy 1 cucumber for spicy Thai vermicelli salad.",
     "category": "Fridge",
     "location": "Right crisper",
     "staple": true
@@ -2991,10 +2991,10 @@
   },
   {
     "item": "Chopped salad kits",
-    "amount": "2 kits bought Nov 22: Asian chopped salad and Southwest salad ($2.95 each)",
+    "amount": "Purchased Nov 22; remaining unused kits unconfirmed as of Nov 28",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Fresh lunch-prep kits; prior Nov 15 kits already used and are not included in these two.",
+    "priority": "Verify / buy fresh",
+    "notes": "Do not assume Nov 22 kits are available/fresh for next week's taco salad. Plan to buy one fresh kit.",
     "category": "Fridge",
     "location": "Produce area",
     "staple": false
@@ -3427,10 +3427,10 @@
   },
   {
     "item": "Matchstick carrots",
-    "amount": "1 package Publix matchstick carrots purchased Nov 22 ($2.49)",
+    "amount": "Carrot slices confirmed on hand by chef Nov 28; exact quantity unspecified",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "For Ami's cold lunches and veggie snacks."
+    "priority": "Normal",
+    "notes": "Chef explicitly confirmed carrot slices on hand for Thai noodle salad; no carrots needed on current shopping list."
   },
   {
     "item": "Garlic oil (Asian market)",
