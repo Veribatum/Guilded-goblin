@@ -61,10 +61,10 @@
   },
   {
     "item": "Garden vegetable cream cheese",
-    "amount": "Full",
+    "amount": "1 new Publix Garden Vegetable cream cheese package purchased Nov 29 ($2.29), older stock previously listed full but unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Snack/bagel/sandwich spread",
+    "notes": "Snack/bagel/sandwich spread | Publix Nov 29 receipt; cream cheese for breakfast",
     "category": "Fridge",
     "location": "Top left shelf",
     "staple": false
@@ -3616,9 +3616,9 @@
   },
   {
     "item": "Plain bagels",
-    "amount": "1 package Thomas plain bagels purchased Publix Nov 22 ($5.49); prior 3 bagels on hand possibly separate",
+    "amount": "1 new Thomas plain bagel package purchased Nov 29 ($5.49), older bagels not counted",
     "storage": "Pantry",
-    "notes": "Check older bagels before using new package.",
+    "notes": "Check older bagels before using new package. | Publix Nov 29 receipt; breakfast for user and Rhiannon",
     "priority": "Normal"
   },
   {
@@ -3774,6 +3774,46 @@
     "priority": "Normal",
     "notes": "Sam's Club receipt; Thai vermicelli salad, extras for sides; old stale entries remain 0",
     "category": "Grocery",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Extra-large russet potatoes",
+    "amount": "4.62 lb purchased Nov 29 ($8.27, $1.79/lb)",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Publix Nov 29 receipt; large baked potatoes for broccoli-cheddar soup",
+    "category": "Groceries",
+    "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Publix whole milk",
+    "amount": "1 half-gallon purchased Nov 29 ($2.99)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Thomas onion bagels",
+    "amount": "1 free package purchased Nov 29 ($0, BOGO savings $5.49)",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Publix Nov 29 receipt; second breakfast bagel package",
+    "category": "Groceries",
+    "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Publix shredded sharp cheddar",
+    "amount": "2 packages purchased Nov 29 ($3.19 total, second free); package weight unspecified",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup",
+    "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
   }
