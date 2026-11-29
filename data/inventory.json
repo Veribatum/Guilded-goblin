@@ -1661,10 +1661,10 @@
   },
   {
     "item": "Bagel chips",
-    "amount": "Old inventory count unverified as of Nov 29; do not treat as present",
+    "amount": "0 remaining — chef explicitly confirmed Nov 29",
     "storage": "Snack/Dry shelf",
-    "priority": "Verify",
-    "notes": "Charcuterie/dips | Nov 29 chef confirmed actual charcuterie crackers in photo; do not substitute presumed bagel chips for photographed crackers.",
+    "priority": "Out",
+    "notes": "Charcuterie/dips | Nov 29 chef confirmed actual charcuterie crackers in photo; do not substitute presumed bagel chips for photographed crackers. | Nov 29 direct confirmation: no bagel chips remain. Remove from usable stock and do not suggest them.",
     "category": "Pantry",
     "location": "Snack shelf",
     "staple": false
