@@ -4,7 +4,7 @@
     "amount": "~3/4 jar",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Crunch/grazing",
+    "notes": "Crunch/grazing | Nov 29: pickle strips used for 4 Cuban pinwheel rolls, exact amount not measured.",
     "category": "Fridge",
     "location": "Top right shelf",
     "staple": true
@@ -931,10 +931,10 @@
   },
   {
     "item": "Yellow mustard",
-    "amount": "Full container",
+    "amount": "Partially used; amount not measured",
     "storage": "Refrigerator door",
     "priority": "Normal",
-    "notes": "Major staple; pretzels/popcorn/random",
+    "notes": "Major staple; pretzels/popcorn/random | Nov 29: thin mustard spread for 4 Cuban pinwheel rolls.",
     "category": "Fridge Door",
     "location": "Metal shelf",
     "staple": true
@@ -3455,10 +3455,10 @@
   },
   {
     "item": "Ham lunchmeat",
-    "amount": "Approx. 0.5 lb of original Aldi pack remained after 4 Cuban rolls Nov 22; whether any remains Nov 29 unconfirmed",
+    "amount": "0 left of older Aldi ham package",
     "storage": "Refrigerator",
-    "notes": "Approximately half pound used in four Cuban-style pinwheel rolls Nov 22. | AUDIT Nov 29: About half of 1 lb package used in four Cuban-style pinwheel rolls. NEW Member's Mark Black Forest ham purchased Nov 29 is separate.",
-    "priority": "Historical / verify"
+    "notes": "Approximately half pound used in four Cuban-style pinwheel rolls Nov 22. | AUDIT Nov 29: About half of 1 lb package used in four Cuban-style pinwheel rolls. NEW Member's Mark Black Forest ham purchased Nov 29 is separate. | Nov 29 live prep: Chef used all remaining previous-week Aldi ham in four new Cuban pinwheel rolls; distinct new Member's Mark ham pack remains sealed.",
+    "priority": "Out"
   },
   {
     "item": "Fajita flour tortillas (20 ct)",
@@ -3490,9 +3490,9 @@
   },
   {
     "item": "Baby Swiss slices",
-    "amount": "1 new Member's Mark 2 lb package purchased Nov 29 ($7.94)",
+    "amount": "Approximately 1 lb (half of new 2 lb Member's Mark package) remains",
     "storage": "Refrigerator",
-    "notes": "Four Cuban-style ham/Swiss/pickle/mustard pinwheel rolls consumed entire pack. | Restocked after Nov 22 package was used; Sam's Club receipt | AUDIT Nov 29: The PRIOR Aldi Swiss was fully used in Nov 22 pinwheels; Nov 29 package remains a new unconsumed purchase.",
+    "notes": "Four Cuban-style ham/Swiss/pickle/mustard pinwheel rolls consumed entire pack. | Restocked after Nov 22 package was used; Sam's Club receipt | AUDIT Nov 29: The PRIOR Aldi Swiss was fully used in Nov 22 pinwheels; Nov 29 package remains a new unconsumed purchase. | Nov 29 live prep: Used approx 1 lb of new 2 lb pack for 4 Cuban rolls; 1 lb remains refrigerated.",
     "priority": "Normal"
   },
   {
@@ -3665,10 +3665,10 @@
   },
   {
     "item": "Prepared Cuban-style pinwheel rolls",
-    "amount": "4 rolls assembled Nov 22; not counted as available for new workweek",
+    "amount": "4 fresh rolls made Nov 29, currently chilling; older Nov 22 batch historical",
     "storage": "Refrigerator",
-    "priority": "Historical",
-    "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending. | AUDIT Nov 29: The four rolls were made from Aldi ham, all then-available Swiss, and the last homestyle wrap tortillas; user may have eaten portions. NEW Nov 29 Swiss and wraps are separate."
+    "priority": "Use this week",
+    "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending. | AUDIT Nov 29: The four rolls were made from Aldi ham, all then-available Swiss, and the last homestyle wrap tortillas; user may have eaten portions. NEW Nov 29 Swiss and wraps are separate. | Nov 29 live prep: Made Nov 29 using 4 Mission wraps, all remaining older Aldi ham, approx half 2 lb Member's Mark Baby Swiss, mustard and dill pickles."
   },
   {
     "item": "Leftover roasted Thanksgiving potato wedges",
@@ -3719,10 +3719,10 @@
   },
   {
     "item": "Mission Carb Balance 10-inch wheat flour tortillas",
-    "amount": "1 new 12-count package purchased Nov 29 ($6.98)",
+    "amount": "8 tortillas remain from new 12-count package",
     "storage": "Pantry / refrigerate per package",
     "priority": "Normal",
-    "notes": "Sam's Club receipt Nov 29 2026; work wraps and Cuban pinwheel",
+    "notes": "Sam's Club receipt Nov 29 2026; work wraps and Cuban pinwheel | Nov 29 live prep: 4 tortillas used for four Cuban pinwheel rolls.",
     "category": "Grocery",
     "location": "Pantry / refrigerate per package",
     "staple": false
@@ -3739,10 +3739,10 @@
   },
   {
     "item": "Member's Mark Black Forest sliced ham",
-    "amount": "1 new 1 lb 6 oz pack purchased Nov 29 ($6.97)",
+    "amount": "1 unopened 1 lb 6 oz package remains",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Sam's Club receipt; use for one Cuban pinwheel and later lunches",
+    "notes": "Sam's Club receipt; use for one Cuban pinwheel and later lunches | Nov 29 live prep: New package purchased Nov 29 has NOT been used; old Aldi ham was used in current pinwheels.",
     "category": "Grocery",
     "location": "Refrigerator",
     "staple": false
