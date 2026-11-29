@@ -271,10 +271,10 @@
   },
   {
     "item": "Prepared chopped salad lunches",
-    "amount": "4 assembled lunches (Nov 15), with dressing portioned/supplemented",
+    "amount": "Nov 15 batch no longer current stock",
     "storage": "Refrigerator",
-    "priority": "Use first",
-    "notes": "Four lunches prepared from two kits Nov 15; additional dressing supplied from existing dressings. Shredded Publix chicken two-pack exhausted across wrap/salad meal prep.",
+    "priority": "Historical",
+    "notes": "Four lunches prepared from two kits Nov 15; additional dressing supplied from existing dressings. Shredded Publix chicken two-pack exhausted across wrap/salad meal prep. | AUDIT Nov 29: Four prepared lunches from Nov 15 are not usable as stock for week Nov 29.",
     "category": "Fridge",
     "location": "Bottom shelf",
     "staple": false
@@ -361,10 +361,10 @@
   },
   {
     "item": "Shredded chicken",
-    "amount": "~1 serving",
+    "amount": "Older ~1-serving Nov 15 fridge listing is not dependable for Nov 29",
     "storage": "Refrigerator",
-    "priority": "Use first",
-    "notes": "Salad topping",
+    "priority": "Historical / verify",
+    "notes": "Salad topping | AUDIT Nov 29: Nov 22 cooked Sam's chicken was portioned for four salads; any unused cooked chicken must be verified before planning.",
     "category": "Fridge",
     "location": "Left crisper",
     "staple": false
@@ -411,10 +411,10 @@
   },
   {
     "item": "Avocados",
-    "amount": "3 fresh Hass avocados purchased Nov 22; old remaining stock unverified",
+    "amount": "3 bought Nov 22; 2 used in Nov 22 avocado-tomato-pine nut salads; remainder from this lot approximately 1 before breakfasts",
     "storage": "Produce / refrigerate when ripe",
-    "priority": "Use soon",
-    "notes": "Alias of 'Fresh avocados' purchase, not three additional avocados.",
+    "priority": "Check stock",
+    "notes": "Alias of 'Fresh avocados' purchase, not three additional avocados. | AUDIT Nov 29: The same 3 avocados as 'Fresh avocados' alias. Chef separately confirmed plenty of avocado available on Nov 29; don't treat alias as extra 3.",
     "category": "Fridge",
     "location": "Right crisper",
     "staple": true
@@ -461,10 +461,10 @@
   },
   {
     "item": "Homestyle tortillas",
-    "amount": "0 remaining",
+    "amount": "0 remaining from earlier large wraps",
     "storage": "Refrigerator",
     "priority": "Out",
-    "notes": "Nov 22 four ham-and-Swiss pinwheel rolls consumed last regular flour wraps; spinach wraps remain and 20-count fajita tortillas reserved for pizzas.",
+    "notes": "Nov 22 four ham-and-Swiss pinwheel rolls consumed last regular flour wraps; spinach wraps remain and 20-count fajita tortillas reserved for pizzas. | AUDIT Nov 29: Last regular large wraps used in four Cuban pinwheels Nov 22 (including patch). New Mission wraps Nov 29 separate.",
     "category": "Fridge",
     "location": "Meat/cheese drawer",
     "staple": false
@@ -501,10 +501,10 @@
   },
   {
     "item": "Butter",
-    "amount": "~1.5 sticks remaining (estimate)",
+    "amount": "Used in Nov 26 Stove Top stuffing finish if added; quantity unverified",
     "storage": "Refrigerator",
-    "priority": "Restock soon",
-    "notes": "Used for soup, Elven Butter, and Traveler's Loaf batches",
+    "priority": "Verify",
+    "notes": "Used for soup, Elven Butter, and Traveler's Loaf batches | AUDIT Nov 29: Do not subtract guessed 1–2 tbsp because exact use was not confirmed.",
     "category": "Fridge",
     "location": "Meat/cheese drawer",
     "staple": true
@@ -941,10 +941,10 @@
   },
   {
     "item": "Ginger paste",
-    "amount": "4 oz full squeeze container",
+    "amount": "Nov 22 soups used ginger; remaining amount unverified",
     "storage": "Refrigerator door",
-    "priority": "Normal",
-    "notes": "Asian/ramen/stir fry",
+    "priority": "Opened / verify",
+    "notes": "Asian/ramen/stir fry | AUDIT Nov 29: Ginger paste was used in Tom Kha and possibly broth; older 'full' listing no longer dependable.",
     "category": "Fridge Door",
     "location": "Top right",
     "staple": true
@@ -981,10 +981,10 @@
   },
   {
     "item": "Minced garlic",
-    "amount": "1 tbsp used Nov 14; remainder unconfirmed",
+    "amount": "Used for Thanksgiving potato wedges and Nov 22 soups; jar remainder unmeasured",
     "storage": "Refrigerator door",
-    "priority": "Check stock",
-    "notes": "One container fully used; second jar mostly full | Used in Hobbit stew.",
+    "priority": "Verify",
+    "notes": "One container fully used; second jar mostly full | Used in Hobbit stew. | AUDIT Nov 29: Earlier Nov 14 use recorded, more used in soups and rosemary-garlic wedges.",
     "category": "Fridge Door",
     "location": "Top right",
     "staple": true
@@ -1081,10 +1081,10 @@
   },
   {
     "item": "Chicken potstickers",
-    "amount": "Full bag",
+    "amount": "Frozen bag was available before Nov 22 soup; remaining bag amount unverified",
     "storage": "Freezer",
-    "priority": "Normal",
-    "notes": "Gyoza/dumpling nights | Chef reconfirmed Nov 22: full frozen bag on hand. Keep for another meal; do not buy duplicates.",
+    "priority": "Verify",
+    "notes": "Gyoza/dumpling nights | Chef reconfirmed Nov 22: full frozen bag on hand. Keep for another meal; do not buy duplicates. | AUDIT Nov 29: Wonton soup used *mini wontons* rather than claiming this separate full chicken potsticker bag was used; avoid conflating items.",
     "category": "Freezer",
     "location": "Bottom shelf",
     "staple": true
@@ -1751,10 +1751,10 @@
   },
   {
     "item": "Coconut milk",
-    "amount": "2 unopened Thrive Market organic cans, 13.5 fl oz each, confirmed Nov 22",
+    "amount": "Nov 22 two-can supply used/opened in Tom Kha prep; unopened can count unverified",
     "storage": "Soup/Broth shelf",
-    "priority": "Normal",
-    "notes": "Confirmed from pantry photo; reserved for Tom Kha Gai.",
+    "priority": "Opened / verify",
+    "notes": "Confirmed from pantry photo; reserved for Tom Kha Gai. | AUDIT Nov 29: Four Tom Kha portions were made; coconut milk was used. Exact cans added not documented, so can't declare two unopened cans still available.",
     "category": "Pantry",
     "location": "Soup cabinet",
     "staple": false
@@ -2021,10 +2021,10 @@
   },
   {
     "item": "Extra virgin olive oil",
-    "amount": "1/2 bottle",
+    "amount": "Used for Thanksgiving potato wedges Nov 26, original ~half-bottle estimate now uncertain",
     "storage": "Oil shelf",
-    "priority": "Normal",
-    "notes": "Cooking/dressing",
+    "priority": "Verify",
+    "notes": "Cooking/dressing | AUDIT Nov 29: Roasted wedge trays tossed in olive oil; amount not measured.",
     "category": "Pantry",
     "location": "Oil/vinegar area",
     "staple": true
@@ -2391,10 +2391,10 @@
   },
   {
     "item": "Taco seasoning",
-    "amount": "1 Old El Paso Original 1 oz packet found Nov 22; being used in Mexican pizza beef tonight; 0 remaining afterward",
+    "amount": "0 packets confirmed",
     "storage": "Spice cabinet",
-    "priority": "Restock next run",
-    "notes": "Chef found only one packet, confirmed from photo. Add taco seasoning to next shopping list after current meal.",
+    "priority": "Out",
+    "notes": "Chef found only one packet, confirmed from photo. Add taco seasoning to next shopping list after current meal. | AUDIT Nov 29: The Nov 22 packet was completely used for Mexican pizza beef; previous entry already 0.",
     "category": "Spices",
     "location": "Spice cabinet",
     "staple": false
@@ -2961,20 +2961,20 @@
   },
   {
     "item": "Frozen taco meat / ground beef",
-    "amount": "Several frozen packs visible; 3 x 1 lb organic beef pack plus a separately labeled 3.16 lb pack and one additional unlabeled block; exact total/overlap unverified",
+    "amount": "Several packs were observed Nov 22; ground beef used for 3 Mexican pizza kits and one pizza, exact freezer remainder unverified",
     "storage": "Freezer",
-    "priority": "Normal",
-    "notes": "Nov 22 freezer photos show Member's Mark organic ground beef marked 3 single packages (1 lb each), a separate 3.16 lb beef block, and another block; appears considerably more than earlier verbal 2–3 lb estimate. Inspect pack labels/avoid duplicate counting before exact weigh-out. Reserve ~1 lb for Mexican pizzas.",
+    "priority": "Verify freezer count",
+    "notes": "Nov 22 freezer photos show Member's Mark organic ground beef marked 3 single packages (1 lb each), a separate 3.16 lb beef block, and another block; appears considerably more than earlier verbal 2–3 lb estimate. Inspect pack labels/avoid duplicate counting before exact weigh-out. Reserve ~1 lb for Mexican pizzas. | AUDIT Nov 29: Ground beef browned with ~half a sweet onion and taco seasoning Nov 22. Still some frozen beef indicated; don't automatically deduct an exact pack or treat everything present.",
     "category": "Freezer",
     "location": "Location unconfirmed",
     "staple": false
   },
   {
     "item": "Bibigo mini chicken & vegetable wontons",
-    "amount": "On hand; quantity unconfirmed",
+    "amount": "Nov 22 wonton soup used mini wontons; remaining frozen quantity unverified",
     "storage": "Freezer",
-    "priority": "Normal",
-    "notes": "Confirmed freezer stock",
+    "priority": "Opened / verify",
+    "notes": "Confirmed freezer stock | AUDIT Nov 29: Prepared 4 wonton soup portions, wontons separate from broth; verify bag count. Could overlap Member's Mark mini wonton entry.",
     "category": "Freezer",
     "location": "Location unconfirmed",
     "staple": false
@@ -2991,10 +2991,10 @@
   },
   {
     "item": "Chopped salad kits",
-    "amount": "Purchased Nov 22; remaining unused kits unconfirmed as of Nov 28",
+    "amount": "0 of the two Nov 22 kits remain unprepared",
     "storage": "Refrigerator",
-    "priority": "Verify / buy fresh",
-    "notes": "Do not assume Nov 22 kits are available/fresh for next week's taco salad. Plan to buy one fresh kit.",
+    "priority": "Used",
+    "notes": "Do not assume Nov 22 kits are available/fresh for next week's taco salad. Plan to buy one fresh kit. | AUDIT Nov 29: Both Nov 22 kits (Asian and Southwest) were assembled into four chicken salads. The fresh Nov 29 Member's Mark Southwest kit is a separate purchase.",
     "category": "Fridge",
     "location": "Produce area",
     "staple": false
@@ -3041,10 +3041,10 @@
   },
   {
     "item": "Fresh rosemary",
-    "amount": "2 sprigs used; remainder unconfirmed",
+    "amount": "Used for Thanksgiving rosemary garlic potato wedges Nov 26; any fresh remainder unverified",
     "storage": "Refrigerator",
-    "priority": "Check stock",
-    "notes": "Hobbit stew Nov 14",
+    "priority": "Verify",
+    "notes": "Hobbit stew Nov 14 | AUDIT Nov 29: Previous Nov 14 stew already used 2 sprigs, Thanksgiving roasting used more rosemary.",
     "category": "",
     "location": "",
     "staple": false
@@ -3121,10 +3121,10 @@
   },
   {
     "item": "Fresh onions",
-    "amount": "1.65 lb sweet onions purchased Publix Nov 22 ($2.46)",
+    "amount": "Nov 22 purchase partially used; amount remaining unverified",
     "storage": "Produce",
-    "priority": "Use soon",
-    "notes": "Fresh sweet onions; replaces previous 'out' status.",
+    "priority": "Opened / verify",
+    "notes": "Fresh sweet onions; replaces previous 'out' status. | AUDIT Nov 29: Approximately half a yellow/sweet onion cooked with Mexican pizza meat, plus onion/other aromatics in soup prep; cannot claim 1.65 lb untouched.",
     "category": "Produce",
     "location": "",
     "staple": true
@@ -3294,10 +3294,10 @@
   },
   {
     "item": "Member's Mark mini chicken and vegetable wontons",
-    "amount": "One frozen bag visible, approximately 65 count original package",
+    "amount": "Nov 22 soup used mini wontons; remaining original ~65-count bag unverified",
     "storage": "Freezer",
-    "priority": "Normal",
-    "notes": "Nov 22 photos: Member's Mark mini wontons chicken & vegetable, bag marked about 65 count. May overlap older Bibigo mini wontons entry, verify labels before considering additional bag."
+    "priority": "Opened / verify",
+    "notes": "Nov 22 photos: Member's Mark mini wontons chicken & vegetable, bag marked about 65 count. May overlap older Bibigo mini wontons entry, verify labels before considering additional bag. | AUDIT Nov 29: May be same supply as Bibigo mini wontons—do not double count. Four wonton soup servings assembled."
   },
   {
     "item": "Frozen boneless chicken thighs",
@@ -3322,38 +3322,38 @@
   },
   {
     "item": "Fresh shiitake mushrooms (farmers market)",
-    "amount": "Purchased Nov 21; quantity not specified",
+    "amount": "Purchased Nov 21 and used Nov 22 for soups; fresh remainder unverified",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Fresh farmers-market shiitake for planned Tom Kha Gai soup week of Nov 22. Check freshness."
+    "priority": "Used / verify",
+    "notes": "Fresh farmers-market shiitake for planned Tom Kha Gai soup week of Nov 22. Check freshness. | AUDIT Nov 29: Mushrooms added to Tom Kha and/or wonton soup; don't count original purchase as intact."
   },
   {
     "item": "Tiny Asian mushrooms (farmers market, unidentified)",
-    "amount": "Purchased Nov 21; quantity not specified",
+    "amount": "Used for Nov 22 soup prep; remainder unverified",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Small Asian mushroom variety purchased for soups. Could be enoki, shimeji/beech mushrooms, or another species; do not identify without photo or seller label. Keep refrigerated; use only if identified as edible by a reliable source."
+    "priority": "Used / verify",
+    "notes": "Small Asian mushroom variety purchased for soups. Could be enoki, shimeji/beech mushrooms, or another species; do not identify without photo or seller label. Keep refrigerated; use only if identified as edible by a reliable source. | AUDIT Nov 29: Small mushrooms went into soup prep; do not treat as new stock."
   },
   {
     "item": "Baby bok choy",
-    "amount": "1.08 lb purchased Nov 22 ($4.31)",
+    "amount": "Nov 22 purchase used in wonton soup; remaining fresh amount unverified",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Asian market receipt; for wonton soup. Do not buy again this trip."
+    "priority": "Used / verify",
+    "notes": "Asian market receipt; for wonton soup. Do not buy again this trip. | AUDIT Nov 29: Cooked in 4 wonton soup portions. Do not plan fresh bok choy as if unopened 1.08 lb remains."
   },
   {
     "item": "Fresh lemongrass",
-    "amount": "0.24 lb purchased Nov 22 ($0.95)",
+    "amount": "Nov 22 purchase used in Tom Kha; remainder unverified",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Asian-market fresh lemongrass stalks, seen in store photo; for Tom Kha."
+    "priority": "Used / verify",
+    "notes": "Asian-market fresh lemongrass stalks, seen in store photo; for Tom Kha. | AUDIT Nov 29: Lemongrass added to 4 Tom Kha portions; pieces removed before packing."
   },
   {
     "item": "Fresh galangal",
-    "amount": "8 oz bag frozen sliced purchased Nov 22 ($3.99)",
+    "amount": "8 oz frozen bag opened Nov 22; portion used for Tom Kha",
     "storage": "Freezer",
-    "priority": "Normal",
-    "notes": "Asian Best galanga sliced, bag shown in photo; keep frozen and use ~8–10 slices for Tom Kha."
+    "priority": "Opened / verify",
+    "notes": "Asian Best galanga sliced, bag shown in photo; keep frozen and use ~8–10 slices for Tom Kha. | AUDIT Nov 29: Galangal slices used for Tom Kha and removed before packing. Remaining frozen quantity not measured."
   },
   {
     "item": "Fish sauce",
@@ -3364,10 +3364,10 @@
   },
   {
     "item": "Thai chilies",
-    "amount": "0.68 lb purchased Nov 22 ($6.79)",
+    "amount": "Nov 22 purchase partly used in Tom Kha; remainder unverified",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Asian-market Thai red chili; hot, use cautiously for Tom Kha and freeze surplus if desired."
+    "priority": "Opened / verify",
+    "notes": "Asian-market Thai red chili; hot, use cautiously for Tom Kha and freeze surplus if desired. | AUDIT Nov 29: Fresh chilies used to make Tom Kha spicy; do not assume entire original 0.68 lb remains."
   },
   {
     "item": "Fresh cilantro",
@@ -3434,9 +3434,9 @@
   },
   {
     "item": "Garlic oil (Asian market)",
-    "amount": "1 bottle purchased Nov 22 ($4.49)",
+    "amount": "Nov 22 bottle purchased; use in soups not confirmed, so original purchase remains recorded",
     "storage": "Pantry",
-    "notes": "Garlic oil listed on Asian-market receipt; don't confuse with existing garlic-infused olive oil.",
+    "notes": "Garlic oil listed on Asian-market receipt; don't confuse with existing garlic-infused olive oil. | AUDIT Nov 29: No deduction without confirmed use.",
     "priority": "Normal"
   },
   {
@@ -3455,17 +3455,17 @@
   },
   {
     "item": "Ham lunchmeat",
-    "amount": "About 0.5 lb remaining from original 1 lb Aldi package",
+    "amount": "Approx. 0.5 lb of original Aldi pack remained after 4 Cuban rolls Nov 22; whether any remains Nov 29 unconfirmed",
     "storage": "Refrigerator",
-    "notes": "Approximately half pound used in four Cuban-style pinwheel rolls Nov 22.",
-    "priority": "Normal"
+    "notes": "Approximately half pound used in four Cuban-style pinwheel rolls Nov 22. | AUDIT Nov 29: About half of 1 lb package used in four Cuban-style pinwheel rolls. NEW Member's Mark Black Forest ham purchased Nov 29 is separate.",
+    "priority": "Historical / verify"
   },
   {
     "item": "Fajita flour tortillas (20 ct)",
-    "amount": "1 package of 20 purchased Aldi Nov 22 ($1.85)",
+    "amount": "20-pack opened and partially used Nov 22; remaining quantity not counted",
     "storage": "Pantry / refrigerator per packaging",
-    "notes": "For Mexican pizzas, pan-fry lightly in shallow oil. Distinct from larger homestyle wrap tortillas.",
-    "priority": "Normal"
+    "notes": "For Mexican pizzas, pan-fry lightly in shallow oil. Distinct from larger homestyle wrap tortillas. | AUDIT Nov 29: Fried flour tortilla shells for 3 Mexican pizza kits and one immediate pizza; may have additional unused tortillas. Do not assume all 20 remain.",
+    "priority": "Opened / verify"
   },
   {
     "item": "Salami collection",
@@ -3492,7 +3492,7 @@
     "item": "Baby Swiss slices",
     "amount": "1 new Member's Mark 2 lb package purchased Nov 29 ($7.94)",
     "storage": "Refrigerator",
-    "notes": "Four Cuban-style ham/Swiss/pickle/mustard pinwheel rolls consumed entire pack. | Restocked after Nov 22 package was used; Sam's Club receipt",
+    "notes": "Four Cuban-style ham/Swiss/pickle/mustard pinwheel rolls consumed entire pack. | Restocked after Nov 22 package was used; Sam's Club receipt | AUDIT Nov 29: The PRIOR Aldi Swiss was fully used in Nov 22 pinwheels; Nov 29 package remains a new unconsumed purchase.",
     "priority": "Normal"
   },
   {
@@ -3511,17 +3511,17 @@
   },
   {
     "item": "Petite potatoes",
-    "amount": "1 package petite red potatoes purchased Publix Nov 22 ($5.99)",
+    "amount": "Nov 22 red potato bag partly or fully used for Thanksgiving rosemary/garlic wedges Nov 26; raw remainder unverified",
     "storage": "Pantry / cool dark place",
-    "priority": "Use soon",
-    "notes": "For Ami's steak dinner. Additional baby gold potatoes purchased too."
+    "priority": "Used / verify",
+    "notes": "For Ami's steak dinner. Additional baby gold potatoes purchased too. | AUDIT Nov 29: Thanksgiving wedges prepared and large cooked leftover portion tracked separately."
   },
   {
     "item": "Stove Top stuffing",
-    "amount": "1 box Stove Top Turkey stuffing purchased Publix Nov 22 ($2.00)",
+    "amount": "0 boxes from Nov 22 remain unopened",
     "storage": "Pantry",
-    "priority": "Normal",
-    "notes": "Ami's requested steak/birthday side."
+    "priority": "Used",
+    "notes": "Ami's requested steak/birthday side. | AUDIT Nov 29: The purchased turkey Stove Top was prepared on Thanksgiving Nov 26, then baked to crisp; leftover stuffing portion unconfirmed."
   },
   {
     "item": "Cinnamon sticks",
@@ -3546,24 +3546,24 @@
   },
   {
     "item": "Fresh avocados",
-    "amount": "3 Hass avocados purchased Publix Nov 22 ($2.97)",
+    "amount": "3 bought Nov 22, 2 used in avocado salads; current on-hand confirmed plentiful by chef Nov 29",
     "storage": "Produce / refrigerate when ripe",
-    "priority": "Use soon",
-    "notes": "For Ami's avocado toast and avocado salad."
+    "priority": "Check stock",
+    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias."
   },
   {
     "item": "Olive Garden Italian dressing",
-    "amount": "Reported on hand by Ami; exact bottle volume unknown",
+    "amount": "On hand, at least ~2 tbsp used Nov 22; remaining unmeasured",
     "storage": "Shopping — Publix or Sam's",
-    "priority": "Confirmed on hand",
-    "notes": "For Ami's avocado salad; no need to buy."
+    "priority": "Normal",
+    "notes": "For Ami's avocado salad; no need to buy. | AUDIT Nov 29: Dressing used in three avocado salad portions. No new purchase required unless specifically requested."
   },
   {
     "item": "Pine nuts",
-    "amount": "Reported on hand by Ami; quantity unknown",
+    "amount": "On hand; portion used in 3 avocado salad servings, remainder unmeasured",
     "storage": "Shopping — Publix or Sam's",
-    "priority": "Confirmed on hand",
-    "notes": "For Ami's avocado salad; no need to buy."
+    "priority": "Normal",
+    "notes": "For Ami's avocado salad; no need to buy. | AUDIT Nov 29: Toasted pine nuts added to avocado and tomato salad; not a new purchase."
   },
   {
     "item": "Granulated sugar",
@@ -3581,10 +3581,10 @@
   },
   {
     "item": "Grape tomatoes",
-    "amount": "1 pack purchased Sam's Club Nov 22 ($6.97)",
+    "amount": "Nov 22 pack opened/used in three avocado tomato salads; amount remaining unverified",
     "storage": "Refrigerator",
-    "notes": "Angel Sweet grape tomatoes, use for Ami's avocado salad. No additional cherry tomato purchase needed.",
-    "priority": "Use soon"
+    "notes": "Angel Sweet grape tomatoes, use for Ami's avocado salad. No additional cherry tomato purchase needed. | AUDIT Nov 29: Diced grape tomatoes used for avocado/pine-nut salad with Olive Garden dressing.",
+    "priority": "Opened / verify"
   },
   {
     "item": "Member's Mark Organic Fruit Twists",
@@ -3609,10 +3609,10 @@
   },
   {
     "item": "Baby gold potatoes",
-    "amount": "1 package purchased Publix Nov 22 ($4.99)",
+    "amount": "Nov 22 bag partly or fully used for Thanksgiving rosemary/garlic wedges Nov 26; raw remainder unverified",
     "storage": "Pantry / cool dark place",
-    "notes": "Ami's birthday steak dinner; separate from petite red potatoes.",
-    "priority": "Use soon"
+    "notes": "Ami's birthday steak dinner; separate from petite red potatoes. | AUDIT Nov 29: Thanksgiving potatoes roast 425°F and leftover wedges tracked separately.",
+    "priority": "Used / verify"
   },
   {
     "item": "Plain bagels",
@@ -3623,24 +3623,24 @@
   },
   {
     "item": "Publix shredded 4-cheese Mexican blend",
-    "amount": "1 package purchased Publix Nov 22 ($11.69); package size not clear",
+    "amount": "Nov 22 bag opened/partly used; leftover amount unverified",
     "storage": "Refrigerator",
-    "notes": "For Mexican pizzas; receipt confirmed.",
-    "priority": "Normal"
+    "notes": "For Mexican pizzas; receipt confirmed. | AUDIT Nov 29: Mexican pizza meal prep (3 kits plus one prepared pizza), cheese packed separately. NOT Nov 29 sharp cheddar.",
+    "priority": "Opened / verify"
   },
   {
     "item": "Refried beans",
-    "amount": "2 cans Old El Paso traditional refried beans purchased Publix Nov 22 ($2.29 each)",
+    "amount": "Nov 22 cans opened/used for Mexican pizza kits; unopened can count unverified",
     "storage": "Pantry",
-    "notes": "For Mexican pizzas.",
-    "priority": "Normal"
+    "notes": "For Mexican pizzas. | AUDIT Nov 29: Beans portioned into 3 Mexican pizza meal-prep kits and one pizza; do not assume both original cans unopened.",
+    "priority": "Opened / verify"
   },
   {
     "item": "Red enchilada sauce",
-    "amount": "1 can Old El Paso mild enchilada sauce, 19 oz, purchased Publix Nov 22 ($4.39)",
+    "amount": "19 oz can opened/portioned Nov 22; remaining amount unverified",
     "storage": "Pantry",
-    "notes": "For Mexican pizzas.",
-    "priority": "Normal"
+    "notes": "For Mexican pizzas. | AUDIT Nov 29: Sauce portioned in cups for 3 Mexican pizza kits and one immediate pizza; no longer unopened pantry can.",
+    "priority": "Opened / verify"
   },
   {
     "item": "Fine Himalayan salt",
@@ -3651,31 +3651,31 @@
   },
   {
     "item": "Thai red curry paste",
-    "amount": "1 Thai Kitchen red curry paste purchased Publix Nov 22 ($6.75)",
+    "amount": "Nov 22 purchase opened/used in Tom Kha; remainder unverified",
     "storage": "Pantry",
-    "notes": "For optional Tom Kha Gai enhancement.",
-    "priority": "Normal"
+    "notes": "For optional Tom Kha Gai enhancement. | AUDIT Nov 29: Red curry paste used for Tom Kha; jar likely partly full, not guaranteed unopened.",
+    "priority": "Opened / verify"
   },
   {
     "item": "Swanson chicken stock",
-    "amount": "2 cartons purchased Publix Nov 22 (buy-one-get-one; $3.29 total)",
+    "amount": "0 of 2 Nov 22 cartons remain unopened",
     "storage": "Pantry",
-    "notes": "Plain chicken stock for wonton soup; carton size not on receipt.",
-    "priority": "Normal"
+    "notes": "Plain chicken stock for wonton soup; carton size not on receipt. | AUDIT Nov 29: Both Swanson cartons were used for wonton broth Nov 22. Homemade frozen stock bags are distinct.",
+    "priority": "Used"
   },
   {
     "item": "Prepared Cuban-style pinwheel rolls",
-    "amount": "4 rolls, unsliced, chilling in refrigerator",
+    "amount": "4 rolls assembled Nov 22; not counted as available for new workweek",
     "storage": "Refrigerator",
-    "priority": "Use first",
-    "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending."
+    "priority": "Historical",
+    "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending. | AUDIT Nov 29: The four rolls were made from Aldi ham, all then-available Swiss, and the last homestyle wrap tortillas; user may have eaten portions. NEW Nov 29 Swiss and wraps are separate."
   },
   {
     "item": "Leftover roasted Thanksgiving potato wedges",
-    "amount": "Large amount left over; exact portions unspecified",
+    "amount": "Large cooked amount still left as confirmed Nov 28; exact portions unmeasured",
     "storage": "Refrigerator or freezer (verify)",
-    "priority": "Use soon",
-    "notes": "Chef confirmed leftovers Nov 28; use with Manwich sloppy joes. Made Nov 26; do not assume frozen."
+    "priority": "Use first",
+    "notes": "Chef confirmed leftovers Nov 28; use with Manwich sloppy joes. Made Nov 26; do not assume frozen. | AUDIT Nov 29: Produced Thanksgiving Nov 26 from red/gold potatoes, olive oil, garlic, rosemary and seasoning. No double counting as raw potatoes."
   },
   {
     "item": "Great Value Thin Spaghetti",
