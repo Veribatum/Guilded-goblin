@@ -3471,29 +3471,29 @@
     "item": "Salami collection",
     "amount": "1 package purchased Aldi Nov 22 ($5.99)",
     "storage": "Refrigerator",
-    "notes": "For Ami's charcuterie lunches; previous salami ~6 slices was separate older inventory.",
-    "priority": "Normal"
+    "notes": "For Ami's charcuterie lunches; previous salami ~6 slices was separate older inventory. | Nov 29: Portions from the Aldi three-flavor salami assortment packed into six charcuterie lunches; exact slices/package remainder not counted.",
+    "priority": "Partly used / remaining verify"
   },
   {
     "item": "Smoked Gouda round",
     "amount": "1 Aldi round on hand, quantity remaining unverified",
     "storage": "Refrigerator",
-    "notes": "Confirmed by Chef as the only current charcuterie-style cheese; use for lunch charcuterie.",
-    "priority": "Use soon"
+    "notes": "Confirmed by Chef as the only current charcuterie-style cheese; use for lunch charcuterie. | Nov 29: Cubed into six charcuterie lunches; remainder not measured.",
+    "priority": "Partly used / remaining verify"
   },
   {
     "item": "Prosciutto",
     "amount": "1 package purchased Aldi Nov 22 ($3.59)",
     "storage": "Refrigerator",
-    "notes": "For charcuterie lunches; keep cold.",
-    "priority": "Normal"
+    "notes": "For charcuterie lunches; keep cold. | Nov 29: Portioned into six charcuterie lunches; exact portion and remainder not measured.",
+    "priority": "Partly used / remaining verify"
   },
   {
     "item": "Baby Swiss slices",
-    "amount": "Approximately 1 lb (half of new 2 lb Member's Mark package) remains",
+    "amount": "Less than ~1 lb remains after 4 Cuban rolls plus 6 charcuterie boxes; exact weight unmeasured",
     "storage": "Refrigerator",
-    "notes": "Four Cuban-style ham/Swiss/pickle/mustard pinwheel rolls consumed entire pack. | Restocked after Nov 22 package was used; Sam's Club receipt | AUDIT Nov 29: The PRIOR Aldi Swiss was fully used in Nov 22 pinwheels; Nov 29 package remains a new unconsumed purchase. | Nov 29 live prep: Used approx 1 lb of new 2 lb pack for 4 Cuban rolls; 1 lb remains refrigerated.",
-    "priority": "Normal"
+    "notes": "Four Cuban-style ham/Swiss/pickle/mustard pinwheel rolls consumed entire pack. | Restocked after Nov 22 package was used; Sam's Club receipt | AUDIT Nov 29: The PRIOR Aldi Swiss was fully used in Nov 22 pinwheels; Nov 29 package remains a new unconsumed purchase. | Nov 29 live prep: Used approx 1 lb of new 2 lb pack for 4 Cuban rolls; 1 lb remains refrigerated. | Nov 29: Additional folded Baby Swiss placed into six charcuterie lunches after Cuban rolls; amount remaining is LESS than prior ~1 lb estimate, exact remainder not measured.",
+    "priority": "Partly used / remaining verify"
   },
   {
     "item": "Beefsteak tomatoes",
@@ -3895,6 +3895,16 @@
     "notes": "Chef photo Nov 29, 2026: box labeled Charcuterie Cracker Collection (Club, Toasteds and Town House varieties), clear lidded container with square crackers; chef also confirms winery crackers. Actual crackers for charcuterie; not bagel chips.",
     "category": "Pantry",
     "location": "Cracker storage",
+    "staple": false
+  },
+  {
+    "item": "Charcuterie lunch boxes — Nov 29",
+    "amount": "6 portions assembled; crackers to be packed separately",
+    "storage": "Refrigerator",
+    "priority": "Use this week",
+    "notes": "Chef photo Nov 29: six divided containers with 3 flavors of Aldi salami, prosciutto, cubed smoked Gouda and cheddar, and folded Baby Swiss. Meat and cheese portions not individually weighed. Crackers in separate Ziploc bags once packed.",
+    "category": "Prepared Meals",
+    "location": "Meal prep",
     "staple": false
   }
 ]
