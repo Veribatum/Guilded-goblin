@@ -3632,7 +3632,7 @@
     "item": "Refried beans",
     "amount": "Nov 22 cans opened/used for Mexican pizza kits; unopened can count unverified",
     "storage": "Pantry",
-    "notes": "For Mexican pizzas. | AUDIT Nov 29: Beans portioned into 3 Mexican pizza meal-prep kits and one pizza; do not assume both original cans unopened.",
+    "notes": "For Mexican pizzas. | AUDIT Nov 29: Beans portioned into 3 Mexican pizza meal-prep kits and one pizza; do not assume both original cans unopened. | Nov 29: Chef plans to discard leftover refried beans from Mexican pizza kits; not yet confirmed discarded. Do not use in this week's salads.",
     "priority": "Opened / verify"
   },
   {
@@ -3759,10 +3759,10 @@
   },
   {
     "item": "Member's Mark Southwest chopped salad kit",
-    "amount": "1 new 12 oz kit purchased Nov 29 ($2.94)",
+    "amount": "0 unopened — Nov 29 kit divided between 2 prepared Southwest salads",
     "storage": "Refrigerator",
-    "priority": "Normal",
-    "notes": "Sam's Club receipt; fresh salad for Ami taco crunch lunch",
+    "priority": "Used",
+    "notes": "Sam's Club receipt; fresh salad for Ami taco crunch lunch | Chef photo and Nov 29 confirmation: 1 kit split into 2 black lunch containers; meat, dressing, cheese and crunchy toppings packaged separately.",
     "category": "Grocery",
     "location": "Refrigerator",
     "staple": false
@@ -3869,12 +3869,22 @@
   },
   {
     "item": "Mexican pizza kits — Nov 22",
-    "amount": "3 kits prepared plus 1 Mexican pizza assembled; current remaining kits unverified",
+    "amount": "Mexican pizza kits repurposed Nov 29: taco meat used for 2 Southwest salads, remaining meat available for another kit; exact meat portion not weighed",
     "storage": "Historical cooking record — do not assume still refrigerated",
-    "priority": "Historical / verify",
-    "notes": "Seasoned cooked ground beef and ~half onion, refried beans, lightly fried fajita flour tortillas, enchilada sauce, Mexican blend cheese, optional toppings; all original taco seasoning packet used.",
+    "priority": "Repurposed",
+    "notes": "Seasoned cooked ground beef and ~half onion, refried beans, lightly fried fajita flour tortillas, enchilada sauce, Mexican blend cheese, optional toppings; all original taco seasoning packet used. | Nov 29: chef repurposed remaining seasoned taco meat into 2 Southwest salads, with some meat still left for another 2-salad kit. Leftover refried beans slated for discard. Do not assume any intact kits still available.",
     "category": "Prepared Meals",
     "location": "Historical",
+    "staple": false
+  },
+  {
+    "item": "Southwest taco meat salad lunches — Nov 29",
+    "amount": "2 assembled salads; dressing, cheese, crunchy toppings and taco meat separate",
+    "storage": "Refrigerator",
+    "priority": "Use this week",
+    "notes": "Made from 1 Member's Mark Southwest 12 oz salad kit purchased Nov 29 and leftover cooked taco beef from Nov 22 Mexican pizzas. Reserve remaining taco beef for 1 additional Southwest kit (2 more salads) after purchase; don't count unbought kit.",
+    "category": "Prepared Meals",
+    "location": "Meal prep",
     "staple": false
   }
 ]
