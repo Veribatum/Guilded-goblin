@@ -1081,10 +1081,10 @@
   },
   {
     "item": "Chicken potstickers",
-    "amount": "Frozen bag was available before Nov 22 soup; remaining bag amount unverified",
+    "amount": "1 full bag confirmed Nov 22, not identified as the mini wontons used in soup; Nov 29 count not reconfirmed",
     "storage": "Freezer",
-    "priority": "Verify",
-    "notes": "Gyoza/dumpling nights | Chef reconfirmed Nov 22: full frozen bag on hand. Keep for another meal; do not buy duplicates. | AUDIT Nov 29: Wonton soup used *mini wontons* rather than claiming this separate full chicken potsticker bag was used; avoid conflating items.",
+    "priority": "Normal",
+    "notes": "Gyoza/dumpling nights | Chef reconfirmed Nov 22: full frozen bag on hand. Keep for another meal; do not buy duplicates. | AUDIT Nov 29: Wonton soup used *mini wontons* rather than claiming this separate full chicken potsticker bag was used; avoid conflating items. | Audit correction: no evidence this separate chicken potsticker bag was cooked on Nov 22; preserve prior confirmed count.",
     "category": "Freezer",
     "location": "Bottom shelf",
     "staple": true
@@ -3825,6 +3825,56 @@
     "notes": "Chef confirmed already purchased yesterday, for Manwich sliders.",
     "category": "Bakery",
     "location": "Bread storage",
+    "staple": false
+  },
+  {
+    "item": "Tom Kha Gai — Nov 22 meal prep",
+    "amount": "4 portions prepared Nov 22; current remaining count unverified",
+    "storage": "Historical cooking record — do not assume still refrigerated",
+    "priority": "Historical / verify",
+    "notes": "Chicken from Sam's thawed pack, coconut milk, shiitake/tiny mushrooms, lemongrass, galangal, ginger, lime, red curry paste and Thai chilies; removed lemongrass/galangal before portioning.",
+    "category": "Prepared Meals",
+    "location": "Historical",
+    "staple": false
+  },
+  {
+    "item": "Wonton soup — Nov 22 meal prep",
+    "amount": "4 portions prepared Nov 22; current remaining count unverified",
+    "storage": "Historical cooking record — do not assume still refrigerated",
+    "priority": "Historical / verify",
+    "notes": "Mini wontons cooked separately from broth containing baby bok choy and Asian mushrooms; 2 Swanson stock cartons used, plus ~1 cup water after evaporation.",
+    "category": "Prepared Meals",
+    "location": "Historical",
+    "staple": false
+  },
+  {
+    "item": "Chicken chopped salads — Nov 22 meal prep",
+    "amount": "4 salads assembled Nov 22; current remaining count unverified",
+    "storage": "Historical cooking record — do not assume still refrigerated",
+    "priority": "Historical / verify",
+    "notes": "Two Nov 22 salad kits (Asian + Southwest), Tovala lemon-pepper chicken from thawed Sam's pack, dressing/toppings packaged separately.",
+    "category": "Prepared Meals",
+    "location": "Historical",
+    "staple": false
+  },
+  {
+    "item": "Avocado tomato pine nut salads — Nov 22",
+    "amount": "3 portions assembled Nov 22; current remaining count unverified",
+    "storage": "Historical cooking record — do not assume still refrigerated",
+    "priority": "Historical / verify",
+    "notes": "2 avocados, grape tomatoes, toasted pine nuts, ~2 tbsp Olive Garden Italian dressing.",
+    "category": "Prepared Meals",
+    "location": "Historical",
+    "staple": false
+  },
+  {
+    "item": "Mexican pizza kits — Nov 22",
+    "amount": "3 kits prepared plus 1 Mexican pizza assembled; current remaining kits unverified",
+    "storage": "Historical cooking record — do not assume still refrigerated",
+    "priority": "Historical / verify",
+    "notes": "Seasoned cooked ground beef and ~half onion, refried beans, lightly fried fajita flour tortillas, enchilada sauce, Mexican blend cheese, optional toppings; all original taco seasoning packet used.",
+    "category": "Prepared Meals",
+    "location": "Historical",
     "staple": false
   }
 ]
