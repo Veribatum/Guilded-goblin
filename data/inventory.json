@@ -3816,5 +3816,15 @@
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
+  },
+  {
+    "item": "Hawaiian rolls",
+    "amount": "2 packages purchased at Publix Nov 28, 2026 (BOGO); roll count per package unverified",
+    "storage": "Pantry / bread storage",
+    "priority": "Normal",
+    "notes": "Chef confirmed already purchased yesterday, for Manwich sliders.",
+    "category": "Bakery",
+    "location": "Bread storage",
+    "staple": false
   }
 ]
