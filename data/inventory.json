@@ -2911,10 +2911,10 @@
   },
   {
     "item": "Coca-Cola Original",
-    "amount": "1 new 35-can flat purchased Sam's Club Nov 22 ($18.48), previous cans remaining unknown",
+    "amount": "1 new 35-can flat purchased Nov 29 ($18.48); previous Nov 22 flat distinct, remaining unknown",
     "storage": "Pantry",
     "priority": "Normal",
-    "notes": "Sam's Club Nov 22 new Coke 35-can flat; prior Nov 14 purchase separate.",
+    "notes": "Sam's Club Nov 22 new Coke 35-can flat; prior Nov 14 purchase separate. | Sam's Club receipt Nov 29 2026; do not count two full flats if some consumed",
     "category": "Pantry",
     "location": "Beverage storage",
     "staple": true
@@ -3490,9 +3490,9 @@
   },
   {
     "item": "Baby Swiss slices",
-    "amount": "0 remaining — entire Aldi package used Nov 22",
+    "amount": "1 new Member's Mark 2 lb package purchased Nov 29 ($7.94)",
     "storage": "Refrigerator",
-    "notes": "Four Cuban-style ham/Swiss/pickle/mustard pinwheel rolls consumed entire pack.",
+    "notes": "Four Cuban-style ham/Swiss/pickle/mustard pinwheel rolls consumed entire pack. | Restocked after Nov 22 package was used; Sam's Club receipt",
     "priority": "Normal"
   },
   {
@@ -3595,9 +3595,9 @@
   },
   {
     "item": "Bubly sparkling water variety pack",
-    "amount": "1 case purchased Sam's Club Nov 22 ($9.48)",
+    "amount": "1 new 24-pack of 12 oz cans purchased Nov 29 ($10.48); prior stock unverified",
     "storage": "Pantry",
-    "notes": "Sparkling water replaces LaCroix need.",
+    "notes": "Sparkling water replaces LaCroix need. | Sam's Club receipt Nov 29 2026, Qty 1, $10.48",
     "priority": "Normal"
   },
   {
@@ -3715,6 +3715,66 @@
     "notes": "Likely overlaps existing lasagna noodle sheets record; visual stock confirmation only, do not double count.",
     "category": "Pantry",
     "location": "Pasta shelf",
+    "staple": false
+  },
+  {
+    "item": "Mission Carb Balance 10-inch wheat flour tortillas",
+    "amount": "1 new 12-count package purchased Nov 29 ($6.98)",
+    "storage": "Pantry / refrigerate per package",
+    "priority": "Normal",
+    "notes": "Sam's Club receipt Nov 29 2026; work wraps and Cuban pinwheel",
+    "category": "Grocery",
+    "location": "Pantry / refrigerate per package",
+    "staple": false
+  },
+  {
+    "item": "Member's Mark organic virgin coconut oil",
+    "amount": "1 56 oz jar purchased Nov 29 ($10.98)",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Sam's Club receipt; requested coconut oil",
+    "category": "Grocery",
+    "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Member's Mark Black Forest sliced ham",
+    "amount": "1 new 1 lb 6 oz pack purchased Nov 29 ($6.97)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Sam's Club receipt; use for one Cuban pinwheel and later lunches",
+    "category": "Grocery",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Broccoli florets",
+    "amount": "1 new 2 lb Taylor Farms pack purchased Nov 29 ($3.67)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Sam's Club receipt; broccoli cheddar soup stuffed baked potatoes",
+    "category": "Grocery",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Member's Mark Southwest chopped salad kit",
+    "amount": "1 new 12 oz kit purchased Nov 29 ($2.94)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Sam's Club receipt; fresh salad for Ami taco crunch lunch",
+    "category": "Grocery",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Seedless English cucumbers",
+    "amount": "1 new 3-count pack purchased Nov 29 ($3.97)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Sam's Club receipt; Thai vermicelli salad, extras for sides; old stale entries remain 0",
+    "category": "Grocery",
+    "location": "Refrigerator",
     "staple": false
   }
 ]
