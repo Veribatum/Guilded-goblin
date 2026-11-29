@@ -1661,10 +1661,10 @@
   },
   {
     "item": "Bagel chips",
-    "amount": "3 bags about 3/4 full",
+    "amount": "Old inventory count unverified as of Nov 29; do not treat as present",
     "storage": "Snack/Dry shelf",
-    "priority": "Normal",
-    "notes": "Charcuterie/dips",
+    "priority": "Verify",
+    "notes": "Charcuterie/dips | Nov 29 chef confirmed actual charcuterie crackers in photo; do not substitute presumed bagel chips for photographed crackers.",
     "category": "Pantry",
     "location": "Snack shelf",
     "staple": false
@@ -3885,6 +3885,16 @@
     "notes": "Made from 1 Member's Mark Southwest 12 oz salad kit purchased Nov 29 and leftover cooked taco beef from Nov 22 Mexican pizzas. Reserve remaining taco beef for 1 additional Southwest kit (2 more salads) after purchase; don't count unbought kit.",
     "category": "Prepared Meals",
     "location": "Meal prep",
+    "staple": false
+  },
+  {
+    "item": "Charcuterie cracker collection",
+    "amount": "Large opened multi-variety Town House/Kellogg's cracker collection box; many crackers visibly stored in clear container; winery crackers also on hand, quantities unspecified",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Chef photo Nov 29, 2026: box labeled Charcuterie Cracker Collection (Club, Toasteds and Town House varieties), clear lidded container with square crackers; chef also confirms winery crackers. Actual crackers for charcuterie; not bagel chips.",
+    "category": "Pantry",
+    "location": "Cracker storage",
     "staple": false
   }
 ]
