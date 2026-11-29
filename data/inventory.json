@@ -3184,7 +3184,7 @@
     "amount": "On hand in freezer; exact weight and raw/cooked state unconfirmed",
     "storage": "Freezer",
     "priority": "Check stock",
-    "notes": "Unused portion from bulk Sam's Club chicken bought for prior Hunter's Table; chef cooked roughly half the meat bought. Check original packaging before cooking. | Chef reconfirmed frozen chicken on hand Nov 22; package/raw-cooked status and amount not verified. | Nov 22 photo separately confirms a full raw thighs pack; not necessarily the Hunter's Table leftovers, do not merge automatically.",
+    "notes": "Unused portion from bulk Sam's Club chicken bought for prior Hunter's Table; chef cooked roughly half the meat bought. Check original packaging before cooking. | Chef reconfirmed frozen chicken on hand Nov 22; package/raw-cooked status and amount not verified. | Nov 22 photo separately confirms a full raw thighs pack; not necessarily the Hunter's Table leftovers, do not merge automatically. | Keep distinct from Sam's Nov 22 thighs pack, which is fully used. Availability of this separate Hunter's Table stock remains unverified; do not assume it covers any menu.",
     "category": "Freezer",
     "location": "Unconfirmed",
     "staple": false
@@ -3231,10 +3231,10 @@
   },
   {
     "item": "Member's Mark boneless skinless chicken thighs",
-    "amount": "One large frozen pack, label approximately 6.59 lb",
-    "storage": "Freezer",
-    "priority": "Normal",
-    "notes": "Nov 22 photo: large Member's Mark raw boneless skinless chicken thighs pack, labeled 6.59 lb; raw protein for bulk meal prep."
+    "amount": "0 raw portions remaining from this pack — remaining two thawed portions (~3.5 lb combined) used Nov 22 for Tom Kha and salad chicken",
+    "storage": "Consumed / prepared",
+    "priority": "Out",
+    "notes": "Correction Nov 29: chef thawed all remaining Sam's chicken Nov 22. Approximately 1.5–1.75 lb was assigned to Tom Kha and 1.5–1.75 lb to cooked salad chicken. Do not list the old pack as frozen available stock. Exact cooked leftovers not confirmed."
   },
   {
     "item": "Member's Mark Italian-style beef meatballs",
@@ -3301,10 +3301,10 @@
   },
   {
     "item": "Frozen boneless chicken thighs",
-    "amount": "See Member's Mark 6.59 lb chicken thighs entry",
-    "storage": "Freezer",
-    "priority": "Reference",
-    "notes": "Alias only; do not count extra chicken from the same photo."
+    "amount": "0 — alias of fully thawed/prepared Member's Mark chicken pack",
+    "storage": "Reference",
+    "priority": "Out / alias",
+    "notes": "Alias only; same pack fully thawed and split for Tom Kha and salad chicken Nov 22. Do not count as separate freezer chicken."
   },
   {
     "item": "Special artisan bread for Ami's avocado toast",
