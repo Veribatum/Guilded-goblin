@@ -130,11 +130,11 @@
     "staple": false
   },
   {
-    "item": "Better Than Bouillon",
+    "item": "Better Than Bouillon older fridge jar — contents unverified",
     "amount": "Almost empty jar",
     "storage": "Refrigerator",
-    "priority": "Use first",
-    "notes": "Only replace if needed; unopened pantry jar exists",
+    "priority": "Verify",
+    "notes": "Only replace if needed; unopened pantry jar exists | Dec 2 photo confirms a Better Than Bouillon ROASTED BEEF base jar; chef reserves beef base for Ami's prime rib. Older inventory entries were unlabeled and are NOT evidence of chicken Better Than Bouillon.",
     "category": "Fridge",
     "location": "Top left shelf",
     "staple": false
@@ -1860,11 +1860,11 @@
     "staple": false
   },
   {
-    "item": "Better Than Bouillon",
+    "item": "Better Than Bouillon roasted beef base — reserve",
     "amount": "1 unopened jar",
     "storage": "Canned goods",
-    "priority": "Backup",
-    "notes": "Backup to almost empty fridge jar",
+    "priority": "Reserved",
+    "notes": "Backup to almost empty fridge jar | Dec 2 photo confirms a Better Than Bouillon ROASTED BEEF base jar; chef reserves beef base for Ami's prime rib. Older inventory entries were unlabeled and are NOT evidence of chicken Better Than Bouillon.",
     "category": "Pantry",
     "location": "Canned cabinet",
     "staple": true
@@ -3905,6 +3905,16 @@
     "notes": "Chef photo Nov 29: six divided containers with 3 flavors of Aldi salami, prosciutto, cubed smoked Gouda and cheddar, and folded Baby Swiss. Meat and cheese portions not individually weighed. Crackers in separate Ziploc bags once packed. | Nov 29 photo: olives added in separate lidded condiment cups, keeping brine away from meats and cheeses; crackers still intended separately. | Nov 29 chef confirmed crackers bagged and packed with the boxes.",
     "category": "Prepared Meals",
     "location": "Meal prep",
+    "staple": false
+  },
+  {
+    "item": "Chicken-flavor instant bouillon cubes",
+    "amount": "1 cube reported remaining Dec 2, before final confirmation after current soup use",
+    "storage": "Pantry",
+    "priority": "Low / verify after cooking",
+    "notes": "Yellow-lid chicken-flavor instant bouillon cubes photographed Dec 2. Chef reports one chicken bouillon cube left; dissolving cube(s) for broccoli cheddar soup. Do not assume two cubes available or double-deduct before confirming consumption.",
+    "category": "Pantry",
+    "location": "Bouillon shelf",
     "staple": false
   }
 ]
