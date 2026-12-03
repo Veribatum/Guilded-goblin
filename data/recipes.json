@@ -722,5 +722,55 @@
       "Garnish with extra green onions, soy sauce and chili oil to taste."
     ],
     "notes": "Future idea sent by user from My Healthy Dish social media screenshot Nov 28 2026. Ingredient list and method recovered from @myhealthydish caption indexed at sourceUrl. Recipe caption is ambiguous about amount of water added to baking dish, verify before cooking. Optional tailor chili oil individually for household spice preferences."
+  },
+  {
+    "id": "broccoli-cheddar-soup-stuffed-potatoes",
+    "title": "Broccoli-Cheddar Soup-Stuffed Potatoes",
+    "collection": "Tavern Staples",
+    "emoji": "🥔",
+    "description": "Five giant baked potato shells filled with rich broccoli-cheddar soup, crowned with piped garlic-rosemary mashed potatoes and baked crisp. Developed in the Gilded Goblin kitchen Dec 2, 2026.",
+    "yield": "5 large stuffed potatoes, plus any extra soup",
+    "time": "About 90 minutes plus staging time",
+    "keyIngredients": [
+      "russet potatoes",
+      "broccoli",
+      "sharp cheddar",
+      "milk",
+      "rosemary"
+    ],
+    "ingredients": [
+      "5 extra-large russet potatoes, scrubbed and pierced",
+      "Olive oil and salt to coat potato skins",
+      "SOUP: 4 tbsp butter",
+      "1 medium yellow onion, diced",
+      "1 tbsp jarred minced garlic",
+      "1/4 cup all-purpose flour",
+      "2 cups chicken broth (or chicken bouillon dissolved in 2 cups water)",
+      "3 cups whole milk",
+      "2 lb broccoli florets, chopped",
+      "Sharp cheddar, shredded, about 3½–4 cups or to taste; extra-sharp recommended for future batches",
+      "1/2 tsp garlic powder",
+      "1/4 tsp regular paprika",
+      "1/2 tsp black pepper, then to taste",
+      "About 1 tsp yellow mustard, adjust to taste",
+      "About 1 tsp Worcestershire sauce, adjust to taste",
+      "Salt to taste (add in stages because bouillon and cheese contain salt)",
+      "Optional: a tiny splash of lime juice for brightness",
+      "TOPPING: cooked potato flesh scooped from the five baked potatoes",
+      "Butter, jarred minced garlic, rosemary, salt, and pepper, to taste, for mashed topping"
+    ],
+    "steps": [
+      "Rub pierced russets with olive oil and salt. Bake at 425°F for 60–75 minutes or until a fork slides easily through the center.",
+      "Melt 4 tbsp butter in a large soup pot over medium heat. Cook diced onion 5–6 minutes until soft; add 1 tbsp minced garlic for the final minute.",
+      "Stir in 1/4 cup flour and cook 1–2 minutes. Slowly stir in 2 cups chicken broth followed by 3 cups milk, stirring smooth.",
+      "Bring to a gentle simmer, add all 2 lb chopped broccoli, and cook about 12–15 minutes until tender.",
+      "Lower heat and melt shredded sharp cheddar in handfuls. Season with garlic powder, regular paprika, black pepper, salt, mustard, and Worcestershire, tasting as you go. Aged extra-sharp cheddar gives a tangier result in future batches.",
+      "When ready to assemble, cut a generous opening in each baked potato and scoop the centers into a large Ziploc bag, leaving enough potato flesh around the skin for sturdy shells.",
+      "Add butter, minced garlic, rosemary, salt, and pepper to the bag; mash the potato flesh through the bag until fluffy and pipeable.",
+      "Fill the hollowed potato shells with thick broccoli-cheddar soup.",
+      "Snip a corner from the Ziploc and pipe seasoned mashed potato over each filled shell.",
+      "Return assembled potatoes to the oven at about 425°F for 10–15 minutes, watching for golden crisp peaks; serve hot."
+    ],
+    "notes": "Gilded Goblin kitchen test Dec 2, 2026: soup started bland, improved with multiple additions of sharp cheddar, mustard, Worcestershire, garlic powder, paprika and salt. Exact final seasoning totals were adjusted by taste and are approximate. Five baked potatoes were ready before family returned, so ingredients were staged separately. Final stuffed and browned potato assembly was planned, not confirmed completed. Original user-supplied tavern logo is mandatory for final artwork; do not use AI-recreated logo."
   }
 ]
