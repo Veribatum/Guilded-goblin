@@ -3916,5 +3916,15 @@
     "category": "Pantry",
     "location": "Bouillon shelf",
     "staple": false
+  },
+  {
+    "item": "Leftover broccoli-cheddar soup",
+    "amount": "1 large nearly full square glass container; volume unmeasured",
+    "storage": "Freshly cooked; refrigerate promptly after cooling (Dec 2)",
+    "priority": "Use first",
+    "notes": "Dec 2, 2026: extra soup after filling five large baked russets; rich cheddar/broccoli with mustard, Worcestershire and paprika. Photo confirms large square glass storage container, nearly filled. Use for lunches or freeze portions. Do not count this as additional raw broccoli or cheese.",
+    "category": "Prepared leftovers",
+    "location": "Kitchen; fridge after cooling",
+    "staple": false
   }
 ]
