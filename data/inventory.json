@@ -11,10 +11,10 @@
   },
   {
     "item": "Granny Smith apples",
-    "amount": "Fresh bag/purchase Aldi Nov 22 ($3.49), count unspecified",
+    "amount": "Restock fresh apples",
     "storage": "Refrigerator",
-    "priority": "Normal",
-    "notes": "Chef restocked preferred Granny Smith apples. Previous remainder uncertain.",
+    "priority": "Restock",
+    "notes": "Chef restocked preferred Granny Smith apples. Previous remainder uncertain. | Dec 5 direct chef confirmation: Granny Smith preferred; Cosmic Crisp acceptable alternate. Bananas often spoil; don't buy bananas.",
     "category": "Fridge",
     "location": "Top right shelf",
     "staple": false
@@ -51,30 +51,30 @@
   },
   {
     "item": "Fresh medium salsa",
-    "amount": "Partial container remaining",
+    "amount": "Low; buy fresh salsa",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Used as pico substitute for California Heat tacos",
+    "priority": "Restock",
+    "notes": "Used as pico substitute for California Heat tacos | Dec 5 direct chef confirmation: Ami's preferred fresh salsa running low; distinguish from shelf-stable Pace and salsa cups.",
     "category": "Fridge",
     "location": "Top left shelf",
     "staple": true
   },
   {
     "item": "Garden vegetable cream cheese",
-    "amount": "1 new Publix Garden Vegetable cream cheese package purchased Nov 29 ($2.29), older stock previously listed full but unverified",
+    "amount": "Low / restock cream cheese",
     "storage": "Refrigerator",
-    "priority": "Normal",
-    "notes": "Snack/bagel/sandwich spread | Publix Nov 29 receipt; cream cheese for breakfast",
+    "priority": "Restock",
+    "notes": "Snack/bagel/sandwich spread | Publix Nov 29 receipt; cream cheese for breakfast | Dec 5 direct chef confirmation: Chef requests more cream cheese; flavor/quantity to shop for flexible.",
     "category": "Fridge",
     "location": "Top left shelf",
     "staple": false
   },
   {
     "item": "Chive & onion cream cheese",
-    "amount": "~1/4 full",
+    "amount": "Earlier ~1/4 container; restock cream cheese",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Finish before rebuying",
+    "priority": "Restock",
+    "notes": "Finish before rebuying | Dec 5 direct chef confirmation: Chef requests more cream cheese.",
     "category": "Fridge",
     "location": "Top left shelf",
     "staple": false
@@ -1441,10 +1441,10 @@
   },
   {
     "item": "Annie's cheddar bunnies snack bags",
-    "amount": "12 snack bags",
+    "amount": "Sufficient stock; do not buy",
     "storage": "Snack/Dry shelf",
     "priority": "Normal",
-    "notes": "Staple snack",
+    "notes": "Staple snack | Dec 5 direct chef confirmation: Cheddar Bunnies stocked.",
     "category": "Pantry",
     "location": "Snack/pasta shelf",
     "staple": true
@@ -2831,10 +2831,10 @@
   },
   {
     "item": "Nature Valley Sweet & Salty bars",
-    "amount": "36 ct box",
+    "amount": "Sufficient snack/breakfast bar stock",
     "storage": "Snack cabinet",
     "priority": "Normal",
-    "notes": "Breakfast/snacks",
+    "notes": "Breakfast/snacks | Dec 5 direct chef confirmation: Plenty of cereal bars.",
     "category": "Snacks",
     "location": "Breakfast/snacks",
     "staple": true
@@ -2941,10 +2941,10 @@
   },
   {
     "item": "Archer Original Beef Minis",
-    "amount": "24 sticks",
+    "amount": "Restock needed; previous 24-stick Nov 14 stock not sufficient",
     "storage": "Pantry",
-    "priority": "Normal",
-    "notes": "Sam's Club, purchased 2026-11-14",
+    "priority": "Restock",
+    "notes": "Sam's Club, purchased 2026-11-14 | Dec 5 direct chef confirmation: Little meat sticks everyone likes; add to Sam's shopping list.",
     "category": "Pantry",
     "location": "Snack storage",
     "staple": false
@@ -3071,10 +3071,10 @@
   },
   {
     "item": "Flour",
-    "amount": "Enough for Traveler's Loaf",
+    "amount": "Enough for a homemade bread batch",
     "storage": "Pantry",
     "priority": "Normal",
-    "notes": "Dec 2 broccoli-cheddar stuffed potato dinner: 1/4 cup flour used for soup roux.",
+    "notes": "Dec 2 broccoli-cheddar stuffed potato dinner: 1/4 cup flour used for soup roux. | Dec 5 direct chef confirmation: Chef confirms ingredients for familiar family bread still available.",
     "category": "Pantry",
     "location": "Unconfirmed",
     "staple": false
@@ -3308,17 +3308,17 @@
   },
   {
     "item": "Special artisan bread for Ami's avocado toast",
-    "amount": "1 loaf on hand (exact type unspecified)",
+    "amount": "Some remaining of Ami's special loaf",
     "storage": "Bread storage — verify",
-    "priority": "Use soon",
-    "notes": "Chef confirmed Nov 22 special bread on hand for Ami's daily morning avocado toast this week."
+    "priority": "Use first",
+    "notes": "Chef confirmed Nov 22 special bread on hand for Ami's daily morning avocado toast this week. | Dec 5 direct chef confirmation: Chef confirms bread still on hand for avocado toast."
   },
   {
     "item": "Fresh sprouts",
-    "amount": "Prior sprouts from Nov 22 not reliable; new fresh sprouts needed this week",
+    "amount": "Buy new package of sprouts for Ami's avocado toast",
     "storage": "Refrigerator",
     "priority": "Restock",
-    "notes": "Chef confirmed sprouts for Ami's avocado toast. Check freshness and package date; keep refrigerated. | Dec 5: chef specifically wants new fresh sprouts for Ami avocado toast; earlier Nov 22 stock should not be counted."
+    "notes": "Chef confirmed sprouts for Ami's avocado toast. Check freshness and package date; keep refrigerated. | Dec 5: chef specifically wants new fresh sprouts for Ami avocado toast; earlier Nov 22 stock should not be counted. | Dec 5 direct chef confirmation: Fresh sprouts needed; existing dated stock not to be counted."
   },
   {
     "item": "Fresh shiitake mushrooms (farmers market)",
@@ -3413,17 +3413,17 @@
   },
   {
     "item": "Fruit snacks",
-    "amount": "Covered by new purchase Nov 22",
+    "amount": "Restock Member's Mark fruit twists",
     "storage": "Shopping — Sam's Club / Aldi",
-    "priority": "Covered",
-    "notes": "Purchased Member's Mark Organic Fruit Twists Nov 22; no duplicate fruit snacks needed."
+    "priority": "Restock",
+    "notes": "Purchased Member's Mark Organic Fruit Twists Nov 22; no duplicate fruit snacks needed. | Dec 5 direct chef confirmation: Old Covered label stale; chef requests fresh multipack."
   },
   {
     "item": "Cosmic Crisp apples",
-    "amount": "Alternative to Granny Smith for this week's shopping; not yet bought",
+    "amount": "Alternate to Granny Smith; choose one variety only",
     "storage": "Shopping — Produce",
     "priority": "Alternative",
-    "notes": "Buy only if Granny Smith quality or availability is poor; avoid counting twice."
+    "notes": "Buy only if Granny Smith quality or availability is poor; avoid counting twice. | Dec 5 direct chef confirmation: Preferred apple substitute if good Granny Smith unavailable."
   },
   {
     "item": "Matchstick carrots",
@@ -3490,10 +3490,10 @@
   },
   {
     "item": "Baby Swiss slices",
-    "amount": "Less than ~1 lb remains after 4 Cuban rolls plus 6 charcuterie boxes; exact weight unmeasured",
+    "amount": "Plenty on hand, exact count not measured",
     "storage": "Refrigerator",
-    "notes": "Four Cuban-style ham/Swiss/pickle/mustard pinwheel rolls consumed entire pack. | Restocked after Nov 22 package was used; Sam's Club receipt | AUDIT Nov 29: The PRIOR Aldi Swiss was fully used in Nov 22 pinwheels; Nov 29 package remains a new unconsumed purchase. | Nov 29 live prep: Used approx 1 lb of new 2 lb pack for 4 Cuban rolls; 1 lb remains refrigerated. | Nov 29: Additional folded Baby Swiss placed into six charcuterie lunches after Cuban rolls; amount remaining is LESS than prior ~1 lb estimate, exact remainder not measured.",
-    "priority": "Partly used / remaining verify"
+    "notes": "Four Cuban-style ham/Swiss/pickle/mustard pinwheel rolls consumed entire pack. | Restocked after Nov 22 package was used; Sam's Club receipt | AUDIT Nov 29: The PRIOR Aldi Swiss was fully used in Nov 22 pinwheels; Nov 29 package remains a new unconsumed purchase. | Nov 29 live prep: Used approx 1 lb of new 2 lb pack for 4 Cuban rolls; 1 lb remains refrigerated. | Nov 29: Additional folded Baby Swiss placed into six charcuterie lunches after Cuban rolls; amount remaining is LESS than prior ~1 lb estimate, exact remainder not measured. | Dec 5 direct chef confirmation: Use with ham for future Cuban pinwheels/wraps; do not buy.",
+    "priority": "Normal"
   },
   {
     "item": "Beefsteak tomatoes",
@@ -3546,10 +3546,10 @@
   },
   {
     "item": "Fresh avocados",
-    "amount": "Check at home; Dec 5 chef requests fresh avocados for next week's toast",
+    "amount": "Buy 3–4 avocados for Ami's breakfast toast",
     "storage": "Produce / refrigerate when ripe",
     "priority": "Restock",
-    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias. | Dec 5: purchase avocados for coming week; older Nov 22/29 counts not reliable."
+    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias. | Dec 5: purchase avocados for coming week; older Nov 22/29 counts not reliable. | Dec 5 direct chef confirmation: Chef confirms avocados needed."
   },
   {
     "item": "Olive Garden Italian dressing",
@@ -3588,10 +3588,10 @@
   },
   {
     "item": "Member's Mark Organic Fruit Twists",
-    "amount": "1 multipack purchased Sam's Club Nov 22 ($9.98)",
+    "amount": "0 / restock needed",
     "storage": "Pantry",
-    "notes": "Grab-and-go fruit snacks, fulfills restock.",
-    "priority": "Normal"
+    "notes": "Grab-and-go fruit snacks, fulfills restock. | Dec 5 direct chef confirmation: Fruit Twists from Sam's Club wanted on shopping list; previous Nov 22 pack used up / no longer sufficient.",
+    "priority": "Restock"
   },
   {
     "item": "Bubly sparkling water variety pack",
@@ -3665,10 +3665,10 @@
   },
   {
     "item": "Prepared Cuban-style pinwheel rolls",
-    "amount": "4 fresh rolls made Nov 29, currently chilling; older Nov 22 batch historical",
+    "amount": "Last batch went over well; future wraps/pinwheels may be made as needed",
     "storage": "Refrigerator",
-    "priority": "Use this week",
-    "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending. | AUDIT Nov 29: The four rolls were made from Aldi ham, all then-available Swiss, and the last homestyle wrap tortillas; user may have eaten portions. NEW Nov 29 Swiss and wraps are separate. | Nov 29 live prep: Made Nov 29 using 4 Mission wraps, all remaining older Aldi ham, approx half 2 lb Member's Mark Baby Swiss, mustard and dill pickles."
+    "priority": "Historical",
+    "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending. | AUDIT Nov 29: The four rolls were made from Aldi ham, all then-available Swiss, and the last homestyle wrap tortillas; user may have eaten portions. NEW Nov 29 Swiss and wraps are separate. | Nov 29 live prep: Made Nov 29 using 4 Mission wraps, all remaining older Aldi ham, approx half 2 lb Member's Mark Baby Swiss, mustard and dill pickles. | Dec 5 direct chef confirmation: Chef plans to make new wraps later in week using remaining ham and Baby Swiss; prior Nov 29 batch not assumed still available."
   },
   {
     "item": "Leftover roasted Thanksgiving potato wedges",
@@ -3739,10 +3739,10 @@
   },
   {
     "item": "Member's Mark Black Forest sliced ham",
-    "amount": "1 unopened 1 lb 6 oz package remains",
+    "amount": "~3/4 of container/package remains",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Sam's Club receipt; use for one Cuban pinwheel and later lunches | Nov 29 live prep: New package purchased Nov 29 has NOT been used; old Aldi ham was used in current pinwheels.",
+    "notes": "Sam's Club receipt; use for one Cuban pinwheel and later lunches | Nov 29 live prep: New package purchased Nov 29 has NOT been used; old Aldi ham was used in current pinwheels. | Dec 5 direct chef confirmation: Current Black Forest ham supply for Cuban-style pinwheels and wraps; replaces old unopened status.",
     "category": "Grocery",
     "location": "Refrigerator",
     "staple": false
@@ -3789,10 +3789,10 @@
   },
   {
     "item": "Publix whole milk",
-    "amount": "~1 cup remains from Nov 29 half-gallon",
+    "amount": "Partial container still on hand; no purchase needed",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: 3 cups milk added to soup.",
+    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: 3 cups milk added to soup. | Dec 5 direct chef confirmation: Chef confirms partial whole milk; do not include on list.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -3819,10 +3819,10 @@
   },
   {
     "item": "Hawaiian rolls",
-    "amount": "2 packages purchased at Publix Nov 28, 2026 (BOGO); roll count per package unverified",
+    "amount": "2 packages on hand (purchased Nov 28); reserved for sloppy joes",
     "storage": "Pantry / bread storage",
     "priority": "Normal",
-    "notes": "Chef confirmed already purchased yesterday, for Manwich sliders.",
+    "notes": "Chef confirmed already purchased yesterday, for Manwich sliders. | Dec 5 direct chef confirmation: Two packages already purchased; do NOT put on shopping list.",
     "category": "Bakery",
     "location": "Bread storage",
     "staple": false
@@ -3899,10 +3899,10 @@
   },
   {
     "item": "Charcuterie lunch boxes — Nov 29",
-    "amount": "Chef estimates 3–4 boxes remain as of Dec 5; prepared Nov 29 (6 days ago), do not plan as lunches for coming week",
+    "amount": "3–4 prepared boxes remain, chef plans to use",
     "storage": "Refrigerator",
-    "priority": "Food safety — discard if refrigerated since Nov 29",
-    "notes": "Chef photo Nov 29: six divided containers with 3 flavors of Aldi salami, prosciutto, cubed smoked Gouda and cheddar, and folded Baby Swiss. Meat and cheese portions not individually weighed. Crackers in separate Ziploc bags once packed. | Nov 29 photo: olives added in separate lidded condiment cups, keeping brine away from meats and cheeses; crackers still intended separately. | Nov 29 chef confirmed crackers bagged and packed with the boxes. | Dec 5: chef estimates 3–4 uneaten; prepared 6 days ago with deli meat. Do not schedule as next-week lunches; discard if refrigerated continuously since Nov 29.",
+    "priority": "Use first",
+    "notes": "Chef photo Nov 29: six divided containers with 3 flavors of Aldi salami, prosciutto, cubed smoked Gouda and cheddar, and folded Baby Swiss. Meat and cheese portions not individually weighed. Crackers in separate Ziploc bags once packed. | Nov 29 photo: olives added in separate lidded condiment cups, keeping brine away from meats and cheeses; crackers still intended separately. | Nov 29 chef confirmed crackers bagged and packed with the boxes. | Dec 5: chef estimates 3–4 uneaten; prepared 6 days ago with deli meat. Do not schedule as next-week lunches; discard if refrigerated continuously since Nov 29. | Dec 5 direct chef confirmation: Chef explicitly states boxes are fine; respect available stock assessment. Prepared November 29; no automatic discard.",
     "category": "Prepared Meals",
     "location": "Meal prep",
     "staple": false
@@ -3925,6 +3925,56 @@
     "notes": "Dec 2, 2026: extra soup after filling five large baked russets; rich cheddar/broccoli with mustard, Worcestershire and paprika. Photo confirms large square glass storage container, nearly filled. Use for lunches or freeze portions. Do not count this as additional raw broccoli or cheese. | Dec 5: chef estimates 2–3 more meals; Dec 2 cook date is 3 days ago. Freeze portions now if not eating by Dec 6.",
     "category": "Prepared leftovers",
     "location": "Kitchen; fridge after cooling",
+    "staple": false
+  },
+  {
+    "item": "Coffee",
+    "amount": "Out — buy coffee this trip",
+    "storage": "Pantry",
+    "priority": "Restock",
+    "notes": "Dec 5 chef: Coffee completely out; high priority essential purchase.",
+    "category": "Pantry",
+    "location": "Verify",
+    "staple": false
+  },
+  {
+    "item": "Sealed mushroom ravioli",
+    "amount": "1 sealed package on hand",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 5 chef: Use for optional mushroom ravioli with white sauce this week.",
+    "category": "Fridge",
+    "location": "Verify",
+    "staple": false
+  },
+  {
+    "item": "MadeGood snack balls",
+    "amount": "On hand; sufficient",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 5 chef: Chef confirms plenty remain; do not buy.",
+    "category": "Pantry",
+    "location": "Verify",
+    "staple": false
+  },
+  {
+    "item": "Graham Bunnies snacks",
+    "amount": "On hand; sufficient",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 5 chef: Chef says Graham Bunnies and Cheddar Bunnies sufficiently stocked.",
+    "category": "Pantry",
+    "location": "Verify",
+    "staple": false
+  },
+  {
+    "item": "Fresh apples for lunches/snacks",
+    "amount": "Buy one modest bag Granny Smith OR Cosmic Crisp",
+    "storage": "Shopping list",
+    "priority": "Restock",
+    "notes": "Dec 5 chef: Fresh fruit needed; apples get eaten and keep better than bananas.",
+    "category": "Pantry",
+    "location": "Verify",
     "staple": false
   }
 ]
