@@ -53,8 +53,8 @@
     "item": "Fresh medium salsa",
     "amount": "Low; buy fresh salsa",
     "storage": "Refrigerator",
-    "priority": "Restock",
-    "notes": "Used as pico substitute for California Heat tacos | Dec 5 direct chef confirmation: Ami's preferred fresh salsa running low; distinguish from shelf-stable Pace and salsa cups.",
+    "priority": "Low / defer",
+    "notes": "Used as pico substitute for California Heat tacos | Dec 5 direct chef confirmation: Ami's preferred fresh salsa running low; distinguish from shelf-stable Pace and salsa cups. | Dec 5 chef choosing to SKIP fresh refrigerated salsa this week; purchased jarred organic salsa already recorded.",
     "category": "Fridge",
     "location": "Top left shelf",
     "staple": true
@@ -3929,10 +3929,10 @@
   },
   {
     "item": "Coffee",
-    "amount": "Out — buy coffee this trip",
+    "amount": "Restocked from Sam's Club Dec 5; package quantity unspecified",
     "storage": "Pantry",
-    "priority": "Restock",
-    "notes": "Dec 5 chef: Coffee completely out; high priority essential purchase.",
+    "priority": "Normal",
+    "notes": "Dec 5 chef: Coffee completely out; high priority essential purchase. | Dec 5 chef confirmed: Purchased earlier Dec 5 at Sam's; no longer on shopping list.",
     "category": "Pantry",
     "location": "Verify",
     "staple": false
@@ -3982,7 +3982,7 @@
     "amount": "2 purchased packages (each pictured as 2-pack; likely 4 bowls)",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 5 Sam's receipt: BOWL CHICKEN GUAC, Qty 2, line $13.94. Premade chicken + guacamole bowls; distinct from salad kits.",
+    "notes": "Dec 5 Sam's receipt: BOWL CHICKEN GUAC, Qty 2, line $13.94. Premade chicken + guacamole bowls; distinct from salad kits. | Dec 5 chef confirmed the two purchased packages REPLACE the planned chopped salad kit. No separate chopped salad kit needed.",
     "category": "Fridge",
     "location": "Verify",
     "staple": false
