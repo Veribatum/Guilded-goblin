@@ -3315,10 +3315,10 @@
   },
   {
     "item": "Fresh sprouts",
-    "amount": "On hand; quantity unconfirmed",
+    "amount": "Prior sprouts from Nov 22 not reliable; new fresh sprouts needed this week",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Chef confirmed sprouts for Ami's avocado toast. Check freshness and package date; keep refrigerated."
+    "priority": "Restock",
+    "notes": "Chef confirmed sprouts for Ami's avocado toast. Check freshness and package date; keep refrigerated. | Dec 5: chef specifically wants new fresh sprouts for Ami avocado toast; earlier Nov 22 stock should not be counted."
   },
   {
     "item": "Fresh shiitake mushrooms (farmers market)",
@@ -3546,10 +3546,10 @@
   },
   {
     "item": "Fresh avocados",
-    "amount": "3 bought Nov 22, 2 used in avocado salads; current on-hand confirmed plentiful by chef Nov 29",
+    "amount": "Check at home; Dec 5 chef requests fresh avocados for next week's toast",
     "storage": "Produce / refrigerate when ripe",
-    "priority": "Check stock",
-    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias."
+    "priority": "Restock",
+    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias. | Dec 5: purchase avocados for coming week; older Nov 22/29 counts not reliable."
   },
   {
     "item": "Olive Garden Italian dressing",
@@ -3779,10 +3779,10 @@
   },
   {
     "item": "Extra-large russet potatoes",
-    "amount": "0 remaining from Nov 29 purchase — five baked tonight",
+    "amount": "0 remaining; all 5 baked potatoes eaten by Dec 5",
     "storage": "Pantry",
     "priority": "Normal",
-    "notes": "Publix Nov 29 receipt; large baked potatoes for broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: All 5 extra-large russets baked at 425°F; potatoes reserved to serve with broccoli-cheddar soup.",
+    "notes": "Publix Nov 29 receipt; large baked potatoes for broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: All 5 extra-large russets baked at 425°F; potatoes reserved to serve with broccoli-cheddar soup. | Dec 5: chef explicitly confirms all five stuffed potatoes eaten.",
     "category": "Groceries",
     "location": "Pantry",
     "staple": false
@@ -3879,10 +3879,10 @@
   },
   {
     "item": "Southwest taco meat salad lunches — Nov 29",
-    "amount": "2 assembled salads; dressing, cheese, crunchy toppings and taco meat separate",
+    "amount": "Prepared Nov 29, now 6 days old; discard remaining refrigerated portions",
     "storage": "Refrigerator",
-    "priority": "Use this week",
-    "notes": "Made from 1 Member's Mark Southwest 12 oz salad kit purchased Nov 29 and leftover cooked taco beef from Nov 22 Mexican pizzas. Reserve remaining taco beef for 1 additional Southwest kit (2 more salads) after purchase; don't count unbought kit.",
+    "priority": "Discard / not usable",
+    "notes": "Made from 1 Member's Mark Southwest 12 oz salad kit purchased Nov 29 and leftover cooked taco beef from Nov 22 Mexican pizzas. Reserve remaining taco beef for 1 additional Southwest kit (2 more salads) after purchase; don't count unbought kit. | Dec 5: chef says cooked taco meat is too old and needs discarded; these salads contained Nov 22 taco beef. Treat any leftovers as unusable.",
     "category": "Prepared Meals",
     "location": "Meal prep",
     "staple": false
@@ -3899,10 +3899,10 @@
   },
   {
     "item": "Charcuterie lunch boxes — Nov 29",
-    "amount": "6 prepared lunches, crackers packed separately and included",
+    "amount": "Chef estimates 3–4 boxes remain as of Dec 5; prepared Nov 29 (6 days ago), do not plan as lunches for coming week",
     "storage": "Refrigerator",
-    "priority": "Use this week",
-    "notes": "Chef photo Nov 29: six divided containers with 3 flavors of Aldi salami, prosciutto, cubed smoked Gouda and cheddar, and folded Baby Swiss. Meat and cheese portions not individually weighed. Crackers in separate Ziploc bags once packed. | Nov 29 photo: olives added in separate lidded condiment cups, keeping brine away from meats and cheeses; crackers still intended separately. | Nov 29 chef confirmed crackers bagged and packed with the boxes.",
+    "priority": "Food safety — discard if refrigerated since Nov 29",
+    "notes": "Chef photo Nov 29: six divided containers with 3 flavors of Aldi salami, prosciutto, cubed smoked Gouda and cheddar, and folded Baby Swiss. Meat and cheese portions not individually weighed. Crackers in separate Ziploc bags once packed. | Nov 29 photo: olives added in separate lidded condiment cups, keeping brine away from meats and cheeses; crackers still intended separately. | Nov 29 chef confirmed crackers bagged and packed with the boxes. | Dec 5: chef estimates 3–4 uneaten; prepared 6 days ago with deli meat. Do not schedule as next-week lunches; discard if refrigerated continuously since Nov 29.",
     "category": "Prepared Meals",
     "location": "Meal prep",
     "staple": false
@@ -3919,10 +3919,10 @@
   },
   {
     "item": "Leftover broccoli-cheddar soup",
-    "amount": "1 large nearly full square glass container; volume unmeasured",
+    "amount": "Chef estimates 2–3 meals remaining Dec 5 in large glass container",
     "storage": "Freshly cooked; refrigerate promptly after cooling (Dec 2)",
-    "priority": "Use first",
-    "notes": "Dec 2, 2026: extra soup after filling five large baked russets; rich cheddar/broccoli with mustard, Worcestershire and paprika. Photo confirms large square glass storage container, nearly filled. Use for lunches or freeze portions. Do not count this as additional raw broccoli or cheese.",
+    "priority": "Use now or freeze today",
+    "notes": "Dec 2, 2026: extra soup after filling five large baked russets; rich cheddar/broccoli with mustard, Worcestershire and paprika. Photo confirms large square glass storage container, nearly filled. Use for lunches or freeze portions. Do not count this as additional raw broccoli or cheese. | Dec 5: chef estimates 2–3 more meals; Dec 2 cook date is 3 days ago. Freeze portions now if not eating by Dec 6.",
     "category": "Prepared leftovers",
     "location": "Kitchen; fridge after cooling",
     "staple": false
