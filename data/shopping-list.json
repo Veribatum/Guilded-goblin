@@ -1,0 +1,105 @@
+{
+  "weekOf": "2026-12-05",
+  "status": "planned",
+  "budgetGoal": "Small restock; avoid overbuying",
+  "items": [
+    {
+      "item": "Coffee",
+      "quantity": "1 regular supply",
+      "store": "Preferred store",
+      "priority": "Must buy",
+      "checked": false
+    },
+    {
+      "item": "Rotisserie chicken",
+      "quantity": "1",
+      "store": "Sam's Club",
+      "priority": "Must buy",
+      "checked": false,
+      "notes": "2 salads plus 3–4 buffalo wraps"
+    },
+    {
+      "item": "Chopped salad kit",
+      "quantity": "1",
+      "store": "Sam's Club or Aldi",
+      "priority": "Must buy",
+      "checked": false,
+      "notes": "Make exactly 2 lunches"
+    },
+    {
+      "item": "Avocados",
+      "quantity": "3–4",
+      "store": "Aldi or Publix",
+      "priority": "Must buy",
+      "checked": false
+    },
+    {
+      "item": "Fresh sprouts",
+      "quantity": "1 package",
+      "store": "Publix",
+      "priority": "Must buy",
+      "checked": false,
+      "notes": "Ami avocado toast"
+    },
+    {
+      "item": "Granny Smith or Cosmic Crisp apples",
+      "quantity": "1 modest bag",
+      "store": "Aldi or Sam's Club",
+      "priority": "Must buy",
+      "checked": false,
+      "notes": "Choose one type, no bananas"
+    },
+    {
+      "item": "Member's Mark Organic Fruit Twists",
+      "quantity": "1 multipack",
+      "store": "Sam's Club",
+      "priority": "Must buy",
+      "checked": false
+    },
+    {
+      "item": "Archer Original Beef Minis / little meat sticks",
+      "quantity": "1 pack",
+      "store": "Sam's Club",
+      "priority": "Must buy",
+      "checked": false
+    },
+    {
+      "item": "Fresh refrigerated salsa",
+      "quantity": "1 container",
+      "store": "Preferred store",
+      "priority": "Must buy",
+      "checked": false,
+      "notes": "Ami favorite; not jarred Pace"
+    },
+    {
+      "item": "Cream cheese",
+      "quantity": "1 container",
+      "store": "Aldi or Publix",
+      "priority": "Must buy",
+      "checked": false
+    },
+    {
+      "item": "Pretzel thins or one other small dry snack",
+      "quantity": "1 small bag, if appealing",
+      "store": "Aldi",
+      "priority": "Optional",
+      "checked": false
+    }
+  ],
+  "doNotBuy": [
+    "Hawaiian rolls (2 packs already at home)",
+    "Ground beef and Manwich already on hand",
+    "Baby Swiss and Black Forest ham",
+    "Milk, juice, Graham Bunnies, Cheddar Bunnies, MadeGood balls, cereal bars",
+    "Bananas"
+  ],
+  "mealPlan": [
+    "Sloppy joes on Hawaiian rolls",
+    "Leftover broccoli cheddar soup (2–3 meals)",
+    "2 chicken chopped salads",
+    "3–4 buffalo chicken wraps",
+    "Charcuterie boxes already on hand",
+    "Sealed mushroom ravioli in white sauce, optional",
+    "Cuban pinwheels / homemade family bread as needed"
+  ]
+}
