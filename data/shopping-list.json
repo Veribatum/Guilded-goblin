@@ -15,8 +15,8 @@
       "quantity": "1",
       "store": "Sam's Club",
       "priority": "Must buy",
-      "checked": false,
-      "notes": "2 salads plus 3–4 buffalo wraps"
+      "checked": true,
+      "notes": "2 salads plus 3–4 buffalo wraps | Purchased Sam's Dec 5"
     },
     {
       "item": "Chopped salad kit",
@@ -31,7 +31,8 @@
       "quantity": "3–4",
       "store": "Aldi or Publix",
       "priority": "Must buy",
-      "checked": false
+      "checked": true,
+      "notes": "Purchased Sam's Dec 5"
     },
     {
       "item": "Fresh sprouts",
@@ -46,22 +47,24 @@
       "quantity": "1 modest bag",
       "store": "Aldi or Sam's Club",
       "priority": "Must buy",
-      "checked": false,
-      "notes": "Choose one type, no bananas"
+      "checked": true,
+      "notes": "Choose one type, no bananas | Purchased Sam's Dec 5 (Honeycrisp instead)"
     },
     {
       "item": "Member's Mark Organic Fruit Twists",
       "quantity": "1 multipack",
       "store": "Sam's Club",
       "priority": "Must buy",
-      "checked": false
+      "checked": true,
+      "notes": "Purchased Sam's Dec 5"
     },
     {
       "item": "Archer Original Beef Minis / little meat sticks",
       "quantity": "1 pack",
       "store": "Sam's Club",
       "priority": "Must buy",
-      "checked": false
+      "checked": true,
+      "notes": "Purchased Sam's Dec 5"
     },
     {
       "item": "Fresh refrigerated salsa",
@@ -69,21 +72,23 @@
       "store": "Preferred store",
       "priority": "Must buy",
       "checked": false,
-      "notes": "Ami favorite; not jarred Pace"
+      "notes": "Ami favorite; not jarred Pace | Sam's Dec 5 bought organic shelf-stable salsa 2-jar pack; fresh refrigerated salsa still not confirmed"
     },
     {
       "item": "Cream cheese",
       "quantity": "1 container",
       "store": "Aldi or Publix",
       "priority": "Must buy",
-      "checked": false
+      "checked": true,
+      "notes": "Purchased Sam's Dec 5"
     },
     {
       "item": "Pretzel thins or one other small dry snack",
       "quantity": "1 small bag, if appealing",
       "store": "Aldi",
       "priority": "Optional",
-      "checked": false
+      "checked": true,
+      "notes": "Purchased Sam's Dec 5 (Pringles variety pack instead)"
     }
   ],
   "doNotBuy": [
@@ -101,5 +106,62 @@
     "Charcuterie boxes already on hand",
     "Sealed mushroom ravioli in white sauce, optional",
     "Cuban pinwheels / homemade family bread as needed"
+  ],
+  "purchases": [
+    {
+      "store": "Panama City Sam's Club",
+      "date": "2026-12-05",
+      "total": 87.98,
+      "discounts": 1,
+      "receiptLineItems": 9,
+      "totalUnits": 10,
+      "items": [
+        {
+          "name": "Bonduelle Bistro Chicken Guac",
+          "qty": 2,
+          "total": 13.94
+        },
+        {
+          "name": "Member's Mark Organic Salsa",
+          "qty": 1,
+          "total": 7.48
+        },
+        {
+          "name": "Pringles Variety Pack",
+          "qty": 1,
+          "total": 14.98
+        },
+        {
+          "name": "Member's Mark Organic Fruit Twists",
+          "qty": 1,
+          "total": 9.98
+        },
+        {
+          "name": "Rotisserie chicken",
+          "qty": 1,
+          "total": 4.98
+        },
+        {
+          "name": "Archer Mini Beef Sticks",
+          "qty": 1,
+          "total": 15.42
+        },
+        {
+          "name": "Honeycrisp apples",
+          "qty": 1,
+          "total": 8.96
+        },
+        {
+          "name": "Philadelphia cream cheese 4-pack",
+          "qty": 1,
+          "total": 6.36
+        },
+        {
+          "name": "Avocados 5-count",
+          "qty": 1,
+          "total": 4.65
+        }
+      ]
+    }
   ]
 }
