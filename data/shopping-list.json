@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-05",
-  "status": "planned",
+  "status": "Shopping completed per chef Dec 5; Bonduelle bowls replace chopped salad kit; coffee purchased separately; fresh salsa skipped",
   "budgetGoal": "Small restock; avoid overbuying",
   "items": [
     {
@@ -8,7 +8,8 @@
       "quantity": "1 regular supply",
       "store": "Preferred store",
       "priority": "Must buy",
-      "checked": false
+      "checked": true,
+      "notes": "Purchased separately at Sam's Club Dec 5 (price/quantity not supplied)"
     },
     {
       "item": "Rotisserie chicken",
@@ -23,8 +24,8 @@
       "quantity": "1",
       "store": "Sam's Club or Aldi",
       "priority": "Must buy",
-      "checked": false,
-      "notes": "Make exactly 2 lunches"
+      "checked": true,
+      "notes": "Covered by 2 Bonduelle chicken-guac bowl packages from Sam's; replaces chopped salad kit, no additional purchase."
     },
     {
       "item": "Avocados",
@@ -38,9 +39,9 @@
       "item": "Fresh sprouts",
       "quantity": "1 package",
       "store": "Publix",
-      "priority": "Must buy",
+      "priority": "Skipped / not purchased",
       "checked": false,
-      "notes": "Ami avocado toast"
+      "notes": "Not shown in receipts; chef confirmed shopping is complete, no further purchases planned."
     },
     {
       "item": "Granny Smith or Cosmic Crisp apples",
@@ -70,9 +71,9 @@
       "item": "Fresh refrigerated salsa",
       "quantity": "1 container",
       "store": "Preferred store",
-      "priority": "Must buy",
+      "priority": "Skipped",
       "checked": false,
-      "notes": "Ami favorite; not jarred Pace | Sam's Dec 5 bought organic shelf-stable salsa 2-jar pack; fresh refrigerated salsa still not confirmed"
+      "notes": "Chef explicitly skipping fresh salsa this week; organic jarred salsa purchased."
     },
     {
       "item": "Cream cheese",
@@ -101,7 +102,7 @@
   "mealPlan": [
     "Sloppy joes on Hawaiian rolls",
     "Leftover broccoli cheddar soup (2–3 meals)",
-    "2 chicken chopped salads",
+    "Bonduelle ready-made chicken-guacamole bowls — salad replacement; use rotisserie chicken for modest buffalo wraps",
     "3–4 buffalo chicken wraps",
     "Charcuterie boxes already on hand",
     "Sealed mushroom ravioli in white sauce, optional",
@@ -162,6 +163,19 @@
           "total": 4.65
         }
       ]
+    },
+    {
+      "store": "Sam's Club (separate purchase)",
+      "date": "2026-12-05",
+      "total": null,
+      "items": [
+        {
+          "name": "Coffee",
+          "qty": null,
+          "total": null
+        }
+      ],
+      "notes": "Confirmed by chef; receipt not provided; do not include in $87.98 receipt."
     }
   ]
 }
