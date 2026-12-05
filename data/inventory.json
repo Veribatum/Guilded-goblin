@@ -411,10 +411,10 @@
   },
   {
     "item": "Avocados",
-    "amount": "3 bought Nov 22; 2 used in Nov 22 avocado-tomato-pine nut salads; remainder from this lot approximately 1 before breakfasts",
+    "amount": "Alias only; Dec 5 new 5-count recorded under Fresh avocados",
     "storage": "Produce / refrigerate when ripe",
-    "priority": "Check stock",
-    "notes": "Alias of 'Fresh avocados' purchase, not three additional avocados. | AUDIT Nov 29: The same 3 avocados as 'Fresh avocados' alias. Chef separately confirmed plenty of avocado available on Nov 29; don't treat alias as extra 3.",
+    "priority": "Alias / do not double count",
+    "notes": "Alias of 'Fresh avocados' purchase, not three additional avocados. | AUDIT Nov 29: The same 3 avocados as 'Fresh avocados' alias. Chef separately confirmed plenty of avocado available on Nov 29; don't treat alias as extra 3. | Dec 5: do not count separate from Fresh avocados row.",
     "category": "Fridge",
     "location": "Right crisper",
     "staple": true
@@ -2941,10 +2941,10 @@
   },
   {
     "item": "Archer Original Beef Minis",
-    "amount": "Restock needed; previous 24-stick Nov 14 stock not sufficient",
+    "amount": "1 new package purchased Dec 5 (count on bag not verified)",
     "storage": "Pantry",
-    "priority": "Restock",
-    "notes": "Sam's Club, purchased 2026-11-14 | Dec 5 direct chef confirmation: Little meat sticks everyone likes; add to Sam's shopping list.",
+    "priority": "Normal",
+    "notes": "Sam's Club, purchased 2026-11-14 | Dec 5 direct chef confirmation: Little meat sticks everyone likes; add to Sam's shopping list. | Dec 5 Sam's receipt: CA MINI BEEF STICKS, Qty 1, $15.42. Restock; older remaining count not independently confirmed.",
     "category": "Pantry",
     "location": "Snack storage",
     "staple": false
@@ -3546,10 +3546,10 @@
   },
   {
     "item": "Fresh avocados",
-    "amount": "Buy 3–4 avocados for Ami's breakfast toast",
+    "amount": "5 avocados purchased Dec 5; previous remainder unverified",
     "storage": "Produce / refrigerate when ripe",
-    "priority": "Restock",
-    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias. | Dec 5: purchase avocados for coming week; older Nov 22/29 counts not reliable. | Dec 5 direct chef confirmation: Chef confirms avocados needed."
+    "priority": "Normal",
+    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias. | Dec 5: purchase avocados for coming week; older Nov 22/29 counts not reliable. | Dec 5 direct chef confirmation: Chef confirms avocados needed. | Dec 5 Sam's receipt: AVOCADO - 5CT, Qty 1, $4.65. Do not count the old 'Avocados' alias as additional fresh stock."
   },
   {
     "item": "Olive Garden Italian dressing",
@@ -3588,10 +3588,10 @@
   },
   {
     "item": "Member's Mark Organic Fruit Twists",
-    "amount": "0 / restock needed",
+    "amount": "1 new multipack purchased Dec 5",
     "storage": "Pantry",
-    "notes": "Grab-and-go fruit snacks, fulfills restock. | Dec 5 direct chef confirmation: Fruit Twists from Sam's Club wanted on shopping list; previous Nov 22 pack used up / no longer sufficient.",
-    "priority": "Restock"
+    "notes": "Grab-and-go fruit snacks, fulfills restock. | Dec 5 direct chef confirmation: Fruit Twists from Sam's Club wanted on shopping list; previous Nov 22 pack used up / no longer sufficient. | Dec 5 Sam's receipt: MM ORGANIC TWIST, Qty 1, $9.98.",
+    "priority": "Normal"
   },
   {
     "item": "Bubly sparkling water variety pack",
@@ -3969,11 +3969,71 @@
   },
   {
     "item": "Fresh apples for lunches/snacks",
-    "amount": "Buy one modest bag Granny Smith OR Cosmic Crisp",
+    "amount": "Covered — 1 bag Honeycrisp apples purchased Dec 5",
     "storage": "Shopping list",
-    "priority": "Restock",
-    "notes": "Dec 5 chef: Fresh fruit needed; apples get eaten and keep better than bananas.",
+    "priority": "Purchased",
+    "notes": "Dec 5 chef: Fresh fruit needed; apples get eaten and keep better than bananas. | Dec 5 Honeycrisp bag replaces intended Granny Smith/Cosmic Crisp purchase.",
     "category": "Pantry",
+    "location": "Verify",
+    "staple": false
+  },
+  {
+    "item": "Bonduelle Bistro Chicken Guac bowls",
+    "amount": "2 purchased packages (each pictured as 2-pack; likely 4 bowls)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 5 Sam's receipt: BOWL CHICKEN GUAC, Qty 2, line $13.94. Premade chicken + guacamole bowls; distinct from salad kits.",
+    "category": "Fridge",
+    "location": "Verify",
+    "staple": false
+  },
+  {
+    "item": "Member's Mark organic salsa",
+    "amount": "1 multipack (two jars pictured)",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 5 Sam's receipt: MM ORG SALSA, Qty 1, $7.48. Jarred organic salsa; does not automatically replace Ami's requested fresh refrigerated salsa.",
+    "category": "Pantry",
+    "location": "Verify",
+    "staple": false
+  },
+  {
+    "item": "Pringles Variety Pack snack cups",
+    "amount": "1 variety pack (6 flavors)",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 5 Sam's receipt: PRINGLES VP 6FL, Qty 1, $14.98. Fills optional extra dry snack purchase.",
+    "category": "Pantry",
+    "location": "Verify",
+    "staple": false
+  },
+  {
+    "item": "Sam's Club rotisserie chicken — Dec 5",
+    "amount": "1 cooked rotisserie chicken, not yet shredded",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 5 Sam's receipt: ROTTISSERIE CHICKEN, Qty 1, $4.98. Reserve for this week's salads and buffalo wraps.",
+    "category": "Fridge",
+    "location": "Verify",
+    "staple": false
+  },
+  {
+    "item": "Honeycrisp apples",
+    "amount": "1 bag of Honeycrisp apples purchased Dec 5",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 5 Sam's receipt: HONEYCRISP APPLE, Qty 1, $8.96. Selected Honeycrisp instead of Granny Smith/Cosmic Crisp.",
+    "category": "Fridge",
+    "location": "Verify",
+    "staple": false
+  },
+  {
+    "item": "Philadelphia Original Cream Cheese 4-pack",
+    "amount": "1 four-pack purchased Dec 5",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 5 Sam's receipt: CREAM CHEESE 4PK, Qty 1, $6.36 after $1 instant savings.",
+    "category": "Fridge",
     "location": "Verify",
     "staple": false
   }
