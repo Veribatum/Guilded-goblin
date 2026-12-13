@@ -1,98 +1,104 @@
 {
   "weekOf": "2026-12-12",
   "shoppingDay": "2026-12-13",
-  "status": "Planned for Sunday grocery run",
+  "status": "Dec 13 grocery orders received/shopped per screenshots; primary plan accounted for, buffalo sauce purchase not confirmed",
   "budgetGoal": "Scale down Sunday Brazilian-style two-meat Hunter's Table, produce 2–3 packed leftover lunches, plus 3–4 buffalo wraps and 2 ready-made salad-kit packages; minimize waste.",
   "items": [
     {
       "item": "Coca-Cola",
       "quantity": "1 flat / family's regular supply",
       "store": "Sam's Club",
-      "priority": "Must buy",
-      "checked": false
+      "priority": "Purchased",
+      "checked": true,
+      "notes": "Purchased: 35 cans and separate 24-pack Mexican Coke bottles"
     },
     {
       "item": "Bubly or LaCroix sparkling water",
       "quantity": "1 multipack",
       "store": "Sam's Club",
-      "priority": "Must buy",
-      "checked": false
+      "priority": "Purchased",
+      "checked": true,
+      "notes": "Purchased: 24-can Bubly pack"
     },
     {
       "item": "Archer mini beef sticks",
       "quantity": "1 pack",
       "store": "Sam's Club",
-      "priority": "Must buy",
-      "checked": false
+      "priority": "Purchased",
+      "checked": true,
+      "notes": "Purchased: 24-count Archer minis"
     },
     {
       "item": "Laundry detergent",
       "quantity": "1 container",
       "store": "Sam's Club or Walmart",
-      "priority": "Must buy",
-      "checked": false
+      "priority": "Purchased",
+      "checked": true,
+      "notes": "Purchased: Tide PODS 156 count"
     },
     {
       "item": "Dryer sheets",
       "quantity": "1 box",
       "store": "Sam's Club or Walmart",
-      "priority": "Must buy",
-      "checked": false
+      "priority": "Purchased",
+      "checked": true,
+      "notes": "Purchased: Member's Mark 300 count"
     },
     {
       "item": "Pineapple for Hunter's Table",
       "quantity": "One fresh pineapple or canned pineapple chunks if not stocked",
       "store": "Sam's Club / Aldi",
-      "priority": "Check stock then buy",
-      "checked": false
+      "priority": "Purchased",
+      "checked": true,
+      "notes": "Purchased: 1 whole fresh pineapple"
     },
     {
       "item": "Fresh Sam's Club rotisserie chicken",
       "quantity": "1 chicken",
       "store": "Sam's Club",
-      "priority": "Must buy",
-      "checked": false,
-      "notes": "Dedicated to shredded buffalo chicken wraps; strip promptly and refrigerate/freeze surplus. Replace Dec 5 chicken; do not count old chicken."
+      "priority": "Purchased",
+      "checked": true,
+      "notes": "Purchased: 1 new rotisserie chicken"
     },
     {
       "item": "Premade salad kits/bowls",
       "quantity": "2 packages",
       "store": "Sam's Club",
-      "priority": "Must buy",
-      "checked": false,
-      "notes": "Ready-made Bonduelle-style chicken-guac bowls or similar, like previous week; NOT raw chopped salad kits, and do not add more chicken to these."
+      "priority": "Purchased",
+      "checked": true,
+      "notes": "Purchased: 4 ready-made individual salad bowls from Walmart (3 original plus 1 substitution)"
     },
     {
       "item": "Fresh lettuce or romaine for buffalo wraps",
       "quantity": "1 small head/bag only if existing romaine is no longer usable",
       "store": "Aldi / Sam's",
-      "priority": "Check fridge before checkout",
-      "notes": "Last confirmed romaine was Nov; freshness/count not established. Buffalo wraps need crisp greens if using them.",
-      "checked": false
+      "priority": "Purchased",
+      "notes": "Purchased: 3 romaine hearts",
+      "checked": true
     },
     {
       "item": "Large wrap tortillas",
       "quantity": "1 pack only if on-hand Mission/Spinach tortillas are insufficient",
       "store": "Aldi / Sam's",
-      "priority": "Check pantry before checkout",
-      "notes": "Last known: 8 Mission 10-inch and 3 spinach wraps, sufficient for 3–4 wraps if still on hand.",
-      "checked": false
+      "priority": "Purchased",
+      "notes": "Purchased: 2 packs ×6 sundried tomato basil Mission wraps, plus 1 pack small street taco tortillas",
+      "checked": true
     },
     {
       "item": "Buffalo sauce",
       "quantity": "1 bottle only if remaining Frank's ~1/2 bottle isn't enough",
       "store": "Aldi / Sam's",
-      "priority": "Check pantry before checkout",
-      "notes": "Existing Frank's Buffalo sauce and ranch are listed; prior Moore's bottle is empty, don't assume available.",
+      "priority": "Verify purchase",
+      "notes": "Kinder's Buttery Buffalo shown in cart Dec 13 earlier, but NOT on visible purchased-item receipts. Existing Frank's ~half bottle noted; confirm whether Kinder's checked out.",
       "checked": false
     },
     {
       "item": "Member's Mark Seasoned Beef Bites, Garlic & Herb Butter",
       "quantity": "1 package, 1.5 lb",
       "store": "Sam's Club",
-      "priority": "For Hunter's Table",
-      "checked": false,
-      "notes": "Chosen from screenshot; $15.94 shown, in cart (not yet purchased). Pre-cooked; don't add another meat."
+      "priority": "Purchased",
+      "checked": true,
+      "notes": "Purchased: 1 × 1.5 lb pack"
     }
   ],
   "doNotBuy": [
@@ -105,12 +111,11 @@
     "Extra bulk meal ingredients until current stock checked"
   ],
   "mealPlan": [
-    "Saturday Dec 12: sloppy joes cooked; any leftovers tracked separately when quantity known",
-    "Sunday Dec 13: Hunter's Table, fully cooked 1.5 lb garlic-herb steak bites + existing smoked sausage; roasted pineapple and peppers/onions; 2–3 dipping sauces; limited leftovers",
-    "Sunday Dec 13: buy 1 fresh Sam's rotisserie chicken, shred it, make 3–4 buffalo chicken wraps; freeze unused shredded chicken promptly",
-    "Buy 2 ready-made chicken-guacamole salad packages/bowls to replace chopped salad kits (actual unit count per package verify at purchase)",
-    "Lunch rotation: 2–3 Hunter's Table portions + 3–4 buffalo chicken wraps + bought ready-made salads; no Cuban pinwheels this week unless needed",
-    "Easy dinner fallback: frozen chicken potstickers or mini wontons; thaw homemade broth in fridge the night before wonton soup"
+    "Sunday Dec 13: Hunter's Table Brazilian two-meat feast — 1.5 lb purchased garlic-herb beef bites and existing frozen smoked sausage; roasted fresh pineapple, existing flame-grilled peppers/onions, 2–3 pantry dips. Cook dinner and 2–3 lunches only.",
+    "Sunday Dec 13: Shred newly purchased rotisserie chicken for 3–4 buffalo wraps using fresh 12 large sundried tomato basil wraps and romaine; freeze excess promptly.",
+    "Four bought individual ready-made salads (Spinach Dijon, BLT chicken bacon, Santa Fe chicken, substituted Chef turkey ham) are lunch replacements; do NOT buy additional salad kits.",
+    "Easy dinners from freezer potstickers or mini wontons; move homemade broth to fridge night before wonton soup.",
+    "Tortellini 2×24oz is newly purchased backup; no need to make an additional big pasta meal."
   ],
   "prepNotes": [
     "Chef explicitly selects scaled-down Brazilian steakhouse style Hunter's Table; TWO meats only: frozen sausage plus steak bites if stocked, otherwise precooked chicken. Do not add three meats.",
@@ -119,7 +124,10 @@
     "Make 2–3 Hunter's Table leftover lunches, 3–4 buffalo wraps, and buy two premade salad packages; avoid excessive additional prep.",
     "Frozen flame-grilled peppers/onions and dip sauces are already stocked. Check pineapple before shopping.",
     "For any wonton soup, remind chef to move frozen homemade chicken broth to refrigerator the night before.",
-    "Only record quantities as cooked, frozen or purchased after chef confirms those actions."
+    "Only record quantities as cooked, frozen or purchased after chef confirms those actions.",
+    "Dec 13 purchase confirmed steak bites, fresh pineapple, new rotisserie chicken, large wraps, romaine and four ready-made salad bowls.",
+    "Dec 13 Kinder's Buttery Buffalo sauce was displayed in shopping cart but not among visibly purchased items; user may confirm later.",
+    "Dec 13 Walmart app shows 14 shopped lines, but screenshots reveal only 13 lines plus substituted Chef salad; unshown entry not invented."
   ],
   "themeDinner": {
     "id": "hunters-table",
@@ -141,5 +149,50 @@
     "result": "Core 8 purchases are not by themselves guaranteed to cover the intended themed dinner and wraps: no confirmed steak bites, older lettuce record, and wrap/sauce quantity not rechecked. These are must-check items, not automatic extra purchases.",
     "confirmed": "Frozen smoked sausage, frozen flame-grilled peppers/onions, ranch, BBQ and other dipping sauces, rotisserie chicken planned for wraps, canned/fresh pineapple on conditional list, frozen potstickers/wontons/broth remain listed.",
     "portionGuide": "Two meats total: sausage and 1–1.5 lb of steak bites or precooked chicken for a family of 3 plus limited lunch portions, scale sausage accordingly. Lunches: 2–3 Hunter's Table portions, 3–4 wraps, approximately four premade bowls if same 2-packs as Dec 5."
-  }
+  },
+  "purchases": [
+    {
+      "store": "Sam's Club",
+      "date": "2026-12-13",
+      "itemsConfirmed": 14,
+      "note": "14 items shown in screenshot, including Coke glass bottles AND Coke can flat; Uncrustables price/size not visible; 14 line items listed",
+      "items": [
+        "Silk unsweetened almond milk 3×64 fl oz",
+        "Coca-Cola Mexico bottles 24ct",
+        "Member's Mark five-cheese tortellini 2×24oz",
+        "Garlic-herb seasoned beef bites 1.5lb",
+        "Pineapple 1",
+        "Member's Mark dryer sheets 300ct",
+        "Archer mini beef sticks 24ct",
+        "Bubly sparkling water 24ct",
+        "Coca-Cola cans 35ct",
+        "Smucker's Uncrustables PB strawberry 1 pack",
+        "Athenos crumbled traditional feta 24oz",
+        "Member's Mark rotisserie chicken 1",
+        "Avocados 5ct",
+        "Tide PODS Spring Meadow 156ct"
+      ]
+    },
+    {
+      "store": "Walmart Panama City Supercenter",
+      "date": "2026-12-13",
+      "note": "Screenshots display 13 shopped product lines plus one substituted salad; Walmart app says 14 shopped total. One shopped line not visible, don't invent.",
+      "items": [
+        "Fresh basil 1.5oz",
+        "Marketside Spinach Dijon salad 4.9oz",
+        "Taylor Farms BLT chicken bacon salad 6.5oz",
+        "Mission sundried tomato basil wraps 2×6ct",
+        "Mission zero-net-carb sundried tomato basil small tortillas 1 pack",
+        "BelGioioso mozzarella pearls 2×8oz",
+        "bettergoods double cheese bagels 2×5ct",
+        "Red onion 1",
+        "Roma tomatoes 4",
+        "Bush's pinto beans 27oz",
+        "Lemon 1",
+        "Marketside Santa Fe chicken salad 1",
+        "Romaine hearts 3ct",
+        "Substituted Marketside Chef Salad turkey & uncured ham 1"
+      ]
+    }
+  ]
 }
