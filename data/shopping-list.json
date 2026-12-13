@@ -200,18 +200,19 @@
   "secondMeal": {
     "title": "Caprese Tortellini Salad",
     "status": "Planned; not yet cooked",
-    "initialBatch": "1 of 2 purchased 24-oz tortellini packages (reserve other)",
+    "initialBatch": "Use 1 of 2 purchased 24-oz tortellini packages to avoid overpreparing",
     "ingredientsAlreadyPurchased": [
-      "Member's Mark five-cheese tortellini 24oz ×2",
-      "BelGioioso mozzarella pearls 8oz ×2",
-      "4 Roma tomatoes",
-      "Fresh basil 1.5oz"
+      "Five-cheese tortellini",
+      "BelGioioso mozzarella pearls",
+      "Fresh basil"
     ],
     "pantryIngredients": [
       "Olive oil",
       "Balsamic reduction/vinegar",
       "Salt and pepper"
     ],
-    "notes": "Toss cooked and cooled tortellini with tomatoes, mozzarella and fresh basil, drizzle olive oil and balsamic to taste. This is lunch/dinner prep, not a bonus extra meal beyond planned quantity."
+    "notes": "Chef identified on-hand mini tomatoes and Monari balsamic glaze by photos Dec 13; no further shopping needed. Do not deduct ingredients until prepared.",
+    "tomato": "Use confirmed Sunset Angel Sweet mini tomatoes (halved) instead of Roma tomatoes",
+    "dressing": "2 tbsp extra virgin olive oil, season with salt and pepper, then drizzle 1–2 tbsp Monari Federzoni Classic Balsamic Glaze over finished salad to taste; no extra balsamic vinegar necessary"
   }
 }
