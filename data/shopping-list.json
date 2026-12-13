@@ -56,20 +56,12 @@
       "notes": "Split to just 2 salads; use chicken from fresh rotisserie."
     },
     {
-      "item": "Pasta for meatball marinara bake",
-      "quantity": "1 small box if not already on hand",
-      "store": "Aldi or pantry check",
-      "priority": "Conditional",
+      "item": "Pineapple for The Hunter's Table",
+      "quantity": "1 pineapple or canned chunks, only if none on hand",
+      "store": "Aldi / Sam's Club",
+      "priority": "Check pantry first",
       "checked": false,
-      "notes": "Verify dry pasta; freezer meatballs and pasta sauce already stocked."
-    },
-    {
-      "item": "Shredded mozzarella",
-      "quantity": "1 bag if not already on hand",
-      "store": "Aldi or pantry check",
-      "priority": "Conditional",
-      "checked": false,
-      "notes": "Check existing mozzarella before buying."
+      "notes": "Original recipe calls for fresh pineapple or well-drained canned pineapple."
     }
   ],
   "doNotBuy": [
@@ -82,12 +74,12 @@
     "Extra bulk meal ingredients until current stock checked"
   ],
   "mealPlan": [
-    "Saturday Dec 12: sloppy joes already cooked; exact leftover portions to verify",
-    "Sunday Dec 13: one big cook — meatball marinara pasta bake using frozen meatballs and sauce",
-    "Sunday Dec 13: make two chicken salads and 3–4 buffalo wraps from fresh rotisserie chicken; adjust if too much chicken",
-    "Frozen potstickers for an easy dinner",
-    "Mini wonton soup using frozen homemade broth — move broth bag to fridge the night before planned cook",
-    "Mushroom ravioli with white sauce if package still on hand/in date"
+    "Saturday Dec 12: sloppy joes already cooked",
+    "Sunday Dec 13: THEMED DINNER — The Hunter's Table — One-Meal Feast, using verified freezer chicken and sausage, pineapple, two flavor variants; optional Traveler's Loaf",
+    "Sunday prep: modest ready-to-go lunches, adjusted to what is actually purchased",
+    "Easy dinner: frozen chicken potstickers",
+    "Easy dinner: mini wontons with homemade chicken broth; thaw broth bag in refrigerator the night before",
+    "Use freezer meatballs, unopened mushroom ravioli (if still in date), and remaining beef as backups"
   ],
   "prepNotes": [
     "Discard refrigerated whole rotisserie chicken purchased Dec 5; it has been held ~7 days.",
@@ -95,5 +87,12 @@
     "Use freezer food instead of adding another oversized meal batch.",
     "Chef reported one frozen ground beef/meat package left after cooking sloppy joes on Saturday Dec 12.",
     "Thaw frozen homemade broth ahead of any wonton soup night — do not forget as on previous broccoli-cheddar soup night."
-  ]
+  ],
+  "themeDinner": {
+    "id": "hunters-table",
+    "title": "The Hunter's Table — One-Meal Feast",
+    "collection": "Hunter's Table",
+    "status": "Selected for Sunday Dec 13, check freezer stock and cooked/raw labels before starting",
+    "notes": "Cook from canonical recipe in data/recipes.json; chicken + smoked sausage + pineapple, two chosen seasoning flavors. Scale to one family dinner, not bulk prep. Optional Traveler's Loaf if ingredients on hand. Do not assume frozen chicken is fully cooked."
+  }
 }
