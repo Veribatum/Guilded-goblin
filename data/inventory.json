@@ -21,10 +21,10 @@
   },
   {
     "item": "Ranch",
-    "amount": "Part of bottle used for 5 separate ranch dip cups Dec 13; exact amount remaining unmeasured",
+    "amount": "Running low; exact volume not measured",
     "storage": "Refrigerator",
-    "priority": "Normal",
-    "notes": "Wraps, salads, buffalo meals | Dec 13 photo confirms 5 ranch portion cups packed with wraps.",
+    "priority": "Restock next trip",
+    "notes": "Wraps, salads, buffalo meals | Dec 13 photo confirms 5 ranch portion cups packed with wraps. | Dec 13 chef direct confirmation: Chef confirms ranch running low after filling dip cups for five buffalo chicken wraps.",
     "category": "Fridge",
     "location": "Top right shelf",
     "staple": true
@@ -4199,10 +4199,10 @@
   },
   {
     "item": "Mission Sundried Tomato Basil Flour Wraps",
-    "amount": "7 large wraps remain of 12 bought Dec 13 (5 used for buffalo wraps)",
+    "amount": "7 wraps remaining: 1 unopened 6-count pack plus 1 wrap in opened pack",
     "storage": "Pantry / refrigerate after opening",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $7.96 total; ideal for buffalo wraps. | Dec 13: 5 used to assemble 5 buffalo chicken lunches.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $7.96 total; ideal for buffalo wraps. | Dec 13: 5 used to assemble 5 buffalo chicken lunches. | Dec 13 chef direct confirmation: Exactly one full 6-count package plus one wrap in the opened package remain after five buffalo wraps.",
     "category": "Groceries",
     "location": "Pantry / refrigerate after opening",
     "staple": false
@@ -4279,10 +4279,10 @@
   },
   {
     "item": "Fresh romaine hearts",
-    "amount": "Part of 3-heart pack used as whole leaves for 5 wraps; exact hearts remaining uncounted",
+    "amount": "2 hearts remaining from purchased 3-heart pack",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $3.67. | Dec 13: whole leaves added to 5 wraps, amount unmeasured.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $3.67. | Dec 13: whole leaves added to 5 wraps, amount unmeasured. | Dec 13 chef direct confirmation: One whole romaine heart used for five buffalo chicken wraps; two hearts left.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
