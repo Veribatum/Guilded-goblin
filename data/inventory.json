@@ -744,7 +744,7 @@
     "amount": "Almost full",
     "storage": "Refrigerator door",
     "priority": "Normal",
-    "notes": "Duplin Winery; grilling",
+    "notes": "Duplin Winery; grilling | Dec 13 chef photo: Duplin Cherry Balsamic Grilling Sauce confirmed, reserve for grilling / Hunter's Table.",
     "category": "Fridge Door",
     "location": "Right side",
     "staple": false
@@ -801,10 +801,10 @@
   },
   {
     "item": "Balsamic reduction",
-    "amount": "~1/4 bottle",
+    "amount": "Nearly empty",
     "storage": "Refrigerator door",
     "priority": "Normal",
-    "notes": "Finishing sauce",
+    "notes": "Finishing sauce | Dec 13 chef photo: Traditional balsamic reduction nearly depleted; alternate Monari Federzoni Classic Balsamic Glaze available separately.",
     "category": "Fridge Door",
     "location": "Right side",
     "staple": false
@@ -2054,7 +2054,7 @@
     "amount": "8.5 oz bottle full",
     "storage": "Oil shelf",
     "priority": "Normal",
-    "notes": "Specialty vinegar",
+    "notes": "Specialty vinegar | Dec 13 chef photo: Bottle confirmed: bourbon whiskey & satsuma infused dark balsamic vinegar.",
     "category": "Pantry",
     "location": "Oil/vinegar area",
     "staple": false
@@ -2064,7 +2064,7 @@
     "amount": "8.5 oz bottle ~1/2 full",
     "storage": "Oil shelf",
     "priority": "Normal",
-    "notes": "Specialty vinegar",
+    "notes": "Specialty vinegar | Dec 13 chef photo: Bottle confirmed; not selected for Caprese.",
     "category": "Pantry",
     "location": "Oil/vinegar area",
     "staple": false
@@ -2084,7 +2084,7 @@
     "amount": "12 oz bottle ~1/6 left",
     "storage": "Oil shelf",
     "priority": "Use soon",
-    "notes": "Specialty vinegar",
+    "notes": "Specialty vinegar | Dec 13 chef photo: The Olive Tap Fig Balsamic Vinegar confirmed in pantry.",
     "category": "Pantry",
     "location": "Oil/vinegar area",
     "staple": false
@@ -4285,6 +4285,26 @@
     "notes": "Dec 13 2026 RECEIPT: Walmart $3.67.",
     "category": "Groceries",
     "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Sunset Angel Sweet mini tomatoes",
+    "amount": "Partially used container, enough for Caprese (exact count unverified)",
+    "storage": "Refrigerator",
+    "priority": "Use first",
+    "notes": "Dec 13 chef photo: confirmed Angel Sweet mini tomatoes are being substituted for newly purchased Roma tomatoes in Caprese tortellini; halve for salad, don't count as purchased now.",
+    "category": "Produce",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Monari Federzoni Classic Balsamic Glaze",
+    "amount": "1 bottle on hand; remaining amount unmeasured",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 13 chef photo confirmed Monari Federzoni Glaze with Balsamic Vinegar of Modena. Use as Caprese tortellini finishing drizzle; distinct from nearly empty traditional balsamic reduction.",
+    "category": "Condiments",
+    "location": "Pantry",
     "staple": false
   }
 ]
