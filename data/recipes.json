@@ -41,7 +41,7 @@
     "title": "The Traveler's Loaf",
     "collection": "Middle-earth Feasts",
     "emoji": "🍞",
-    "description": "Rustic rosemary, thyme, and mozzarella quick bread for soaking up stew.",
+    "description": "The Chef's canonical six-section pull-apart rosemary, thyme and mozzarella quick bread, topped with melted butter, Osmo roasted garlic sea salt flakes and fresh rosemary.",
     "yield": "1 loaf",
     "time": "40–50 minutes",
     "keyIngredients": [
@@ -60,17 +60,19 @@
       "2–4 tablespoons water, as needed",
       "1 cup shredded mozzarella",
       "2 tablespoons melted butter",
-      "Optional: Parmesan for topping"
+      "REQUIRED TOPPING: Osmo roasted garlic sea salt flakes, to taste",
+      "REQUIRED TOPPING: fresh rosemary sprigs/leaves, to taste"
     ],
     "steps": [
       "Preheat oven to 375°F.",
       "Mix flour, baking powder, salt, garlic powder, rosemary, and thyme.",
       "Stir in mozzarella and Greek yogurt; add water a tablespoon at a time until a soft dough forms.",
-      "Shape a rustic loaf and score the top lightly.",
-      "Brush with melted butter and add optional Parmesan, salt, or rosemary.",
-      "Bake 25–30 minutes until golden and cooked through; rest 5–10 minutes before slicing."
+      "Shape dough into a round loaf on parchment. Use a pizza cutter to CUT COMPLETELY INTO SIX PIE-SHAPED SECTIONS before baking; do NOT merely score the surface. The melted cheese will help sections reconnect during baking, while cuts leave natural pull-apart portions.",
+      "Brush the top with 2 tablespoons melted butter and ALWAYS top with Osmo roasted garlic sea salt flakes and fresh rosemary. No Parmesan topping.",
+      "Bake at 375°F for 25–30 minutes until golden and baked through; rest 5–10 minutes before pulling apart."
     ],
-    "image": "827CED49-A8AB-4736-89B3-FAF087EEEEBD.png"
+    "image": "827CED49-A8AB-4736-89B3-FAF087EEEEBD.png",
+    "notes": " | Dec 13 chef emphatic correction: use pizza cutter to cut into six sections, not light scoring; melted butter + Osmo garlic salt flakes + fresh rosemary mandatory; Parmesan never used. This is canonical method."
   },
   {
     "id": "garlic-cheddar-loaf",
