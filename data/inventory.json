@@ -3181,20 +3181,20 @@
   },
   {
     "item": "Frozen Hunter's Table chicken leftovers",
-    "amount": "On hand in freezer; exact weight and raw/cooked state unconfirmed",
+    "amount": "0 — fully used in prior cooking",
     "storage": "Freezer",
-    "priority": "Check stock",
-    "notes": "Unused portion from bulk Sam's Club chicken bought for prior Hunter's Table; chef cooked roughly half the meat bought. Check original packaging before cooking. | Chef reconfirmed frozen chicken on hand Nov 22; package/raw-cooked status and amount not verified. | Nov 22 photo separately confirms a full raw thighs pack; not necessarily the Hunter's Table leftovers, do not merge automatically. | Keep distinct from Sam's Nov 22 thighs pack, which is fully used. Availability of this separate Hunter's Table stock remains unverified; do not assume it covers any menu.",
+    "priority": "Out / consumed",
+    "notes": "Unused portion from bulk Sam's Club chicken bought for prior Hunter's Table; chef cooked roughly half the meat bought. Check original packaging before cooking. | Chef reconfirmed frozen chicken on hand Nov 22; package/raw-cooked status and amount not verified. | Nov 22 photo separately confirms a full raw thighs pack; not necessarily the Hunter's Table leftovers, do not merge automatically. | Keep distinct from Sam's Nov 22 thighs pack, which is fully used. Availability of this separate Hunter's Table stock remains unverified; do not assume it covers any menu. | Dec 12 correction from chef: Chef previously confirmed this frozen chicken was entirely used. Earlier 'on hand' listing was wrong and caused erroneous Hunter's Table plan. Do not count as available or suggest thawing it.",
     "category": "Freezer",
     "location": "Unconfirmed",
     "staple": false
   },
   {
     "item": "Frozen Hunter's Table sausage leftovers",
-    "amount": "On hand in freezer; exact weight and cooked state unconfirmed",
+    "amount": "Frozen sausage on hand; exact amount to check",
     "storage": "Freezer",
-    "priority": "Check stock",
-    "notes": "Unused portion from bulk Sam's Club sausage bought for prior Hunter's Table; verify quantity and package designation when checking freezer. | Nov 22 freezer also shows smoked sausage pack; possible overlap.",
+    "priority": "Available / verify quantity",
+    "notes": "Unused portion from bulk Sam's Club sausage bought for prior Hunter's Table; verify quantity and package designation when checking freezer. | Nov 22 freezer also shows smoked sausage pack; possible overlap. | Dec 12 correction from chef: Chef confirms remaining sausage is available for revised 2-meat Hunter's Table.",
     "category": "Freezer",
     "location": "Unconfirmed",
     "staple": false
@@ -3280,10 +3280,10 @@
   },
   {
     "item": "Frozen pre-cooked smoked sausage",
-    "amount": "At least one package visible; weight/remaining amount unverified",
+    "amount": "Frozen pre-cooked sausage on hand; possible alias of Hunter's Table sausage, do not double count",
     "storage": "Freezer",
-    "priority": "Normal",
-    "notes": "Nov 22 freezer photo: bag of smoked fully-cooked sausage in freezer; exact brand/quantity obscured. May overlap prior Hunter's Table sausage leftovers."
+    "priority": "Available / alias verify",
+    "notes": "Nov 22 freezer photo: bag of smoked fully-cooked sausage in freezer; exact brand/quantity obscured. May overlap prior Hunter's Table sausage leftovers. | Dec 12 correction from chef: Chef confirms sausage; avoid treating as separate additional package."
   },
   {
     "item": "Frozen chicken potstickers",
