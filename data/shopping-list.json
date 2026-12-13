@@ -111,11 +111,11 @@
     "Extra bulk meal ingredients until current stock checked"
   ],
   "mealPlan": [
-    "Sunday Dec 13: Hunter's Table Brazilian two-meat feast — 1.5 lb purchased garlic-herb beef bites and existing frozen smoked sausage; roasted fresh pineapple, existing flame-grilled peppers/onions, 2–3 pantry dips. Cook dinner and 2–3 lunches only.",
-    "Sunday Dec 13: Shred newly purchased rotisserie chicken for 3–4 buffalo wraps using fresh 12 large sundried tomato basil wraps and romaine; freeze excess promptly.",
-    "Four bought individual ready-made salads (Spinach Dijon, BLT chicken bacon, Santa Fe chicken, substituted Chef turkey ham) are lunch replacements; do NOT buy additional salad kits.",
-    "Easy dinners from freezer potstickers or mini wontons; move homemade broth to fridge night before wonton soup.",
-    "Tortellini 2×24oz is newly purchased backup; no need to make an additional big pasta meal."
+    "Sunday Dec 13: Hunter's Table Brazilian two-meat feast — purchased 1.5 lb garlic-herb beef bites and frozen smoked sausage, roasted pineapple, peppers/onions and dipping sauces. Cook modest portions for dinner plus a few lunches.",
+    "Prepare Caprese tortellini salad as the second prepared meal using purchased five-cheese tortellini, fresh mozzarella pearls, Roma tomatoes and fresh basil; use on-hand olive oil and balsamic reduction/vinegar. Make only one 24-oz tortellini package initially; reserve second package for later to avoid excess.",
+    "Shred the newly purchased rotisserie chicken for 3–4 buffalo chicken wraps using sundried tomato basil large wraps and fresh romaine; freeze extra shredded chicken if any.",
+    "Four individual purchased ready-made salads (Spinach Dijon, BLT chicken bacon, Santa Fe chicken, Chef turkey-ham) are grab-and-go lunches.",
+    "Lunch and dinner rotation: Hunter's Table leftovers, Caprese tortellini salad, buffalo wraps, 4 premade salads. Frozen potstickers and mini wontons only as optional fallback; thaw one frozen homemade broth bag the night before any wonton soup."
   ],
   "prepNotes": [
     "Chef explicitly selects scaled-down Brazilian steakhouse style Hunter's Table; TWO meats only: frozen sausage plus steak bites if stocked, otherwise precooked chicken. Do not add three meats.",
@@ -127,7 +127,9 @@
     "Only record quantities as cooked, frozen or purchased after chef confirms those actions.",
     "Dec 13 purchase confirmed steak bites, fresh pineapple, new rotisserie chicken, large wraps, romaine and four ready-made salad bowls.",
     "Dec 13 Kinder's Buttery Buffalo sauce was displayed in shopping cart but not among visibly purchased items; user may confirm later.",
-    "Dec 13 Walmart app shows 14 shopped lines, but screenshots reveal only 13 lines plus substituted Chef salad; unshown entry not invented."
+    "Dec 13 Walmart app shows 14 shopped lines, but screenshots reveal only 13 lines plus substituted Chef salad; unshown entry not invented.",
+    "Dec 13 chef confirmed Caprese tortellini salad is one of the week's planned lunch/dinner meals, alongside buffalo wraps, leftovers and four premade salads. Do not treat tortellini as standby only or shop duplicate ingredients.",
+    "Scale tortellini prep to one 24oz pack first to avoid repeat of excessive batch size; preserve second pack unopened unless needed."
   ],
   "themeDinner": {
     "id": "hunters-table",
@@ -194,5 +196,22 @@
         "Substituted Marketside Chef Salad turkey & uncured ham 1"
       ]
     }
-  ]
+  ],
+  "secondMeal": {
+    "title": "Caprese Tortellini Salad",
+    "status": "Planned; not yet cooked",
+    "initialBatch": "1 of 2 purchased 24-oz tortellini packages (reserve other)",
+    "ingredientsAlreadyPurchased": [
+      "Member's Mark five-cheese tortellini 24oz ×2",
+      "BelGioioso mozzarella pearls 8oz ×2",
+      "4 Roma tomatoes",
+      "Fresh basil 1.5oz"
+    ],
+    "pantryIngredients": [
+      "Olive oil",
+      "Balsamic reduction/vinegar",
+      "Salt and pepper"
+    ],
+    "notes": "Toss cooked and cooled tortellini with tomatoes, mozzarella and fresh basil, drizzle olive oil and balsamic to taste. This is lunch/dinner prep, not a bonus extra meal beyond planned quantity."
+  }
 }
