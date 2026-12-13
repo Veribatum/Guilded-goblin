@@ -772,5 +772,45 @@
       "Return assembled potatoes to the oven at about 425°F for 10–15 minutes, watching for golden crisp peaks; serve hot."
     ],
     "notes": "Gilded Goblin kitchen test Dec 2, 2026: soup started bland, improved with multiple additions of sharp cheddar, mustard, Worcestershire, garlic powder, paprika and salt. Exact final seasoning totals were adjusted by taste and are approximate. Five baked potatoes were ready before family returned, so ingredients were staged separately. Final stuffed and browned potato assembly was planned, not confirmed completed. Original user-supplied tavern logo is mandatory for final artwork; do not use AI-recreated logo."
+  },
+  {
+    "id": "tortellini-caprese-salad",
+    "title": "Lemons & Zest Tortellini Caprese Salad — Gilded Goblin Batch",
+    "collection": "Tavern Staples",
+    "emoji": "🍅",
+    "description": "24oz batch adapted strictly from Lorie Yarro's Lemons & Zest Tortellini Caprese Salad; Sunset Angel Sweet mini tomatoes and Monari glaze are kitchen substitutions.",
+    "yield": "About 8–10 portions, depending on size",
+    "time": "About 25 minutes plus chilling",
+    "sourceUrl": "https://lemonsandzest.com/tortellini-caprese-salad/",
+    "originalCredit": "Lorie Yarro / Lemons & Zest (recipe uses 20 oz tortellini; this scales by 1.2 for one 24 oz package)",
+    "keyIngredients": [
+      "cheese tortellini",
+      "mini tomatoes",
+      "mozzarella pearls",
+      "fresh basil",
+      "spinach",
+      "liquid balsamic vinegar",
+      "balsamic glaze"
+    ],
+    "ingredients": [
+      "24 oz five-cheese tortellini",
+      "~12 oz halved Angel Sweet mini tomatoes (or amount available)",
+      "~9–10 oz mozzarella pearls (1×8oz pack plus a little from second if desired)",
+      "~1¼ cups chopped fresh spinach",
+      "~⅓–⅔ cup chopped fresh basil",
+      "~½ cup plus 1½ tbsp extra virgin olive oil (~0.6 cup)",
+      "2 tbsp plus 1 tsp liquid balsamic vinegar (NOT glaze)",
+      "4–5 minced garlic cloves",
+      "~1 tsp Italian seasoning",
+      "~⅝ tsp each salt and pepper",
+      "Optional Monari classic balsamic glaze over salad when serving"
+    ],
+    "steps": [
+      "Cook tortellini according to package, drain, rinse briefly with cool water and place in a mixing bowl.",
+      "Halve mini tomatoes, chop spinach and fresh basil, and mince garlic. Toss with tortellini and mozzarella pearls.",
+      "Pour liquid balsamic vinegar AND extra virgin olive oil over salad; add Italian seasoning, salt and black pepper. Toss everything together thoroughly.",
+      "Refrigerate until serving, then toss again to redistribute dressing; add a little olive oil if pasta has absorbed it.",
+      "Optional: add Monari balsamic glaze at serving time as a finish, as in the source recipe."
+    ]
   }
 ]
