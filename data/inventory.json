@@ -1181,10 +1181,10 @@
   },
   {
     "item": "Smucker's Uncrustables",
-    "amount": "Handful",
+    "amount": "1 additional frozen PB & strawberry jam package, count not visible",
     "storage": "Freezer",
     "priority": "Normal",
-    "notes": "Quick lunch/snack",
+    "notes": "Quick lunch/snack | Dec 13 2026 RECEIPT: Sam's order, quantity 1, pack size/price not legible.",
     "category": "Freezer",
     "location": "Bottom shelf",
     "staple": false
@@ -2761,10 +2761,10 @@
   },
   {
     "item": "Silk unsweetened almond milk",
-    "amount": "3-pack stocked",
-    "storage": "Refrigerator",
+    "amount": "1 new 3-pack of 64 fl oz cartons (plus any old stock unverified)",
+    "storage": "Pantry (refrigerate after opening)",
     "priority": "Normal",
-    "notes": "Amy coffee staple",
+    "notes": "Amy coffee staple | Dec 13 2026 RECEIPT: Sam's $8.88.",
     "category": "Fridge",
     "location": "Dairy area",
     "staple": true
@@ -2911,10 +2911,10 @@
   },
   {
     "item": "Coca-Cola Original",
-    "amount": "0 — out Dec 12",
+    "amount": "1 new 35-can flat Dec 13 (plus separate 24 glass-bottle Mexican Coke case)",
     "storage": "Pantry",
-    "priority": "Restock",
-    "notes": "Sam's Club Nov 22 new Coke 35-can flat; prior Nov 14 purchase separate. | Sam's Club receipt Nov 29 2026; do not count two full flats if some consumed | Dec 12 chef report: Need new Coke for household weekly grocery run.",
+    "priority": "Normal",
+    "notes": "Sam's Club Nov 22 new Coke 35-can flat; prior Nov 14 purchase separate. | Sam's Club receipt Nov 29 2026; do not count two full flats if some consumed | Dec 12 chef report: Need new Coke for household weekly grocery run. | Dec 13 2026 RECEIPT: Sam's Coca-Cola 35 × 12 oz cans $18.48; separately 24 glass-bottle Coke Mexico $36.48. Avoid treating as one purchase.",
     "category": "Pantry",
     "location": "Beverage storage",
     "staple": true
@@ -2941,10 +2941,10 @@
   },
   {
     "item": "Archer Original Beef Minis",
-    "amount": "Last week's supply depleted or insufficient; restock Dec 13",
+    "amount": "1 new 24-count pack (plus any earlier remnants unverified)",
     "storage": "Pantry",
-    "priority": "Restock",
-    "notes": "Sam's Club, purchased 2026-11-14 | Dec 5 direct chef confirmation: Little meat sticks everyone likes; add to Sam's shopping list. | Dec 5 Sam's receipt: CA MINI BEEF STICKS, Qty 1, $15.42. Restock; older remaining count not independently confirmed. | Dec 12 chef report: Chef wants more mini meat sticks for grab-and-go lunches and snacks.",
+    "priority": "Normal",
+    "notes": "Sam's Club, purchased 2026-11-14 | Dec 5 direct chef confirmation: Little meat sticks everyone likes; add to Sam's shopping list. | Dec 5 Sam's receipt: CA MINI BEEF STICKS, Qty 1, $15.42. Restock; older remaining count not independently confirmed. | Dec 12 chef report: Chef wants more mini meat sticks for grab-and-go lunches and snacks. | Dec 13 2026 RECEIPT: Sam's $15.42.",
     "category": "Pantry",
     "location": "Snack storage",
     "staple": false
@@ -3546,10 +3546,10 @@
   },
   {
     "item": "Fresh avocados",
-    "amount": "5 avocados purchased Dec 5; previous remainder unverified",
+    "amount": "5 additional avocados purchased Dec 13; previous 5-count Dec 5 remainder unknown",
     "storage": "Produce / refrigerate when ripe",
     "priority": "Normal",
-    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias. | Dec 5: purchase avocados for coming week; older Nov 22/29 counts not reliable. | Dec 5 direct chef confirmation: Chef confirms avocados needed. | Dec 5 Sam's receipt: AVOCADO - 5CT, Qty 1, $4.65. Do not count the old 'Avocados' alias as additional fresh stock."
+    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias. | Dec 5: purchase avocados for coming week; older Nov 22/29 counts not reliable. | Dec 5 direct chef confirmation: Chef confirms avocados needed. | Dec 5 Sam's receipt: AVOCADO - 5CT, Qty 1, $4.65. Do not count the old 'Avocados' alias as additional fresh stock. | Dec 13 2026 RECEIPT: Sam's 5ct $4.95, not count old alias as extra."
   },
   {
     "item": "Olive Garden Italian dressing",
@@ -3595,10 +3595,10 @@
   },
   {
     "item": "Bubly sparkling water variety pack",
-    "amount": "0 — out Dec 12",
+    "amount": "1 new 24 × 12 fl oz cans",
     "storage": "Pantry",
-    "notes": "Sparkling water replaces LaCroix need. | Sam's Club receipt Nov 29 2026, Qty 1, $10.48 | Dec 12 chef report: Need bubbly/fizzy water; Bubly or LaCroix acceptable.",
-    "priority": "Restock"
+    "notes": "Sparkling water replaces LaCroix need. | Sam's Club receipt Nov 29 2026, Qty 1, $10.48 | Dec 12 chef report: Need bubbly/fizzy water; Bubly or LaCroix acceptable. | Dec 13 2026 RECEIPT: Sam's $10.48.",
+    "priority": "Normal"
   },
   {
     "item": "Hefty 28 oz containers",
@@ -4066,5 +4066,225 @@
     "category": "Household",
     "location": "Unconfirmed",
     "staple": true
+  },
+  {
+    "item": "Coca-Cola Mexico glass bottles",
+    "amount": "24 glass bottles, 355 mL each",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $36.48, in addition to Coca-Cola Original 35-can flat.",
+    "category": "Groceries",
+    "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Member's Mark five-cheese tortellini",
+    "amount": "1 two-pack, 24 oz each (48 oz total)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $9.53. Check package instructions/storage.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Member's Mark Seasoned Beef Bites with Garlic & Herb Compound Butter",
+    "amount": "1 package, 1.5 lb, precooked",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $15.94. Two-meat Hunter's Table second meat alongside existing frozen sausage.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Fresh pineapple",
+    "amount": "1 whole pineapple",
+    "storage": "Produce",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $2.97, Hunter's Table roasted pineapple.",
+    "category": "Groceries",
+    "location": "Produce",
+    "staple": false
+  },
+  {
+    "item": "Member's Mark dryer sheets",
+    "amount": "1 box, 300 count",
+    "storage": "Household supplies",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $6.58.",
+    "category": "Groceries",
+    "location": "Household supplies",
+    "staple": false
+  },
+  {
+    "item": "Athenos crumbled traditional feta",
+    "amount": "1 new 24 oz container (+ older remainder unverified)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $7.36.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Sam's Club rotisserie chicken — Dec 13",
+    "amount": "1 newly purchased seasoned rotisserie chicken, still whole until prep confirmed",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Sam's Member's Mark $4.98, for buffalo chicken wraps; distinct from old Dec 5 chicken.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Tide PODS Spring Meadow",
+    "amount": "1 box 156 detergent pacs",
+    "storage": "Household supplies",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $23.98 after $6 promo.",
+    "category": "Groceries",
+    "location": "Household supplies",
+    "staple": false
+  },
+  {
+    "item": "Fresh basil leaves",
+    "amount": "1 clamshell 1.5 oz",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $3.58.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Marketside Spinach Dijon Salad Bowl",
+    "amount": "1 ready-made bowl, 4.9 oz",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $2.97.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Taylor Farms BLT Salad with Chicken and Bacon",
+    "amount": "1 ready-made bowl, 6.5 oz",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $3.47.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Marketside Chef Salad with Turkey and Uncured Ham",
+    "amount": "1 ready-made bowl, 7.25 oz",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $2.97; substituted item on order, no duplicate original item counted.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Marketside Santa Fe Style Salad with Chicken",
+    "amount": "1 ready-made bowl, 6.35 oz",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $2.97.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Mission Sundried Tomato Basil Flour Wraps",
+    "amount": "2 packages × 6 wraps = 12 large wraps",
+    "storage": "Pantry / refrigerate after opening",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $7.96 total; ideal for buffalo wraps.",
+    "category": "Groceries",
+    "location": "Pantry / refrigerate after opening",
+    "staple": false
+  },
+  {
+    "item": "Mission Zero Net Carbs Sundried Tomato Basil Street Taco Tortillas",
+    "amount": "1 package, count partly cut off in receipt",
+    "storage": "Pantry / refrigerate after opening",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $3.63, street-taco size; distinct from larger wraps.",
+    "category": "Groceries",
+    "location": "Pantry / refrigerate after opening",
+    "staple": false
+  },
+  {
+    "item": "BelGioioso fresh mozzarella pearls",
+    "amount": "2 × 8 oz packages",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $9.88 total.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "bettergoods double cheese bagels",
+    "amount": "2 × 5-count packs = 10 bagels",
+    "storage": "Pantry / freeze extras",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $6.76 total.",
+    "category": "Groceries",
+    "location": "Pantry / freeze extras",
+    "staple": false
+  },
+  {
+    "item": "Fresh red onion",
+    "amount": "1 onion, 0.5 lb",
+    "storage": "Produce",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $0.70.",
+    "category": "Groceries",
+    "location": "Produce",
+    "staple": false
+  },
+  {
+    "item": "Roma tomatoes",
+    "amount": "4 tomatoes, total 0.6 lb",
+    "storage": "Produce",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $0.72.",
+    "category": "Groceries",
+    "location": "Produce",
+    "staple": false
+  },
+  {
+    "item": "Bush's canned pinto beans",
+    "amount": "1 can, 27 oz",
+    "storage": "Canned goods",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $2.08.",
+    "category": "Groceries",
+    "location": "Canned goods",
+    "staple": false
+  },
+  {
+    "item": "Fresh yellow lemon",
+    "amount": "1 lemon",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $0.68. Earlier separate lemon amount unverified.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Fresh romaine hearts",
+    "amount": "1 pack, 3 hearts",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $3.67.",
+    "category": "Groceries",
+    "location": "Refrigerator",
+    "staple": false
   }
 ]
