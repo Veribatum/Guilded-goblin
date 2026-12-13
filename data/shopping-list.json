@@ -1,188 +1,99 @@
 {
-  "weekOf": "2026-12-05",
-  "status": "Shopping completed per chef Dec 5; Bonduelle bowls replace chopped salad kit; coffee purchased separately; fresh salsa skipped",
-  "budgetGoal": "Small restock; avoid overbuying",
+  "weekOf": "2026-12-12",
+  "shoppingDay": "2026-12-13",
+  "status": "Planned for Sunday grocery run",
+  "budgetGoal": "One big meal and limited grab-and-go prep; use freezer stock to minimize waste",
   "items": [
     {
-      "item": "Coffee",
-      "quantity": "1 regular supply",
-      "store": "Preferred store",
-      "priority": "Must buy",
-      "checked": true,
-      "notes": "Purchased separately at Sam's Club Dec 5 (price/quantity not supplied)"
-    },
-    {
-      "item": "Rotisserie chicken",
-      "quantity": "1",
+      "item": "Coca-Cola",
+      "quantity": "1 flat / family's regular supply",
       "store": "Sam's Club",
       "priority": "Must buy",
-      "checked": true,
-      "notes": "2 salads plus 3–4 buffalo wraps | Purchased Sam's Dec 5"
+      "checked": false
     },
     {
-      "item": "Chopped salad kit",
-      "quantity": "1",
-      "store": "Sam's Club or Aldi",
-      "priority": "Must buy",
-      "checked": true,
-      "notes": "Covered by 2 Bonduelle chicken-guac bowl packages from Sam's; replaces chopped salad kit, no additional purchase."
-    },
-    {
-      "item": "Avocados",
-      "quantity": "3–4",
-      "store": "Aldi or Publix",
-      "priority": "Must buy",
-      "checked": true,
-      "notes": "Purchased Sam's Dec 5"
-    },
-    {
-      "item": "Fresh sprouts",
-      "quantity": "1 package",
-      "store": "Publix",
-      "priority": "Skipped / not purchased",
-      "checked": false,
-      "notes": "Not shown in receipts; chef confirmed shopping is complete, no further purchases planned."
-    },
-    {
-      "item": "Granny Smith or Cosmic Crisp apples",
-      "quantity": "1 modest bag",
-      "store": "Aldi or Sam's Club",
-      "priority": "Must buy",
-      "checked": true,
-      "notes": "Choose one type, no bananas | Purchased Sam's Dec 5 (Honeycrisp instead)"
-    },
-    {
-      "item": "Member's Mark Organic Fruit Twists",
+      "item": "Bubly or LaCroix sparkling water",
       "quantity": "1 multipack",
       "store": "Sam's Club",
       "priority": "Must buy",
-      "checked": true,
-      "notes": "Purchased Sam's Dec 5"
+      "checked": false
     },
     {
-      "item": "Archer Original Beef Minis / little meat sticks",
+      "item": "Archer mini beef sticks",
       "quantity": "1 pack",
       "store": "Sam's Club",
       "priority": "Must buy",
-      "checked": true,
-      "notes": "Purchased Sam's Dec 5"
+      "checked": false
     },
     {
-      "item": "Fresh refrigerated salsa",
+      "item": "Laundry detergent",
       "quantity": "1 container",
-      "store": "Preferred store",
-      "priority": "Skipped",
-      "checked": false,
-      "notes": "Chef explicitly skipping fresh salsa this week; organic jarred salsa purchased."
-    },
-    {
-      "item": "Cream cheese",
-      "quantity": "1 container",
-      "store": "Aldi or Publix",
+      "store": "Sam's Club or Walmart",
       "priority": "Must buy",
-      "checked": true,
-      "notes": "Purchased Sam's Dec 5"
+      "checked": false
     },
     {
-      "item": "Pretzel thins or one other small dry snack",
-      "quantity": "1 small bag, if appealing",
-      "store": "Aldi",
-      "priority": "Optional",
-      "checked": true,
-      "notes": "Purchased Sam's Dec 5 (Pringles variety pack instead)"
+      "item": "Dryer sheets",
+      "quantity": "1 box",
+      "store": "Sam's Club or Walmart",
+      "priority": "Must buy",
+      "checked": false
+    },
+    {
+      "item": "Fresh rotisserie chicken",
+      "quantity": "1",
+      "store": "Sam's Club",
+      "priority": "For lunches",
+      "checked": false,
+      "notes": "Old Dec 5 chicken is past safe refrigerated storage; replace for 2 salads and 3–4 buffalo wraps."
+    },
+    {
+      "item": "Chopped salad kit",
+      "quantity": "1 kit",
+      "store": "Sam's Club or Aldi",
+      "priority": "For lunches",
+      "checked": false,
+      "notes": "Split to just 2 salads; use chicken from fresh rotisserie."
+    },
+    {
+      "item": "Pasta for meatball marinara bake",
+      "quantity": "1 small box if not already on hand",
+      "store": "Aldi or pantry check",
+      "priority": "Conditional",
+      "checked": false,
+      "notes": "Verify dry pasta; freezer meatballs and pasta sauce already stocked."
+    },
+    {
+      "item": "Shredded mozzarella",
+      "quantity": "1 bag if not already on hand",
+      "store": "Aldi or pantry check",
+      "priority": "Conditional",
+      "checked": false,
+      "notes": "Check existing mozzarella before buying."
     }
   ],
   "doNotBuy": [
-    "Hawaiian rolls (2 packs already at home)",
-    "Ground beef and Manwich already on hand",
-    "Baby Swiss and Black Forest ham",
-    "Milk, juice, Graham Bunnies, Cheddar Bunnies, MadeGood balls, cereal bars",
-    "Bananas"
+    "Frozen potstickers",
+    "Mini wontons",
+    "Chicken broth (two homemade frozen bags listed)",
+    "Frozen meatballs",
+    "Pasta sauce",
+    "More ground beef",
+    "Extra bulk meal ingredients until current stock checked"
   ],
   "mealPlan": [
-    "Sunday: pick Dec 5 rotisserie chicken; use enough for 3–4 buffalo wraps and freeze surplus shredded chicken in meal-size bags (only deduct when confirmed prepared)",
-    "Tonight or Sunday: use rotisserie carcass for slow-cooker chicken broth (or freeze carcass if delaying); check onion/carrots/celery at home first",
-    "Broth: slow cooker with carcass, onion, carrots, celery, garlic/herbs, and water; cook on LOW 8–12 hours, strain, cool, portion into freezer bags and freeze",
-    "Monday Dec 7: easy dinner because Ami and Rhiannon have show auditions",
-    "Tuesday Dec 8: choose sloppy joes (frozen ground beef + Manwich + existing Hawaiian rolls) OR sealed mushroom ravioli with white sauce; other dinner held in reserve",
-    "Use leftover broccoli cheddar soup and Bonduelle chicken-guacamole bowls first",
-    "Keep existing charcuterie boxes; no fresh salad kit purchase necessary",
-    "Optional Cuban pinwheels later this week with existing ham and Swiss"
-  ],
-  "purchases": [
-    {
-      "store": "Panama City Sam's Club",
-      "date": "2026-12-05",
-      "total": 87.98,
-      "discounts": 1,
-      "receiptLineItems": 9,
-      "totalUnits": 10,
-      "items": [
-        {
-          "name": "Bonduelle Bistro Chicken Guac",
-          "qty": 2,
-          "total": 13.94
-        },
-        {
-          "name": "Member's Mark Organic Salsa",
-          "qty": 1,
-          "total": 7.48
-        },
-        {
-          "name": "Pringles Variety Pack",
-          "qty": 1,
-          "total": 14.98
-        },
-        {
-          "name": "Member's Mark Organic Fruit Twists",
-          "qty": 1,
-          "total": 9.98
-        },
-        {
-          "name": "Rotisserie chicken",
-          "qty": 1,
-          "total": 4.98
-        },
-        {
-          "name": "Archer Mini Beef Sticks",
-          "qty": 1,
-          "total": 15.42
-        },
-        {
-          "name": "Honeycrisp apples",
-          "qty": 1,
-          "total": 8.96
-        },
-        {
-          "name": "Philadelphia cream cheese 4-pack",
-          "qty": 1,
-          "total": 6.36
-        },
-        {
-          "name": "Avocados 5-count",
-          "qty": 1,
-          "total": 4.65
-        }
-      ]
-    },
-    {
-      "store": "Sam's Club (separate purchase)",
-      "date": "2026-12-05",
-      "total": null,
-      "items": [
-        {
-          "name": "Coffee",
-          "qty": null,
-          "total": null
-        }
-      ],
-      "notes": "Confirmed by chef; receipt not provided; do not include in $87.98 receipt."
-    }
+    "Saturday Dec 12: sloppy joes already cooked; exact leftover portions to verify",
+    "Sunday Dec 13: one big cook — meatball marinara pasta bake using frozen meatballs and sauce",
+    "Sunday Dec 13: make two chicken salads and 3–4 buffalo wraps from fresh rotisserie chicken; adjust if too much chicken",
+    "Frozen potstickers for an easy dinner",
+    "Mini wonton soup using frozen homemade broth — move broth bag to fridge the night before planned cook",
+    "Mushroom ravioli with white sauce if package still on hand/in date"
   ],
   "prepNotes": [
-    "KEY SOUS-CHEF REMINDER: When planning ANY future soup using frozen homemade broth, tell chef to take frozen stock bags out to thaw the night before; check early, before starting the cook. Chef specifically asked after Dec 2 mishap.",
-    "If sloppy joes planned Tuesday, move the appropriate frozen ground beef portion to refrigerator Monday night.",
-    "Do not count planned chicken picking, broth or frozen chicken portions as completed inventory changes until chef reports they are actually prepared.",
-    "Avoid unneeded onion purchase until checking produce drawer."
+    "Discard refrigerated whole rotisserie chicken purchased Dec 5; it has been held ~7 days.",
+    "All previous-week prepared work lunches are eaten; begin week with zero old lunch portions.",
+    "Use freezer food instead of adding another oversized meal batch.",
+    "Chef reported one frozen ground beef/meat package left after cooking sloppy joes on Saturday Dec 12.",
+    "Thaw frozen homemade broth ahead of any wonton soup night — do not forget as on previous broccoli-cheddar soup night."
   ]
 }
