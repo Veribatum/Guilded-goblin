@@ -63,14 +63,6 @@
       "notes": "Ready-made Bonduelle-style chicken-guac bowls or similar, like previous week; NOT raw chopped salad kits, and do not add more chicken to these."
     },
     {
-      "item": "Hunter's Table second meat — STEAK BITES or precooked chicken",
-      "quantity": "~1–1.5 lb steak bites OR modest precooked chicken package, only if steak bites not in freezer",
-      "store": "Sam's Club / freezer check",
-      "priority": "Must resolve before checkout",
-      "notes": "Inventory confirms sausage but NOT steak bites. Choose ONE second meat. Rotisserie chicken is allocated to lunch wraps, not automatically enough for feast.",
-      "checked": false
-    },
-    {
       "item": "Fresh lettuce or romaine for buffalo wraps",
       "quantity": "1 small head/bag only if existing romaine is no longer usable",
       "store": "Aldi / Sam's",
@@ -93,6 +85,14 @@
       "priority": "Check pantry before checkout",
       "notes": "Existing Frank's Buffalo sauce and ranch are listed; prior Moore's bottle is empty, don't assume available.",
       "checked": false
+    },
+    {
+      "item": "Member's Mark Seasoned Beef Bites, Garlic & Herb Butter",
+      "quantity": "1 package, 1.5 lb",
+      "store": "Sam's Club",
+      "priority": "For Hunter's Table",
+      "checked": false,
+      "notes": "Chosen from screenshot; $15.94 shown, in cart (not yet purchased). Pre-cooked; don't add another meat."
     }
   ],
   "doNotBuy": [
@@ -106,7 +106,7 @@
   ],
   "mealPlan": [
     "Saturday Dec 12: sloppy joes cooked; any leftovers tracked separately when quantity known",
-    "Sunday Dec 13: Brazilian-style Hunter's Table feast: sausage + ONLY steak bites (if stocked) or small precooked Sam's chicken portion; roasted pineapple, frozen flame-grilled peppers/onions, 2–3 dipping sauces. Make dinner for 3 plus around 2–3 lunch portions; scale meat to appetite.",
+    "Sunday Dec 13: Hunter's Table, fully cooked 1.5 lb garlic-herb steak bites + existing smoked sausage; roasted pineapple and peppers/onions; 2–3 dipping sauces; limited leftovers",
     "Sunday Dec 13: buy 1 fresh Sam's rotisserie chicken, shred it, make 3–4 buffalo chicken wraps; freeze unused shredded chicken promptly",
     "Buy 2 ready-made chicken-guacamole salad packages/bowls to replace chopped salad kits (actual unit count per package verify at purchase)",
     "Lunch rotation: 2–3 Hunter's Table portions + 3–4 buffalo chicken wraps + bought ready-made salads; no Cuban pinwheels this week unless needed",
@@ -125,16 +125,16 @@
     "id": "hunters-table",
     "title": "The Hunter's Table — Brazilian-Style Two-Meat Skewer Feast",
     "collection": "Hunter's Table",
-    "status": "Planned Sunday Dec 13, 2026; shop Sunday and prep",
+    "status": "Steak option chosen; package in Sam's Club cart, not yet confirmed purchased.",
     "meats": [
-      "Existing frozen smoked sausage (one batch)",
-      "Existing steak bites if present and suitable; otherwise choose a small package of precooked Sam's chicken for the SECOND meat only"
+      "Existing frozen smoked sausage",
+      "1 package Member's Mark Seasoned Beef Bites with Garlic & Herb Compound Butter, 1.5 lb, fully cooked (shown in Sam's cart; not yet marked purchased)"
     ],
     "vegetables": "Existing frozen flame-grilled peppers and onions",
     "fruit": "Roasted pineapple (check home supply; otherwise buy one small fresh pineapple or a can of chunks)",
     "extras": "2–3 sauces from stocked ranch, BBQ, sweet/spicy or garlic-based sauces, served separately",
     "yieldPlan": "Dinner for three plus approximately 2–3 packed leftover lunches (adjust meat portions to actual appetite; do not cook entire sausage supply).",
-    "notes": "Exactly two meats, not three. Old frozen Hunter's Table chicken is fully consumed; no need to buy fresh chicken specifically for this feast if steak bites are available. Fresh rotisserie chicken purchase is dedicated to buffalo wraps."
+    "notes": "Exactly TWO meats: existing sausage and seasoned beef bites, not chicken. Steak bites are already cooked and garlic-herb butter seasoned; reheat only. Fresh rotisserie chicken is for buffalo wraps. Do not mark steak purchased until checkout confirmed."
   },
   "shoppingAudit": {
     "reviewed": "2026-12-13",
