@@ -40,12 +40,12 @@
       "checked": false
     },
     {
-      "item": "Fresh rotisserie chicken",
-      "quantity": "1",
+      "item": "Sam's Club pre-cooked chicken (optional second meat)",
+      "quantity": "Enough for one meal only, if choosing chicken",
       "store": "Sam's Club",
-      "priority": "For lunches",
+      "priority": "Conditional — choose chicken OR steak bites",
       "checked": false,
-      "notes": "Old Dec 5 chicken is past safe refrigerated storage; replace for 2 salads and 3–4 buffalo wraps."
+      "notes": "For Hunter's Table 2-meat dinner only; chef may instead use existing frozen steak bites. Old Dec 5 rotisserie is unusable."
     },
     {
       "item": "Chopped salad kit",
@@ -56,12 +56,11 @@
       "notes": "Split to just 2 salads; use chicken from fresh rotisserie."
     },
     {
-      "item": "Pineapple for The Hunter's Table",
-      "quantity": "1 pineapple or canned chunks, only if none on hand",
-      "store": "Aldi / Sam's Club",
-      "priority": "Check pantry first",
-      "checked": false,
-      "notes": "Original recipe calls for fresh pineapple or well-drained canned pineapple."
+      "item": "Pineapple for Hunter's Table",
+      "quantity": "One fresh pineapple or canned pineapple chunks if not stocked",
+      "store": "Sam's Club / Aldi",
+      "priority": "Check stock then buy",
+      "checked": false
     }
   ],
   "doNotBuy": [
@@ -75,24 +74,32 @@
   ],
   "mealPlan": [
     "Saturday Dec 12: sloppy joes already cooked",
-    "Sunday Dec 13: THEMED DINNER — The Hunter's Table — One-Meal Feast, using verified freezer chicken and sausage, pineapple, two flavor variants; optional Traveler's Loaf",
-    "Sunday prep: modest ready-to-go lunches, adjusted to what is actually purchased",
-    "Easy dinner: frozen chicken potstickers",
-    "Easy dinner: mini wontons with homemade chicken broth; thaw broth bag in refrigerator the night before",
-    "Use freezer meatballs, unopened mushroom ravioli (if still in date), and remaining beef as backups"
+    "Sunday Dec 13 THEMED DINNER: Hunter's Table 2-meat skewers — frozen smoked sausage plus EITHER Sam's pre-cooked chicken OR frozen steak bites; add existing flame-grilled peppers/onions, roast pineapple, dipping sauces",
+    "Prep limited grab-and-go lunches for week with any newly purchased ingredients",
+    "Easy dinners from existing frozen chicken potstickers and mini wontons; homemade broth requires thaw notice"
   ],
   "prepNotes": [
     "Discard refrigerated whole rotisserie chicken purchased Dec 5; it has been held ~7 days.",
     "All previous-week prepared work lunches are eaten; begin week with zero old lunch portions.",
     "Use freezer food instead of adding another oversized meal batch.",
     "Chef reported one frozen ground beef/meat package left after cooking sloppy joes on Saturday Dec 12.",
-    "Thaw frozen homemade broth ahead of any wonton soup night — do not forget as on previous broccoli-cheddar soup night."
+    "Thaw frozen homemade broth ahead of any wonton soup night — do not forget as on previous broccoli-cheddar soup night.",
+    "Inventory correction Dec 12: Frozen Hunter's Table chicken already fully used; do not thaw or buy based on that entry.",
+    "Sausage confirmed frozen. Use one additional meat only: Sam's pre-cooked chicken OR freezer steak bites, not both.",
+    "Check pineapple and steak bites stock before grocery run. Frozen flame-grilled peppers/onions and sauces already available."
   ],
   "themeDinner": {
     "id": "hunters-table",
-    "title": "The Hunter's Table — One-Meal Feast",
+    "title": "The Hunter's Table — Two-Meat Skewer Feast",
     "collection": "Hunter's Table",
-    "status": "Selected for Sunday Dec 13, check freezer stock and cooked/raw labels before starting",
-    "notes": "Cook from canonical recipe in data/recipes.json; chicken + smoked sausage + pineapple, two chosen seasoning flavors. Scale to one family dinner, not bulk prep. Optional Traveler's Loaf if ingredients on hand. Do not assume frozen chicken is fully cooked."
+    "status": "Selected for Sunday Dec 13; revised by chef",
+    "meats": [
+      "Existing frozen smoked sausage",
+      "Choose exactly ONE: fresh/pre-cooked Sam's Club chicken OR existing frozen seasoned steak bites (verify stock)"
+    ],
+    "vegetables": "Use frozen flame-grilled peppers and onions already stocked",
+    "fruit": "Roasted pineapple as in previous Hunter's Table feast",
+    "extras": "Offer different dipping sauces from pantry, e.g. sweet-spicy sauce and BBQ/honeyfire; choose after inspecting inventory",
+    "notes": "Original frozen Hunter's Table chicken is USED UP. Never include it or plan thawing it. Total TWO meats only. Confirm second meat before purchase; steak bites freezer quantity unverified."
   }
 }
