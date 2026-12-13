@@ -61,6 +61,38 @@
       "priority": "Must buy",
       "checked": false,
       "notes": "Ready-made Bonduelle-style chicken-guac bowls or similar, like previous week; NOT raw chopped salad kits, and do not add more chicken to these."
+    },
+    {
+      "item": "Hunter's Table second meat — STEAK BITES or precooked chicken",
+      "quantity": "~1–1.5 lb steak bites OR modest precooked chicken package, only if steak bites not in freezer",
+      "store": "Sam's Club / freezer check",
+      "priority": "Must resolve before checkout",
+      "notes": "Inventory confirms sausage but NOT steak bites. Choose ONE second meat. Rotisserie chicken is allocated to lunch wraps, not automatically enough for feast.",
+      "checked": false
+    },
+    {
+      "item": "Fresh lettuce or romaine for buffalo wraps",
+      "quantity": "1 small head/bag only if existing romaine is no longer usable",
+      "store": "Aldi / Sam's",
+      "priority": "Check fridge before checkout",
+      "notes": "Last confirmed romaine was Nov; freshness/count not established. Buffalo wraps need crisp greens if using them.",
+      "checked": false
+    },
+    {
+      "item": "Large wrap tortillas",
+      "quantity": "1 pack only if on-hand Mission/Spinach tortillas are insufficient",
+      "store": "Aldi / Sam's",
+      "priority": "Check pantry before checkout",
+      "notes": "Last known: 8 Mission 10-inch and 3 spinach wraps, sufficient for 3–4 wraps if still on hand.",
+      "checked": false
+    },
+    {
+      "item": "Buffalo sauce",
+      "quantity": "1 bottle only if remaining Frank's ~1/2 bottle isn't enough",
+      "store": "Aldi / Sam's",
+      "priority": "Check pantry before checkout",
+      "notes": "Existing Frank's Buffalo sauce and ranch are listed; prior Moore's bottle is empty, don't assume available.",
+      "checked": false
     }
   ],
   "doNotBuy": [
@@ -103,5 +135,11 @@
     "extras": "2–3 sauces from stocked ranch, BBQ, sweet/spicy or garlic-based sauces, served separately",
     "yieldPlan": "Dinner for three plus approximately 2–3 packed leftover lunches (adjust meat portions to actual appetite; do not cook entire sausage supply).",
     "notes": "Exactly two meats, not three. Old frozen Hunter's Table chicken is fully consumed; no need to buy fresh chicken specifically for this feast if steak bites are available. Fresh rotisserie chicken purchase is dedicated to buffalo wraps."
+  },
+  "shoppingAudit": {
+    "reviewed": "2026-12-13",
+    "result": "Core 8 purchases are not by themselves guaranteed to cover the intended themed dinner and wraps: no confirmed steak bites, older lettuce record, and wrap/sauce quantity not rechecked. These are must-check items, not automatic extra purchases.",
+    "confirmed": "Frozen smoked sausage, frozen flame-grilled peppers/onions, ranch, BBQ and other dipping sauces, rotisserie chicken planned for wraps, canned/fresh pineapple on conditional list, frozen potstickers/wontons/broth remain listed.",
+    "portionGuide": "Two meats total: sausage and 1–1.5 lb of steak bites or precooked chicken for a family of 3 plus limited lunch portions, scale sausage accordingly. Lunches: 2–3 Hunter's Table portions, 3–4 wraps, approximately four premade bowls if same 2-packs as Dec 5."
   }
 }
