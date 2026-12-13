@@ -1831,10 +1831,10 @@
   },
   {
     "item": "Manwich sloppy joe sauce",
-    "amount": "2 cans (chef confirmed 'a couple' for light-cooking week Nov 28)",
+    "amount": "At least 1 can remaining if 1 of 2 used; amount used tonight unconfirmed",
     "storage": "Canned goods",
-    "priority": "Normal",
-    "notes": "Easy meal | Chef confirms at least two cans on hand; reserve for sloppy joes.",
+    "priority": "Verify",
+    "notes": "Easy meal | Chef confirms at least two cans on hand; reserve for sloppy joes. | Dec 12 chef report: Sloppy joes cooked Dec 12; can count used not specified.",
     "category": "Pantry",
     "location": "Canned cabinet",
     "staple": false
@@ -2911,10 +2911,10 @@
   },
   {
     "item": "Coca-Cola Original",
-    "amount": "1 new 35-can flat purchased Nov 29 ($18.48); previous Nov 22 flat distinct, remaining unknown",
+    "amount": "0 — out Dec 12",
     "storage": "Pantry",
-    "priority": "Normal",
-    "notes": "Sam's Club Nov 22 new Coke 35-can flat; prior Nov 14 purchase separate. | Sam's Club receipt Nov 29 2026; do not count two full flats if some consumed",
+    "priority": "Restock",
+    "notes": "Sam's Club Nov 22 new Coke 35-can flat; prior Nov 14 purchase separate. | Sam's Club receipt Nov 29 2026; do not count two full flats if some consumed | Dec 12 chef report: Need new Coke for household weekly grocery run.",
     "category": "Pantry",
     "location": "Beverage storage",
     "staple": true
@@ -2941,10 +2941,10 @@
   },
   {
     "item": "Archer Original Beef Minis",
-    "amount": "1 new package purchased Dec 5 (count on bag not verified)",
+    "amount": "Last week's supply depleted or insufficient; restock Dec 13",
     "storage": "Pantry",
-    "priority": "Normal",
-    "notes": "Sam's Club, purchased 2026-11-14 | Dec 5 direct chef confirmation: Little meat sticks everyone likes; add to Sam's shopping list. | Dec 5 Sam's receipt: CA MINI BEEF STICKS, Qty 1, $15.42. Restock; older remaining count not independently confirmed.",
+    "priority": "Restock",
+    "notes": "Sam's Club, purchased 2026-11-14 | Dec 5 direct chef confirmation: Little meat sticks everyone likes; add to Sam's shopping list. | Dec 5 Sam's receipt: CA MINI BEEF STICKS, Qty 1, $15.42. Restock; older remaining count not independently confirmed. | Dec 12 chef report: Chef wants more mini meat sticks for grab-and-go lunches and snacks.",
     "category": "Pantry",
     "location": "Snack storage",
     "staple": false
@@ -2961,10 +2961,10 @@
   },
   {
     "item": "Frozen taco meat / ground beef",
-    "amount": "Several packs were observed Nov 22; ground beef used for 3 Mexican pizza kits and one pizza, exact freezer remainder unverified",
+    "amount": "Chef reports one more package of ground beef/meat remains in freezer after Dec 12 sloppy joes (weight unconfirmed)",
     "storage": "Freezer",
-    "priority": "Verify freezer count",
-    "notes": "Nov 22 freezer photos show Member's Mark organic ground beef marked 3 single packages (1 lb each), a separate 3.16 lb beef block, and another block; appears considerably more than earlier verbal 2–3 lb estimate. Inspect pack labels/avoid duplicate counting before exact weigh-out. Reserve ~1 lb for Mexican pizzas. | AUDIT Nov 29: Ground beef browned with ~half a sweet onion and taco seasoning Nov 22. Still some frozen beef indicated; don't automatically deduct an exact pack or treat everything present.",
+    "priority": "Verify",
+    "notes": "Nov 22 freezer photos show Member's Mark organic ground beef marked 3 single packages (1 lb each), a separate 3.16 lb beef block, and another block; appears considerably more than earlier verbal 2–3 lb estimate. Inspect pack labels/avoid duplicate counting before exact weigh-out. Reserve ~1 lb for Mexican pizzas. | AUDIT Nov 29: Ground beef browned with ~half a sweet onion and taco seasoning Nov 22. Still some frozen beef indicated; don't automatically deduct an exact pack or treat everything present. | Dec 12 chef report: Ground beef used for sloppy joes tonight; 1 frozen portion/package remains by chef account. No invented weight deduction.",
     "category": "Freezer",
     "location": "Location unconfirmed",
     "staple": false
@@ -3406,10 +3406,10 @@
   },
   {
     "item": "LaCroix or similar sparkling water",
-    "amount": "Covered by new purchase Nov 22",
+    "amount": "0 — out Dec 12; replenish",
     "storage": "Shopping — Sam's Club",
-    "priority": "Covered",
-    "notes": "Purchased Bubly variety pack at Sam's Nov 22; no additional sparkling water needed."
+    "priority": "Restock",
+    "notes": "Purchased Bubly variety pack at Sam's Nov 22; no additional sparkling water needed. | Dec 12 chef report: Prior stock consumed; avoid double-counting with Bubly entry."
   },
   {
     "item": "Fruit snacks",
@@ -3595,10 +3595,10 @@
   },
   {
     "item": "Bubly sparkling water variety pack",
-    "amount": "1 new 24-pack of 12 oz cans purchased Nov 29 ($10.48); prior stock unverified",
+    "amount": "0 — out Dec 12",
     "storage": "Pantry",
-    "notes": "Sparkling water replaces LaCroix need. | Sam's Club receipt Nov 29 2026, Qty 1, $10.48",
-    "priority": "Normal"
+    "notes": "Sparkling water replaces LaCroix need. | Sam's Club receipt Nov 29 2026, Qty 1, $10.48 | Dec 12 chef report: Need bubbly/fizzy water; Bubly or LaCroix acceptable.",
+    "priority": "Restock"
   },
   {
     "item": "Hefty 28 oz containers",
@@ -3899,10 +3899,10 @@
   },
   {
     "item": "Charcuterie lunch boxes — Nov 29",
-    "amount": "3–4 prepared boxes remain, chef plans to use",
+    "amount": "0 prepared lunches remaining — all lunches eaten by Dec 12",
     "storage": "Refrigerator",
-    "priority": "Use first",
-    "notes": "Chef photo Nov 29: six divided containers with 3 flavors of Aldi salami, prosciutto, cubed smoked Gouda and cheddar, and folded Baby Swiss. Meat and cheese portions not individually weighed. Crackers in separate Ziploc bags once packed. | Nov 29 photo: olives added in separate lidded condiment cups, keeping brine away from meats and cheeses; crackers still intended separately. | Nov 29 chef confirmed crackers bagged and packed with the boxes. | Dec 5: chef estimates 3–4 uneaten; prepared 6 days ago with deli meat. Do not schedule as next-week lunches; discard if refrigerated continuously since Nov 29. | Dec 5 direct chef confirmation: Chef explicitly states boxes are fine; respect available stock assessment. Prepared November 29; no automatic discard.",
+    "priority": "Used",
+    "notes": "Chef photo Nov 29: six divided containers with 3 flavors of Aldi salami, prosciutto, cubed smoked Gouda and cheddar, and folded Baby Swiss. Meat and cheese portions not individually weighed. Crackers in separate Ziploc bags once packed. | Nov 29 photo: olives added in separate lidded condiment cups, keeping brine away from meats and cheeses; crackers still intended separately. | Nov 29 chef confirmed crackers bagged and packed with the boxes. | Dec 5: chef estimates 3–4 uneaten; prepared 6 days ago with deli meat. Do not schedule as next-week lunches; discard if refrigerated continuously since Nov 29. | Dec 5 direct chef confirmation: Chef explicitly states boxes are fine; respect available stock assessment. Prepared November 29; no automatic discard. | Dec 12 chef report: Chef confirms all work lunches eaten, reset to 0.",
     "category": "Prepared Meals",
     "location": "Meal prep",
     "staple": false
@@ -3939,10 +3939,10 @@
   },
   {
     "item": "Sealed mushroom ravioli",
-    "amount": "1 sealed package on hand",
+    "amount": "Check availability and package date before planning",
     "storage": "Refrigerator",
-    "priority": "Normal",
-    "notes": "Dec 5 chef: Use for optional mushroom ravioli with white sauce this week.",
+    "priority": "Verify",
+    "notes": "Dec 5 chef: Use for optional mushroom ravioli with white sauce this week. | Dec 12 chef report: Last confirmed sealed Dec 5; not reconfirmed Dec 12.",
     "category": "Fridge",
     "location": "Verify",
     "staple": false
@@ -3979,10 +3979,10 @@
   },
   {
     "item": "Bonduelle Bistro Chicken Guac bowls",
-    "amount": "2 purchased packages (each pictured as 2-pack; likely 4 bowls)",
+    "amount": "0 prepared bowls remaining — all lunches eaten this week",
     "storage": "Refrigerator",
-    "priority": "Normal",
-    "notes": "Dec 5 Sam's receipt: BOWL CHICKEN GUAC, Qty 2, line $13.94. Premade chicken + guacamole bowls; distinct from salad kits. | Dec 5 chef confirmed the two purchased packages REPLACE the planned chopped salad kit. No separate chopped salad kit needed.",
+    "priority": "Used",
+    "notes": "Dec 5 Sam's receipt: BOWL CHICKEN GUAC, Qty 2, line $13.94. Premade chicken + guacamole bowls; distinct from salad kits. | Dec 5 chef confirmed the two purchased packages REPLACE the planned chopped salad kit. No separate chopped salad kit needed. | Dec 12 chef report: Dec 5 pre-made lunch salads/bowls fully consumed per chef.",
     "category": "Fridge",
     "location": "Verify",
     "staple": false
@@ -4009,10 +4009,10 @@
   },
   {
     "item": "Sam's Club rotisserie chicken — Dec 5",
-    "amount": "1 cooked rotisserie chicken, not yet shredded",
+    "amount": "0 usable — refrigerated whole since Dec 5; discard",
     "storage": "Refrigerator",
-    "priority": "Normal",
-    "notes": "Dec 5 Sam's receipt: ROTTISSERIE CHICKEN, Qty 1, $4.98. Reserve for this week's salads and buffalo wraps.",
+    "priority": "Discard",
+    "notes": "Dec 5 Sam's receipt: ROTTISSERIE CHICKEN, Qty 1, $4.98. Reserve for this week's salads and buffalo wraps. | Dec 12 chef report: Chef confirms it was never picked or frozen, sat in original fridge container for seven days. Do not plan meals from this chicken.",
     "category": "Fridge",
     "location": "Verify",
     "staple": false
@@ -4036,5 +4036,35 @@
     "category": "Fridge",
     "location": "Verify",
     "staple": false
+  },
+  {
+    "item": "Laundry detergent",
+    "amount": "Out or low — buy on Dec 13 grocery run",
+    "storage": "Household supplies",
+    "priority": "Restock",
+    "notes": "Dec 12 chef specifically requested laundry detergent.",
+    "category": "Household",
+    "location": "Unconfirmed",
+    "staple": true
+  },
+  {
+    "item": "Dryer sheets",
+    "amount": "Out or low — buy on Dec 13 grocery run",
+    "storage": "Household supplies",
+    "priority": "Restock",
+    "notes": "Dec 12 chef specifically requested dryer sheets.",
+    "category": "Household",
+    "location": "Unconfirmed",
+    "staple": true
+  },
+  {
+    "item": "Sloppy joes — Dec 12",
+    "amount": "Cooked tonight; servings left unconfirmed",
+    "storage": "Refrigerator (leftovers if any)",
+    "priority": "Verify",
+    "notes": "Dec 12 chef confirms sloppy joes cooked; exact ground-beef quantity, Manwich cans and Hawaiian rolls consumed not specified.",
+    "category": "Household",
+    "location": "Unconfirmed",
+    "staple": true
   }
 ]
