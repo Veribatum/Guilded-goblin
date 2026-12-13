@@ -2,7 +2,7 @@
   "weekOf": "2026-12-12",
   "shoppingDay": "2026-12-13",
   "status": "Planned for Sunday grocery run",
-  "budgetGoal": "One big meal and limited grab-and-go prep; use freezer stock to minimize waste",
+  "budgetGoal": "Scale down Sunday Brazilian-style two-meat Hunter's Table, produce 2–3 packed leftover lunches, plus 3–4 buffalo wraps and 2 ready-made salad-kit packages; minimize waste.",
   "items": [
     {
       "item": "Coca-Cola",
@@ -40,27 +40,27 @@
       "checked": false
     },
     {
-      "item": "Sam's Club pre-cooked chicken (optional second meat)",
-      "quantity": "Enough for one meal only, if choosing chicken",
-      "store": "Sam's Club",
-      "priority": "Conditional — choose chicken OR steak bites",
-      "checked": false,
-      "notes": "For Hunter's Table 2-meat dinner only; chef may instead use existing frozen steak bites. Old Dec 5 rotisserie is unusable."
-    },
-    {
-      "item": "Chopped salad kit",
-      "quantity": "1 kit",
-      "store": "Sam's Club or Aldi",
-      "priority": "For lunches",
-      "checked": false,
-      "notes": "Split to just 2 salads; use chicken from fresh rotisserie."
-    },
-    {
       "item": "Pineapple for Hunter's Table",
       "quantity": "One fresh pineapple or canned pineapple chunks if not stocked",
       "store": "Sam's Club / Aldi",
       "priority": "Check stock then buy",
       "checked": false
+    },
+    {
+      "item": "Fresh Sam's Club rotisserie chicken",
+      "quantity": "1 chicken",
+      "store": "Sam's Club",
+      "priority": "Must buy",
+      "checked": false,
+      "notes": "Dedicated to shredded buffalo chicken wraps; strip promptly and refrigerate/freeze surplus. Replace Dec 5 chicken; do not count old chicken."
+    },
+    {
+      "item": "Premade salad kits/bowls",
+      "quantity": "2 packages",
+      "store": "Sam's Club",
+      "priority": "Must buy",
+      "checked": false,
+      "notes": "Ready-made Bonduelle-style chicken-guac bowls or similar, like previous week; NOT raw chopped salad kits, and do not add more chicken to these."
     }
   ],
   "doNotBuy": [
@@ -73,33 +73,35 @@
     "Extra bulk meal ingredients until current stock checked"
   ],
   "mealPlan": [
-    "Saturday Dec 12: sloppy joes already cooked",
-    "Sunday Dec 13 THEMED DINNER: Hunter's Table 2-meat skewers — frozen smoked sausage plus EITHER Sam's pre-cooked chicken OR frozen steak bites; add existing flame-grilled peppers/onions, roast pineapple, dipping sauces",
-    "Prep limited grab-and-go lunches for week with any newly purchased ingredients",
-    "Easy dinners from existing frozen chicken potstickers and mini wontons; homemade broth requires thaw notice"
+    "Saturday Dec 12: sloppy joes cooked; any leftovers tracked separately when quantity known",
+    "Sunday Dec 13: Brazilian-style Hunter's Table feast: sausage + ONLY steak bites (if stocked) or small precooked Sam's chicken portion; roasted pineapple, frozen flame-grilled peppers/onions, 2–3 dipping sauces. Make dinner for 3 plus around 2–3 lunch portions; scale meat to appetite.",
+    "Sunday Dec 13: buy 1 fresh Sam's rotisserie chicken, shred it, make 3–4 buffalo chicken wraps; freeze unused shredded chicken promptly",
+    "Buy 2 ready-made chicken-guacamole salad packages/bowls to replace chopped salad kits (actual unit count per package verify at purchase)",
+    "Lunch rotation: 2–3 Hunter's Table portions + 3–4 buffalo chicken wraps + bought ready-made salads; no Cuban pinwheels this week unless needed",
+    "Easy dinner fallback: frozen chicken potstickers or mini wontons; thaw homemade broth in fridge the night before wonton soup"
   ],
   "prepNotes": [
-    "Discard refrigerated whole rotisserie chicken purchased Dec 5; it has been held ~7 days.",
-    "All previous-week prepared work lunches are eaten; begin week with zero old lunch portions.",
-    "Use freezer food instead of adding another oversized meal batch.",
-    "Chef reported one frozen ground beef/meat package left after cooking sloppy joes on Saturday Dec 12.",
-    "Thaw frozen homemade broth ahead of any wonton soup night — do not forget as on previous broccoli-cheddar soup night.",
-    "Inventory correction Dec 12: Frozen Hunter's Table chicken already fully used; do not thaw or buy based on that entry.",
-    "Sausage confirmed frozen. Use one additional meat only: Sam's pre-cooked chicken OR freezer steak bites, not both.",
-    "Check pineapple and steak bites stock before grocery run. Frozen flame-grilled peppers/onions and sauces already available."
+    "Chef explicitly selects scaled-down Brazilian steakhouse style Hunter's Table; TWO meats only: frozen sausage plus steak bites if stocked, otherwise precooked chicken. Do not add three meats.",
+    "Frozen Hunter's Table chicken has been fully used. Do not treat it as freezer stock.",
+    "The rotisserie chicken purchased Dec 5 remained unpicked and refrigerated for seven days; exclude it from food prep and discard; new one purchased Dec 13 is for buffalo chicken wraps.",
+    "Make 2–3 Hunter's Table leftover lunches, 3–4 buffalo wraps, and buy two premade salad packages; avoid excessive additional prep.",
+    "Frozen flame-grilled peppers/onions and dip sauces are already stocked. Check pineapple before shopping.",
+    "For any wonton soup, remind chef to move frozen homemade chicken broth to refrigerator the night before.",
+    "Only record quantities as cooked, frozen or purchased after chef confirms those actions."
   ],
   "themeDinner": {
     "id": "hunters-table",
-    "title": "The Hunter's Table — Two-Meat Skewer Feast",
+    "title": "The Hunter's Table — Brazilian-Style Two-Meat Skewer Feast",
     "collection": "Hunter's Table",
-    "status": "Selected for Sunday Dec 13; revised by chef",
+    "status": "Planned Sunday Dec 13, 2026; shop Sunday and prep",
     "meats": [
-      "Existing frozen smoked sausage",
-      "Choose exactly ONE: fresh/pre-cooked Sam's Club chicken OR existing frozen seasoned steak bites (verify stock)"
+      "Existing frozen smoked sausage (one batch)",
+      "Existing steak bites if present and suitable; otherwise choose a small package of precooked Sam's chicken for the SECOND meat only"
     ],
-    "vegetables": "Use frozen flame-grilled peppers and onions already stocked",
-    "fruit": "Roasted pineapple as in previous Hunter's Table feast",
-    "extras": "Offer different dipping sauces from pantry, e.g. sweet-spicy sauce and BBQ/honeyfire; choose after inspecting inventory",
-    "notes": "Original frozen Hunter's Table chicken is USED UP. Never include it or plan thawing it. Total TWO meats only. Confirm second meat before purchase; steak bites freezer quantity unverified."
+    "vegetables": "Existing frozen flame-grilled peppers and onions",
+    "fruit": "Roasted pineapple (check home supply; otherwise buy one small fresh pineapple or a can of chunks)",
+    "extras": "2–3 sauces from stocked ranch, BBQ, sweet/spicy or garlic-based sauces, served separately",
+    "yieldPlan": "Dinner for three plus approximately 2–3 packed leftover lunches (adjust meat portions to actual appetite; do not cook entire sausage supply).",
+    "notes": "Exactly two meats, not three. Old frozen Hunter's Table chicken is fully consumed; no need to buy fresh chicken specifically for this feast if steak bites are available. Fresh rotisserie chicken purchase is dedicated to buffalo wraps."
   }
 }
