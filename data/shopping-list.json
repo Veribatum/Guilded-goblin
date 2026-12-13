@@ -129,7 +129,8 @@
     "Dec 13 Kinder's Buttery Buffalo sauce was displayed in shopping cart but not among visibly purchased items; user may confirm later.",
     "Dec 13 Walmart app shows 14 shopped lines, but screenshots reveal only 13 lines plus substituted Chef salad; unshown entry not invented.",
     "Dec 13 chef confirmed Caprese tortellini salad is one of the week's planned lunch/dinner meals, alongside buffalo wraps, leftovers and four premade salads. Do not treat tortellini as standby only or shop duplicate ingredients.",
-    "Scale tortellini prep to one 24oz pack first to avoid repeat of excessive batch size; preserve second pack unopened unless needed."
+    "Scale tortellini prep to one 24oz pack first to avoid repeat of excessive batch size; preserve second pack unopened unless needed.",
+    "Authoritative Caprese source: https://lemonsandzest.com/tortellini-caprese-salad/; source TOSSES balsamic vinegar with olive oil and salad, THEN optional glaze finishing. Do not substitute glaze for vinegar."
   ],
   "themeDinner": {
     "id": "hunters-table",
@@ -198,21 +199,26 @@
     }
   ],
   "secondMeal": {
-    "title": "Caprese Tortellini Salad",
-    "status": "Planned; not yet cooked",
-    "initialBatch": "Use 1 of 2 purchased 24-oz tortellini packages to avoid overpreparing",
-    "ingredientsAlreadyPurchased": [
-      "Five-cheese tortellini",
-      "BelGioioso mozzarella pearls",
-      "Fresh basil"
+    "title": "Lemons & Zest — Tortellini Caprese Salad (chef adaptation)",
+    "status": "Planned; no ingredients deducted",
+    "author": "Lorie Yarro",
+    "sourceUrl": "https://lemonsandzest.com/tortellini-caprese-salad/",
+    "sourceMethod": "Cook and cool tortellini; add tomatoes, spinach, mozzarella pearls, fresh basil and minced garlic; TOSS with olive oil, liquid balsamic vinegar, Italian seasoning, salt and pepper. Chill. Toss again before serving; optional balsamic GLAZE drizzled just before serving per original recipe.",
+    "chefSubstitution": "Use Sunset Angel Sweet mini tomatoes, halved, in place of cherry tomatoes. Use Monari Federzoni classic balsamic glaze for optional serving glaze. Do NOT substitute glaze for the balsamic VINEGAR mixed into salad.",
+    "batch": "1 purchased 24oz cheese tortellini pack; scale original 20oz recipe by 1.2; keep second 24oz pack untouched",
+    "ingredients": [
+      "24 oz five-cheese tortellini",
+      "~12 oz halved Angel Sweet mini tomatoes (or amount available)",
+      "~9–10 oz mozzarella pearls (1×8oz pack plus a little from second if desired)",
+      "~1¼ cups chopped fresh spinach",
+      "~⅓–⅔ cup chopped fresh basil",
+      "~½ cup plus 1½ tbsp extra virgin olive oil (~0.6 cup)",
+      "2 tbsp plus 1 tsp liquid balsamic vinegar (NOT glaze)",
+      "4–5 minced garlic cloves",
+      "~1 tsp Italian seasoning",
+      "~⅝ tsp each salt and pepper",
+      "Optional Monari classic balsamic glaze over salad when serving"
     ],
-    "pantryIngredients": [
-      "Olive oil",
-      "Balsamic reduction/vinegar",
-      "Salt and pepper"
-    ],
-    "notes": "Chef identified on-hand mini tomatoes and Monari balsamic glaze by photos Dec 13; no further shopping needed. Do not deduct ingredients until prepared.",
-    "tomato": "Use confirmed Sunset Angel Sweet mini tomatoes (halved) instead of Roma tomatoes",
-    "dressing": "2 tbsp extra virgin olive oil, season with salt and pepper, then drizzle 1–2 tbsp Monari Federzoni Classic Balsamic Glaze over finished salad to taste; no extra balsamic vinegar necessary"
+    "note": "If only flavored balsamic vinegar available, chef should choose whether to substitute (fig balsamic likely closer than whiskey-satsuma), or purchase plain balsamic for exact recipe. The previous assistant incorrectly said to skip vinegar and use glaze alone."
   }
 }
