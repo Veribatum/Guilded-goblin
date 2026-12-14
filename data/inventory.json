@@ -4079,10 +4079,10 @@
   },
   {
     "item": "Member's Mark five-cheese tortellini",
-    "amount": "1 two-pack, 24 oz each (48 oz total)",
+    "amount": "1 unopened 24 oz package remaining from 2-pack",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Sam's $9.53. Check package instructions/storage.",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $9.53. Check package instructions/storage. | Dec 13 confirmed Caprese preparation: One 24 oz package cooked and mixed into Caprese salad.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -4149,10 +4149,10 @@
   },
   {
     "item": "Fresh basil leaves",
-    "amount": "1 clamshell 1.5 oz",
+    "amount": "Some leaves/stems may remain; exact amount unconfirmed",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $3.58.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $3.58. | Dec 13 confirmed Caprese preparation: Chef added basil liberally to tortellini Caprese, quantity not measured.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -4219,10 +4219,10 @@
   },
   {
     "item": "BelGioioso fresh mozzarella pearls",
-    "amount": "2 × 8 oz packages",
+    "amount": "At least 1 unopened 8 oz package should remain if one was used; precise use not verified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $9.88 total.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $9.88 total. | Dec 13 confirmed Caprese preparation: Chef confirms mozzarella pearls in salad but package quantity not explicitly confirmed.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -4289,10 +4289,10 @@
   },
   {
     "item": "Sunset Angel Sweet mini tomatoes",
-    "amount": "Partially used container, enough for Caprese (exact count unverified)",
+    "amount": "0 remaining of prior open container (chef used all remaining mini tomatoes in Caprese)",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Dec 13 chef photo: confirmed Angel Sweet mini tomatoes are being substituted for newly purchased Roma tomatoes in Caprese tortellini; halve for salad, don't count as purchased now.",
+    "notes": "Dec 13 chef photo: confirmed Angel Sweet mini tomatoes are being substituted for newly purchased Roma tomatoes in Caprese tortellini; halve for salad, don't count as purchased now. | Dec 13 confirmed Caprese preparation: Chef explicitly used all remaining approximately half of 2 lb container, ~1 lb estimated; photo confirms halved mini tomatoes in salad.",
     "category": "Produce",
     "location": "Refrigerator",
     "staple": false
@@ -4305,6 +4305,16 @@
     "notes": "Dec 13 chef photo confirmed Monari Federzoni Glaze with Balsamic Vinegar of Modena. Use as Caprese tortellini finishing drizzle; distinct from nearly empty traditional balsamic reduction.",
     "category": "Condiments",
     "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Caprese tortellini salad — Dec 13",
+    "amount": "1 prepared batch using 24 oz tortellini; portions not yet counted",
+    "storage": "Refrigerator once portioned",
+    "priority": "Use first",
+    "notes": "Dec 13 chef photo confirms prepared mixed tortellini Caprese with all remaining Angel Sweet mini tomatoes, fresh basil (NO spinach), mozzarella pearls, oil, The Olive Tap fig balsamic vinegar (finished bottle) and Italian seasoning; being portioned into lunch containers. Exact counts and seasonings used beyond Italian seasoning unverified.",
+    "category": "Prepared meals",
+    "location": "Refrigerator after portioning",
     "staple": false
   }
 ]
