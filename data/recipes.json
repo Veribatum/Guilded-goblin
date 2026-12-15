@@ -814,5 +814,54 @@
       "Optional: add Monari balsamic glaze at serving time as a finish, as in the source recipe."
     ],
     "notes": " Dec 13 chef explicitly omitted spinach and confirmed fresh basil only."
+  },
+  {
+    "id": "irish-beef-guinness-stew-recipetin",
+    "title": "Irish Beef & Guinness Stew — RecipeTin Eats",
+    "collection": "Middle-earth Feasts",
+    "emoji": "🍲",
+    "description": "Special dinner planned for Ami's mother arriving December 28, 2026. Follow Nagi Maehashi's RecipeTin Eats recipe; deep Guinness gravy and large, fall-apart chuck beef chunks.",
+    "yield": "6 servings",
+    "time": "Prep 10 minutes; cook about 3 hours",
+    "sourceUrl": "https://www.recipetineats.com/irish-beef-and-guinness-stew/",
+    "author": "Nagi Maehashi",
+    "sourceCredit": "RecipeTin Eats — Irish Beef and Guinness Stew; original source is authoritative for method and updates",
+    "keyIngredients": [
+      "beef chuck",
+      "Guinness",
+      "bacon",
+      "onion",
+      "carrots",
+      "celery",
+      "chicken broth",
+      "thyme"
+    ],
+    "ingredients": [
+      "2 tablespoons olive oil",
+      "2½ lb boneless beef chuck or boneless short rib, cut in large 2-inch chunks",
+      "¾ teaspoon each salt and black pepper",
+      "3 garlic cloves, minced",
+      "2 onions, chopped",
+      "6 oz bacon (or pancetta/speck), diced",
+      "3 tablespoons all-purpose flour",
+      "14.9 fl oz (440 ml) Guinness stout",
+      "4 tablespoons tomato paste",
+      "3 cups chicken broth/stock (or beef broth)",
+      "3 carrots, sliced about ½ inch thick",
+      "2 large celery stalks, chunky cut",
+      "2 bay leaves",
+      "3 fresh thyme sprigs (or 1 teaspoon dried thyme)",
+      "Mashed potatoes to serve (source's serving suggestion)"
+    ],
+    "steps": [
+      "Cut beef into generous 2-inch pieces; season and thoroughly sear in batches in a heavy pot, setting browned beef aside.",
+      "In the same pot, soften chopped onions and garlic over medium heat, then cook diced bacon until browned. Stir in carrots and celery.",
+      "Stir flour through the vegetables and bacon for about a minute.",
+      "Blend Guinness, broth, and tomato paste into the pot, scraping up browned bits; add thyme and bay leaves. Return the beef and its juices. Liquid should roughly cover the meat.",
+      "Cover and maintain a gentle simmer about 2 hours, then uncover for another 30–45 minutes, until beef easily falls apart and sauce becomes slightly thicker.",
+      "Remove herbs and adjust seasoning; serve over creamy mashed potatoes. For the complete canonical instructions and alternative oven/slow cooker/pressure cooker directions, refer to the linked RecipeTin Eats page."
+    ],
+    "notes": "Planned for Ami's mother visiting from Dec 28, 2026; cooking day not chosen. NOTE recipe's slow cooker variation uses only 2 cups broth instead of 3, and 8 hours on LOW after stove-top searing/sauteing. Verify shopping supplies; Guinness and chuck likely need purchasing. IMPORTANT: Remind chef to defrost existing homemade frozen chicken stock in refrigerator before intended cook day. Don't treat as cooked or deduct from inventory.",
+    "status": "Planned — special guest dinner"
   }
 ]
