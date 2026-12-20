@@ -11,20 +11,20 @@
   },
   {
     "item": "Granny Smith apples",
-    "amount": "Restock fresh apples",
+    "amount": "0 — restock",
     "storage": "Refrigerator",
     "priority": "Restock",
-    "notes": "Chef restocked preferred Granny Smith apples. Previous remainder uncertain. | Dec 5 direct chef confirmation: Granny Smith preferred; Cosmic Crisp acceptable alternate. Bananas often spoil; don't buy bananas.",
+    "notes": "Chef restocked preferred Granny Smith apples. Previous remainder uncertain. | Dec 5 direct chef confirmation: Granny Smith preferred; Cosmic Crisp acceptable alternate. Bananas often spoil; don't buy bananas. | Dec 20 chef confirmation: Out of apples; preferred Granny Smith.",
     "category": "Fridge",
     "location": "Top right shelf",
     "staple": false
   },
   {
     "item": "Ranch",
-    "amount": "Running low; exact volume not measured",
+    "amount": "Running low — restock",
     "storage": "Refrigerator",
     "priority": "Restock next trip",
-    "notes": "Wraps, salads, buffalo meals | Dec 13 photo confirms 5 ranch portion cups packed with wraps. | Dec 13 chef direct confirmation: Chef confirms ranch running low after filling dip cups for five buffalo chicken wraps.",
+    "notes": "Wraps, salads, buffalo meals | Dec 13 photo confirms 5 ranch portion cups packed with wraps. | Dec 13 chef direct confirmation: Chef confirms ranch running low after filling dip cups for five buffalo chicken wraps. | Dec 20 chef confirmation: Ranch low after last week's lunches.",
     "category": "Fridge",
     "location": "Top right shelf",
     "staple": true
@@ -161,10 +161,10 @@
   },
   {
     "item": "Buffalo chicken wraps",
-    "amount": "5 freshly prepared and boxed Dec 13, 2026, with separate ranch cups",
+    "amount": "0 remaining",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Five smaller buffalo wraps from one entire Publix pre-shredded chicken pack, buffalo sauce, celery and tortillas, no cheese; ranch separately. Made Nov 15; refrigerated and consume/freeze within safe leftover window. Older wrap stock still unverified. | Dec 13 photo confirms FIVE finished buffalo chicken wraps in individual black meal-prep trays, with ranch cups packed separately; ~2 cups shredded Dec 13 rotisserie chicken, Frank's Buffalo Wings Sauce and butter, whole romaine leaves, large sun-dried tomato basil tortillas.",
+    "notes": "Five smaller buffalo wraps from one entire Publix pre-shredded chicken pack, buffalo sauce, celery and tortillas, no cheese; ranch separately. Made Nov 15; refrigerated and consume/freeze within safe leftover window. Older wrap stock still unverified. | Dec 13 photo confirms FIVE finished buffalo chicken wraps in individual black meal-prep trays, with ranch cups packed separately; ~2 cups shredded Dec 13 rotisserie chicken, Frank's Buffalo Wings Sauce and butter, whole romaine leaves, large sun-dried tomato basil tortillas. | Dec 20 chef confirmation: Dec 13 five wraps all eaten.",
     "category": "Fridge",
     "location": "Middle left shelf",
     "staple": false
@@ -421,10 +421,10 @@
   },
   {
     "item": "Romaine hearts",
-    "amount": "Lots/remaining romaine after lunch prep; verify count",
+    "amount": "No usable remainder confirmed",
     "storage": "Refrigerator",
     "priority": "Use soon",
-    "notes": "Used for shrimp boats and wraps; good for spring roll cucumber salads",
+    "notes": "Used for shrimp boats and wraps; good for spring roll cucumber salads | Dec 20 chef confirmation: Chef reports fridge essentially empty except one to-go salad.",
     "category": "Fridge",
     "location": "Right crisper",
     "staple": true
@@ -1081,10 +1081,10 @@
   },
   {
     "item": "Chicken potstickers",
-    "amount": "1 full bag confirmed Nov 22, not identified as the mini wontons used in soup; Nov 29 count not reconfirmed",
+    "amount": "On hand; quantity verify",
     "storage": "Freezer",
     "priority": "Normal",
-    "notes": "Gyoza/dumpling nights | Chef reconfirmed Nov 22: full frozen bag on hand. Keep for another meal; do not buy duplicates. | AUDIT Nov 29: Wonton soup used *mini wontons* rather than claiming this separate full chicken potsticker bag was used; avoid conflating items. | Audit correction: no evidence this separate chicken potsticker bag was cooked on Nov 22; preserve prior confirmed count.",
+    "notes": "Gyoza/dumpling nights | Chef reconfirmed Nov 22: full frozen bag on hand. Keep for another meal; do not buy duplicates. | AUDIT Nov 29: Wonton soup used *mini wontons* rather than claiming this separate full chicken potsticker bag was used; avoid conflating items. | Audit correction: no evidence this separate chicken potsticker bag was cooked on Nov 22; preserve prior confirmed count. | Dec 20 chef confirmation: Chef confirms potstickers available.",
     "category": "Freezer",
     "location": "Bottom shelf",
     "staple": true
@@ -2101,10 +2101,10 @@
   },
   {
     "item": "Bagels",
-    "amount": "3",
+    "amount": "5 remaining",
     "storage": "Oil shelf",
     "priority": "Use soon",
-    "notes": "Counter bread",
+    "notes": "Counter bread | Dec 20 chef confirmation: Chef counted five bagels.",
     "category": "Pantry",
     "location": "Oil/vinegar area",
     "staple": false
@@ -2951,30 +2951,30 @@
   },
   {
     "item": "Frozen beef meatballs",
-    "amount": "~1/2 bag remaining",
+    "amount": "On hand; quantity verify",
     "storage": "Freezer",
     "priority": "Normal",
-    "notes": "Half bag used in homemade pizza rolls last week",
+    "notes": "Half bag used in homemade pizza rolls last week | Dec 20 chef confirmation: Chef confirms meatballs available in freezer.",
     "category": "Freezer",
     "location": "Location unconfirmed",
     "staple": false
   },
   {
     "item": "Frozen taco meat / ground beef",
-    "amount": "Chef reports one more package of ground beef/meat remains in freezer after Dec 12 sloppy joes (weight unconfirmed)",
+    "amount": "1 remaining package (weight unknown)",
     "storage": "Freezer",
     "priority": "Verify",
-    "notes": "Nov 22 freezer photos show Member's Mark organic ground beef marked 3 single packages (1 lb each), a separate 3.16 lb beef block, and another block; appears considerably more than earlier verbal 2–3 lb estimate. Inspect pack labels/avoid duplicate counting before exact weigh-out. Reserve ~1 lb for Mexican pizzas. | AUDIT Nov 29: Ground beef browned with ~half a sweet onion and taco seasoning Nov 22. Still some frozen beef indicated; don't automatically deduct an exact pack or treat everything present. | Dec 12 chef report: Ground beef used for sloppy joes tonight; 1 frozen portion/package remains by chef account. No invented weight deduction.",
+    "notes": "Nov 22 freezer photos show Member's Mark organic ground beef marked 3 single packages (1 lb each), a separate 3.16 lb beef block, and another block; appears considerably more than earlier verbal 2–3 lb estimate. Inspect pack labels/avoid duplicate counting before exact weigh-out. Reserve ~1 lb for Mexican pizzas. | AUDIT Nov 29: Ground beef browned with ~half a sweet onion and taco seasoning Nov 22. Still some frozen beef indicated; don't automatically deduct an exact pack or treat everything present. | Dec 12 chef report: Ground beef used for sloppy joes tonight; 1 frozen portion/package remains by chef account. No invented weight deduction. | Dec 20 chef confirmation: Chef confirms roughly one more thing of beef.",
     "category": "Freezer",
     "location": "Location unconfirmed",
     "staple": false
   },
   {
     "item": "Bibigo mini chicken & vegetable wontons",
-    "amount": "Nov 22 wonton soup used mini wontons; remaining frozen quantity unverified",
+    "amount": "On hand; quantity verify",
     "storage": "Freezer",
     "priority": "Opened / verify",
-    "notes": "Confirmed freezer stock | AUDIT Nov 29: Prepared 4 wonton soup portions, wontons separate from broth; verify bag count. Could overlap Member's Mark mini wonton entry.",
+    "notes": "Confirmed freezer stock | AUDIT Nov 29: Prepared 4 wonton soup portions, wontons separate from broth; verify bag count. Could overlap Member's Mark mini wonton entry. | Dec 20 chef confirmation: Chef plans mini wonton salads this week; verify exact package and amount.",
     "category": "Freezer",
     "location": "Location unconfirmed",
     "staple": false
@@ -3413,10 +3413,10 @@
   },
   {
     "item": "Fruit snacks",
-    "amount": "Restock Member's Mark fruit twists",
+    "amount": "Running low — restock",
     "storage": "Shopping — Sam's Club / Aldi",
     "priority": "Restock",
-    "notes": "Purchased Member's Mark Organic Fruit Twists Nov 22; no duplicate fruit snacks needed. | Dec 5 direct chef confirmation: Old Covered label stale; chef requests fresh multipack."
+    "notes": "Purchased Member's Mark Organic Fruit Twists Nov 22; no duplicate fruit snacks needed. | Dec 5 direct chef confirmation: Old Covered label stale; chef requests fresh multipack. | Dec 20 chef confirmation: Fruit snacks running low; meat sticks sufficient."
   },
   {
     "item": "Cosmic Crisp apples",
@@ -3819,10 +3819,10 @@
   },
   {
     "item": "Hawaiian rolls",
-    "amount": "2 packages on hand (purchased Nov 28); reserved for sloppy joes",
-    "storage": "Pantry / bread storage",
+    "amount": "1 full package frozen",
+    "storage": "Freezer",
     "priority": "Normal",
-    "notes": "Chef confirmed already purchased yesterday, for Manwich sliders. | Dec 5 direct chef confirmation: Two packages already purchased; do NOT put on shopping list.",
+    "notes": "Chef confirmed already purchased yesterday, for Manwich sliders. | Dec 5 direct chef confirmation: Two packages already purchased; do NOT put on shopping list. | Dec 20 chef confirmation: Chef froze remaining package of mini-sub King's Hawaiian rolls.",
     "category": "Bakery",
     "location": "Bread storage",
     "staple": false
@@ -3999,10 +3999,10 @@
   },
   {
     "item": "Pringles Variety Pack snack cups",
-    "amount": "1 variety pack (6 flavors)",
+    "amount": "1 box remaining",
     "storage": "Pantry",
     "priority": "Normal",
-    "notes": "Dec 5 Sam's receipt: PRINGLES VP 6FL, Qty 1, $14.98. Fills optional extra dry snack purchase.",
+    "notes": "Dec 5 Sam's receipt: PRINGLES VP 6FL, Qty 1, $14.98. Fills optional extra dry snack purchase. | Dec 20 chef confirmation: Whole box still on hand.",
     "category": "Pantry",
     "location": "Verify",
     "staple": false
@@ -4309,12 +4309,42 @@
   },
   {
     "item": "Caprese tortellini salad — Dec 13",
-    "amount": "6 prepared individual meal-prep containers (Dec 13 photo)",
+    "amount": "0 remaining",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Dec 13 chef photo confirms prepared mixed tortellini Caprese with all remaining Angel Sweet mini tomatoes, fresh basil (NO spinach), mozzarella pearls, oil, The Olive Tap fig balsamic vinegar (finished bottle) and Italian seasoning; being portioned into lunch containers. Exact counts and seasonings used beyond Italian seasoning unverified. | Dec 13 photo confirms six portioned black meal prep trays of Caprese tortellini, Angel Sweet mini tomatoes, mozzarella pearls, and fresh basil. Do not assume already eaten.",
+    "notes": "Dec 13 chef photo confirms prepared mixed tortellini Caprese with all remaining Angel Sweet mini tomatoes, fresh basil (NO spinach), mozzarella pearls, oil, The Olive Tap fig balsamic vinegar (finished bottle) and Italian seasoning; being portioned into lunch containers. Exact counts and seasonings used beyond Italian seasoning unverified. | Dec 13 photo confirms six portioned black meal prep trays of Caprese tortellini, Angel Sweet mini tomatoes, mozzarella pearls, and fresh basil. Do not assume already eaten. | Dec 20 chef confirmation: Six Dec 13 meal-prep portions all eaten.",
     "category": "Prepared meals",
     "location": "Refrigerator after portioning",
+    "staple": false
+  },
+  {
+    "item": "Prepared meals from Dec 13",
+    "amount": "0 remaining",
+    "storage": "Refrigerator",
+    "priority": "",
+    "notes": " | Dec 20 chef confirmation: All last week's prepared meals eaten; no old wrap/tortellini lunches count as available.",
+    "category": "",
+    "location": "",
+    "staple": false
+  },
+  {
+    "item": "Prepared to-go salad",
+    "amount": "1 container",
+    "storage": "Refrigerator",
+    "priority": "",
+    "notes": " | Dec 20 chef confirmation: Exactly one prepared salad left in refrigerator.",
+    "category": "",
+    "location": "",
+    "staple": false
+  },
+  {
+    "item": "Frozen chicken carcasses for broth",
+    "amount": "Check freezer quantity",
+    "storage": "Freezer",
+    "priority": "",
+    "notes": " | Dec 20 chef confirmation: Chef plans making homemade broth this week; carcass quantity not reconfirmed.",
+    "category": "",
+    "location": "",
     "staple": false
   }
 ]
