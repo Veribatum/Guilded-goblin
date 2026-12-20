@@ -863,5 +863,116 @@
     ],
     "notes": "Planned for Ami's mother visiting from Dec 28, 2026; cooking day not chosen. NOTE recipe's slow cooker variation uses only 2 cups broth instead of 3, and 8 hours on LOW after stove-top searing/sauteing. Verify shopping supplies; Guinness and chuck likely need purchasing. IMPORTANT: Remind chef to defrost existing homemade frozen chicken stock in refrigerator before intended cook day. Don't treat as cooked or deduct from inventory.",
     "status": "Planned — special guest dinner"
+  },
+  {
+    "id": "dragonfire-potatoes",
+    "title": "Dragonfire Potatoes",
+    "collection": "Middle-earth Feasts",
+    "emoji": "🥔",
+    "description": "Riders of Rohan Night crispy roast potatoes and vegetables, with optional Dragonfire Dust and Dragonfire Butter served separately.",
+    "yield": "1–2 bags of potatoes plus vegetables",
+    "time": "35–50 minutes roasting",
+    "keyIngredients": [
+      "baby red or Yukon gold potatoes",
+      "onion",
+      "carrots",
+      "celery",
+      "paprika",
+      "rosemary"
+    ],
+    "ingredients": [
+      "1–2 bags baby red or Yukon gold potatoes",
+      "1 onion, rough chopped",
+      "2–3 carrots, rough chopped",
+      "2 celery stalks, chopped",
+      "Olive oil or melted butter",
+      "Garlic powder",
+      "Salt and black pepper",
+      "Paprika",
+      "Rosemary",
+      "Thyme",
+      "Cayenne pepper"
+    ],
+    "steps": [
+      "Preheat oven to 400°F.",
+      "Cut potatoes into halves or chunky quarters.",
+      "Toss potatoes and vegetables with oil or butter.",
+      "Add seasonings and mix until coated.",
+      "Spread onto baking sheet in a single layer.",
+      "Roast 35–50 minutes.",
+      "Stir once halfway through.",
+      "Done when edges are crispy and centers are soft."
+    ],
+    "extras": {
+      "Dragonfire Dust": [
+        "Cayenne pepper",
+        "Smoked paprika",
+        "Chili flakes",
+        "Tiny pinch of salt",
+        "Serve separately in a small bowl so each traveler chooses their own suffering."
+      ],
+      "Dragonfire Butter": [
+        "2 tbsp melted butter",
+        "Cayenne",
+        "Smoked paprika",
+        "Chili flakes",
+        "Garlic powder",
+        "Drizzle lightly over potatoes after roasting."
+      ]
+    },
+    "notes": "Transcribed from Chef-supplied original Dragonfire Potatoes artwork Dec 20 2026. Main recipe uses paprika; optional dust/butter specify smoked paprika. No amounts specified for dry seasonings in original artwork; do not invent. Artwork upload pending."
+  },
+  {
+    "id": "honeyed-hearth-cider",
+    "title": "Honeyed Hearth Cider",
+    "collection": "Middle-earth Feasts",
+    "emoji": "🍎",
+    "description": "A warm, gently spiced cider for Riders of Rohan Night.",
+    "yield": "½ gallon cider",
+    "time": "20–30 minutes",
+    "keyIngredients": [
+      "apple cider",
+      "honey",
+      "cinnamon"
+    ],
+    "ingredients": [
+      "½ gallon apple cider",
+      "2–4 tbsp honey",
+      "1 cinnamon stick OR tiny pinch ground cinnamon",
+      "Optional orange slice",
+      "Optional microscopic splash of vanilla"
+    ],
+    "steps": [
+      "Pour cider into pot.",
+      "Add honey and cinnamon.",
+      "Optionally add orange slice or tiny vanilla splash.",
+      "Heat on LOW for 20–30 minutes.",
+      "Do NOT boil.",
+      "Stir occasionally.",
+      "Serve warm in tavern steins."
+    ],
+    "notes": "Original tavern notes: warm and comforting, not overpoweringly spiced; too much cinnamon makes it taste like a candle store. Pairs with Traveler's Loaf and Rohan Chicken. Transcribed from Chef-supplied original artwork Dec 20 2026. Artwork upload pending."
+  },
+  {
+    "id": "rohan-chicken",
+    "title": "Rohan Chicken",
+    "collection": "Middle-earth Feasts",
+    "emoji": "🍗",
+    "description": "Riders of Rohan Night herb-roasted chicken with seasonal vegetables. For Christmas week, Chef's quick version uses two ready-cooked Sam's Club rotisserie chickens and prepared sides.",
+    "yield": "2 rotisserie chickens",
+    "time": "Quick reheat",
+    "keyIngredients": [
+      "rotisserie chicken",
+      "seasonal vegetables"
+    ],
+    "ingredients": [
+      "2 Sam's Club rotisserie chickens",
+      "Seasonal vegetables or prepared sides"
+    ],
+    "steps": [
+      "Purchase two fully cooked rotisserie chickens from Sam's Club.",
+      "Reheat per packaging or serve as desired with prepared potato side and vegetables."
+    ],
+    "notes": "Menu confirmed by original Riders of Rohan Night artwork; full original from-scratch Rohan Chicken recipe not supplied. Quick Christmas week adaptation is chef-approved plan, not claimed as historical original."
   }
 ]
