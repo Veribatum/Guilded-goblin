@@ -271,10 +271,10 @@
   },
   {
     "item": "Prepared chopped salad lunches",
-    "amount": "Nov 15 batch no longer current stock",
+    "amount": "0 current portions from historical batch",
     "storage": "Refrigerator",
     "priority": "Historical",
-    "notes": "Four lunches prepared from two kits Nov 15; additional dressing supplied from existing dressings. Shredded Publix chicken two-pack exhausted across wrap/salad meal prep. | AUDIT Nov 29: Four prepared lunches from Nov 15 are not usable as stock for week Nov 29.",
+    "notes": "Four lunches prepared from two kits Nov 15; additional dressing supplied from existing dressings. Shredded Publix chicken two-pack exhausted across wrap/salad meal prep. | AUDIT Nov 29: Four prepared lunches from Nov 15 are not usable as stock for week Nov 29. | Dec 21 two-week audit: Nov 15 batch is historical, not available.",
     "category": "Fridge",
     "location": "Bottom shelf",
     "staple": false
@@ -2861,20 +2861,20 @@
   },
   {
     "item": "Chicken rice bowls",
-    "amount": "4 containers",
+    "amount": "0 current portions confirmed",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Broth rice, Rohan chicken, broccolini, mushrooms in adult bowls, water chestnuts/sauce separate",
+    "notes": "Broth rice, Rohan chicken, broccolini, mushrooms in adult bowls, water chestnuts/sauce separate | Dec 21 two-week audit: Older prepared meal prep is historical; no current portions confirmed.",
     "category": "Fridge",
     "location": "Meal prep",
     "staple": true
   },
   {
     "item": "Chicken apple harvest salads",
-    "amount": "Multiple containers; exact count verify",
+    "amount": "0 current portions confirmed",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Spinach, chicken, green apples, cranberries/feta; dressing separate",
+    "notes": "Spinach, chicken, green apples, cranberries/feta; dressing separate | Dec 21 two-week audit: Old meal prep must not be treated as edible current inventory.",
     "category": "Fridge",
     "location": "Meal prep",
     "staple": true
@@ -3665,10 +3665,10 @@
   },
   {
     "item": "Prepared Cuban-style pinwheel rolls",
-    "amount": "Last batch went over well; future wraps/pinwheels may be made as needed",
+    "amount": "0 remaining from previous batches; new batch planned",
     "storage": "Refrigerator",
     "priority": "Historical",
-    "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending. | AUDIT Nov 29: The four rolls were made from Aldi ham, all then-available Swiss, and the last homestyle wrap tortillas; user may have eaten portions. NEW Nov 29 Swiss and wraps are separate. | Nov 29 live prep: Made Nov 29 using 4 Mission wraps, all remaining older Aldi ham, approx half 2 lb Member's Mark Baby Swiss, mustard and dill pickles. | Dec 5 direct chef confirmation: Chef plans to make new wraps later in week using remaining ham and Baby Swiss; prior Nov 29 batch not assumed still available."
+    "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending. | AUDIT Nov 29: The four rolls were made from Aldi ham, all then-available Swiss, and the last homestyle wrap tortillas; user may have eaten portions. NEW Nov 29 Swiss and wraps are separate. | Nov 29 live prep: Made Nov 29 using 4 Mission wraps, all remaining older Aldi ham, approx half 2 lb Member's Mark Baby Swiss, mustard and dill pickles. | Dec 5 direct chef confirmation: Chef plans to make new wraps later in week using remaining ham and Baby Swiss; prior Nov 29 batch not assumed still available. | Dec 21 two-week audit: Prior batches consumed; ham and Swiss confirmed exhausted by chef. No current prepared Cuban rolls counted."
   },
   {
     "item": "Leftover roasted Thanksgiving potato wedges",
@@ -3839,30 +3839,30 @@
   },
   {
     "item": "Wonton soup — Nov 22 meal prep",
-    "amount": "4 portions prepared Nov 22; current remaining count unverified",
+    "amount": "0 remaining (historical batch)",
     "storage": "Historical cooking record — do not assume still refrigerated",
     "priority": "Historical / verify",
-    "notes": "Mini wontons cooked separately from broth containing baby bok choy and Asian mushrooms; 2 Swanson stock cartons used, plus ~1 cup water after evaporation.",
+    "notes": "Mini wontons cooked separately from broth containing baby bok choy and Asian mushrooms; 2 Swanson stock cartons used, plus ~1 cup water after evaporation. | Dec 21 two-week audit: Nov 22 prepared soup is not current food stock; frozen mini wontons separately confirmed available Dec 20.",
     "category": "Prepared Meals",
     "location": "Historical",
     "staple": false
   },
   {
     "item": "Chicken chopped salads — Nov 22 meal prep",
-    "amount": "4 salads assembled Nov 22; current remaining count unverified",
+    "amount": "0 remaining (historical batch)",
     "storage": "Historical cooking record — do not assume still refrigerated",
     "priority": "Historical / verify",
-    "notes": "Two Nov 22 salad kits (Asian + Southwest), Tovala lemon-pepper chicken from thawed Sam's pack, dressing/toppings packaged separately.",
+    "notes": "Two Nov 22 salad kits (Asian + Southwest), Tovala lemon-pepper chicken from thawed Sam's pack, dressing/toppings packaged separately. | Dec 21 two-week audit: Nov 22 prepared lunches are not current food stock.",
     "category": "Prepared Meals",
     "location": "Historical",
     "staple": false
   },
   {
     "item": "Avocado tomato pine nut salads — Nov 22",
-    "amount": "3 portions assembled Nov 22; current remaining count unverified",
+    "amount": "0 remaining (historical batch)",
     "storage": "Historical cooking record — do not assume still refrigerated",
     "priority": "Historical / verify",
-    "notes": "2 avocados, grape tomatoes, toasted pine nuts, ~2 tbsp Olive Garden Italian dressing.",
+    "notes": "2 avocados, grape tomatoes, toasted pine nuts, ~2 tbsp Olive Garden Italian dressing. | Dec 21 two-week audit: Nov 22 prepared salads are not current food stock.",
     "category": "Prepared Meals",
     "location": "Historical",
     "staple": false
@@ -3879,10 +3879,10 @@
   },
   {
     "item": "Southwest taco meat salad lunches — Nov 29",
-    "amount": "Prepared Nov 29, now 6 days old; discard remaining refrigerated portions",
+    "amount": "0 usable — historical batch",
     "storage": "Refrigerator",
     "priority": "Discard / not usable",
-    "notes": "Made from 1 Member's Mark Southwest 12 oz salad kit purchased Nov 29 and leftover cooked taco beef from Nov 22 Mexican pizzas. Reserve remaining taco beef for 1 additional Southwest kit (2 more salads) after purchase; don't count unbought kit. | Dec 5: chef says cooked taco meat is too old and needs discarded; these salads contained Nov 22 taco beef. Treat any leftovers as unusable.",
+    "notes": "Made from 1 Member's Mark Southwest 12 oz salad kit purchased Nov 29 and leftover cooked taco beef from Nov 22 Mexican pizzas. Reserve remaining taco beef for 1 additional Southwest kit (2 more salads) after purchase; don't count unbought kit. | Dec 5: chef says cooked taco meat is too old and needs discarded; these salads contained Nov 22 taco beef. Treat any leftovers as unusable. | Dec 21 two-week audit: Do not count expired November salads.",
     "category": "Prepared Meals",
     "location": "Meal prep",
     "staple": false
@@ -4059,10 +4059,10 @@
   },
   {
     "item": "Sloppy joes — Dec 12",
-    "amount": "Cooked tonight; servings left unconfirmed",
+    "amount": "0 current servings confirmed",
     "storage": "Refrigerator (leftovers if any)",
     "priority": "Verify",
-    "notes": "Dec 12 chef confirms sloppy joes cooked; exact ground-beef quantity, Manwich cans and Hawaiian rolls consumed not specified.",
+    "notes": "Dec 12 chef confirms sloppy joes cooked; exact ground-beef quantity, Manwich cans and Hawaiian rolls consumed not specified. | Dec 21 two-week audit: Chef reports last week's prepared food eaten by Dec 20; Dec 12 batch no longer counted.",
     "category": "Household",
     "location": "Unconfirmed",
     "staple": true
@@ -4079,10 +4079,10 @@
   },
   {
     "item": "Member's Mark five-cheese tortellini",
-    "amount": "1 unopened 24 oz package remaining from 2-pack",
+    "amount": "1 unopened 24 oz package recorded; verify freshness/storage",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Sam's $9.53. Check package instructions/storage. | Dec 13 confirmed Caprese preparation: One 24 oz package cooked and mixed into Caprese salad.",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $9.53. Check package instructions/storage. | Dec 13 confirmed Caprese preparation: One 24 oz package cooked and mixed into Caprese salad. | Dec 21 two-week audit: One of two packages used Dec 13 Caprese; no evidence second was cooked.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -4099,10 +4099,10 @@
   },
   {
     "item": "Fresh pineapple",
-    "amount": "1 whole pineapple",
+    "amount": "Quantity remaining unverified after Hunter's Table planning",
     "storage": "Produce",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Sam's $2.97, Hunter's Table roasted pineapple.",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $2.97, Hunter's Table roasted pineapple. | Dec 21 two-week audit: Purchased Dec 13; no confirmed exact consumption, do not assume whole pineapple remains.",
     "category": "Groceries",
     "location": "Produce",
     "staple": false
@@ -4129,10 +4129,10 @@
   },
   {
     "item": "Sam's Club rotisserie chicken — Dec 13",
-    "amount": "~2 cups shredded chicken used in 5 buffalo wraps; ~1 cup set aside to freeze (not confirmed frozen); carcass set aside for stock (freezer not confirmed)",
+    "amount": "0 ready-to-eat chicken confirmed; ~1 cup reserved for freezing, freezer status unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Sam's Member's Mark $4.98, for buffalo chicken wraps; distinct from old Dec 5 chicken. | Dec 13 live prep: photo confirms approximately 2 cups shredded chicken coated with Frank's Buffalo Wings Sauce and melted butter for 4 planned wraps; 1 extra cup set aside for future freezing, not yet verified frozen. | Dec 13 photo confirms 5 finished wraps using prepared chicken.",
+    "notes": "Dec 13 2026 RECEIPT: Sam's Member's Mark $4.98, for buffalo chicken wraps; distinct from old Dec 5 chicken. | Dec 13 live prep: photo confirms approximately 2 cups shredded chicken coated with Frank's Buffalo Wings Sauce and melted butter for 4 planned wraps; 1 extra cup set aside for future freezing, not yet verified frozen. | Dec 13 photo confirms 5 finished wraps using prepared chicken. | Dec 21 two-week audit: Five buffalo wraps eaten; do not treat set-aside chicken as confirmed frozen inventory.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
