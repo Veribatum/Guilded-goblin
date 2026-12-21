@@ -21,10 +21,10 @@
   },
   {
     "item": "Ranch",
-    "amount": "Running low — restock",
+    "amount": "Low prior to Dec 21 Walmart order; added to order, not yet confirmed picked up",
     "storage": "Refrigerator",
     "priority": "Restock next trip",
-    "notes": "Wraps, salads, buffalo meals | Dec 13 photo confirms 5 ranch portion cups packed with wraps. | Dec 13 chef direct confirmation: Chef confirms ranch running low after filling dip cups for five buffalo chicken wraps. | Dec 20 chef confirmation: Ranch low after last week's lunches.",
+    "notes": "Wraps, salads, buffalo meals | Dec 13 photo confirms 5 ranch portion cups packed with wraps. | Dec 13 chef direct confirmation: Chef confirms ranch running low after filling dip cups for five buffalo chicken wraps. | Dec 20 chef confirmation: Ranch low after last week's lunches. | Dec 21 reconciliation: Chef says all requested ingredients are in Walmart order; do not mark received until pickup.",
     "category": "Fridge",
     "location": "Top right shelf",
     "staple": true
@@ -2911,10 +2911,10 @@
   },
   {
     "item": "Coca-Cola Original",
-    "amount": "1 new 35-can flat Dec 13 (plus separate 24 glass-bottle Mexican Coke case)",
+    "amount": "Dec 13 purchase historical; new Coke purchased Dec 21, quantity not provided",
     "storage": "Pantry",
     "priority": "Normal",
-    "notes": "Sam's Club Nov 22 new Coke 35-can flat; prior Nov 14 purchase separate. | Sam's Club receipt Nov 29 2026; do not count two full flats if some consumed | Dec 12 chef report: Need new Coke for household weekly grocery run. | Dec 13 2026 RECEIPT: Sam's Coca-Cola 35 × 12 oz cans $18.48; separately 24 glass-bottle Coke Mexico $36.48. Avoid treating as one purchase.",
+    "notes": "Sam's Club Nov 22 new Coke 35-can flat; prior Nov 14 purchase separate. | Sam's Club receipt Nov 29 2026; do not count two full flats if some consumed | Dec 12 chef report: Need new Coke for household weekly grocery run. | Dec 13 2026 RECEIPT: Sam's Coca-Cola 35 × 12 oz cans $18.48; separately 24 glass-bottle Coke Mexico $36.48. Avoid treating as one purchase. | Dec 21 reconciliation: Chef reports Coke bought for current shopping. Do not assume full Dec 13 flat remains.",
     "category": "Pantry",
     "location": "Beverage storage",
     "staple": true
@@ -3191,10 +3191,10 @@
   },
   {
     "item": "Frozen Hunter's Table sausage leftovers",
-    "amount": "Frozen sausage on hand; exact amount to check",
+    "amount": "Frozen sausage previously confirmed; remaining after planned Hunter's Table cooking unverified",
     "storage": "Freezer",
     "priority": "Available / verify quantity",
-    "notes": "Unused portion from bulk Sam's Club sausage bought for prior Hunter's Table; verify quantity and package designation when checking freezer. | Nov 22 freezer also shows smoked sausage pack; possible overlap. | Dec 12 correction from chef: Chef confirms remaining sausage is available for revised 2-meat Hunter's Table.",
+    "notes": "Unused portion from bulk Sam's Club sausage bought for prior Hunter's Table; verify quantity and package designation when checking freezer. | Nov 22 freezer also shows smoked sausage pack; possible overlap. | Dec 12 correction from chef: Chef confirms remaining sausage is available for revised 2-meat Hunter's Table. | Dec 21 reconciliation: No confirmed actual consumption amount; avoid counting as a full available package.",
     "category": "Freezer",
     "location": "Unconfirmed",
     "staple": false
@@ -3406,10 +3406,10 @@
   },
   {
     "item": "LaCroix or similar sparkling water",
-    "amount": "0 — out Dec 12; replenish",
+    "amount": "Replenished with bubbly purchase Dec 21; exact count unverified",
     "storage": "Shopping — Sam's Club",
     "priority": "Restock",
-    "notes": "Purchased Bubly variety pack at Sam's Nov 22; no additional sparkling water needed. | Dec 12 chef report: Prior stock consumed; avoid double-counting with Bubly entry."
+    "notes": "Purchased Bubly variety pack at Sam's Nov 22; no additional sparkling water needed. | Dec 12 chef report: Prior stock consumed; avoid double-counting with Bubly entry. | Dec 21 reconciliation: Chef confirms bubbly purchased; do not count as out or double-count with Bubly row."
   },
   {
     "item": "Fruit snacks",
@@ -3546,10 +3546,10 @@
   },
   {
     "item": "Fresh avocados",
-    "amount": "5 additional avocados purchased Dec 13; previous 5-count Dec 5 remainder unknown",
+    "amount": "Dec 13 5-count purchase; remaining quantity unverified",
     "storage": "Produce / refrigerate when ripe",
     "priority": "Normal",
-    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias. | Dec 5: purchase avocados for coming week; older Nov 22/29 counts not reliable. | Dec 5 direct chef confirmation: Chef confirms avocados needed. | Dec 5 Sam's receipt: AVOCADO - 5CT, Qty 1, $4.65. Do not count the old 'Avocados' alias as additional fresh stock. | Dec 13 2026 RECEIPT: Sam's 5ct $4.95, not count old alias as extra."
+    "notes": "For Ami's avocado toast and avocado salad. | AUDIT Nov 29: Two avocados diced for three avocado/grape-tomato/pine-nut salad servings. Do not double count separate 'Avocados' alias. | Dec 5: purchase avocados for coming week; older Nov 22/29 counts not reliable. | Dec 5 direct chef confirmation: Chef confirms avocados needed. | Dec 5 Sam's receipt: AVOCADO - 5CT, Qty 1, $4.65. Do not count the old 'Avocados' alias as additional fresh stock. | Dec 13 2026 RECEIPT: Sam's 5ct $4.95, not count old alias as extra. | Dec 21 reconciliation: Do not assume all five still available after week's lunches."
   },
   {
     "item": "Olive Garden Italian dressing",
@@ -3588,16 +3588,16 @@
   },
   {
     "item": "Member's Mark Organic Fruit Twists",
-    "amount": "1 new multipack purchased Dec 5",
+    "amount": "Dec 5 multipack low/remaining count unverified",
     "storage": "Pantry",
-    "notes": "Grab-and-go fruit snacks, fulfills restock. | Dec 5 direct chef confirmation: Fruit Twists from Sam's Club wanted on shopping list; previous Nov 22 pack used up / no longer sufficient. | Dec 5 Sam's receipt: MM ORGANIC TWIST, Qty 1, $9.98.",
+    "notes": "Grab-and-go fruit snacks, fulfills restock. | Dec 5 direct chef confirmation: Fruit Twists from Sam's Club wanted on shopping list; previous Nov 22 pack used up / no longer sufficient. | Dec 5 Sam's receipt: MM ORGANIC TWIST, Qty 1, $9.98. | Dec 21 reconciliation: Dec 20 chef reports fruit snacks running low, so December 5 receipt not evidence of full pack.",
     "priority": "Normal"
   },
   {
     "item": "Bubly sparkling water variety pack",
-    "amount": "1 new 24 × 12 fl oz cans",
+    "amount": "Dec 13 purchase historical; new bubbly purchased Dec 21, quantity not provided",
     "storage": "Pantry",
-    "notes": "Sparkling water replaces LaCroix need. | Sam's Club receipt Nov 29 2026, Qty 1, $10.48 | Dec 12 chef report: Need bubbly/fizzy water; Bubly or LaCroix acceptable. | Dec 13 2026 RECEIPT: Sam's $10.48.",
+    "notes": "Sparkling water replaces LaCroix need. | Sam's Club receipt Nov 29 2026, Qty 1, $10.48 | Dec 12 chef report: Need bubbly/fizzy water; Bubly or LaCroix acceptable. | Dec 13 2026 RECEIPT: Sam's $10.48. | Dec 21 reconciliation: Chef reports bubbly purchased for current shopping. Do not assume full Dec 13 pack remains.",
     "priority": "Normal"
   },
   {
@@ -3672,10 +3672,10 @@
   },
   {
     "item": "Leftover roasted Thanksgiving potato wedges",
-    "amount": "Large cooked amount still left as confirmed Nov 28; exact portions unmeasured",
+    "amount": "0 safe refrigerated portions from Nov 26; frozen remainder not confirmed",
     "storage": "Refrigerator or freezer (verify)",
     "priority": "Use first",
-    "notes": "Chef confirmed leftovers Nov 28; use with Manwich sloppy joes. Made Nov 26; do not assume frozen. | AUDIT Nov 29: Produced Thanksgiving Nov 26 from red/gold potatoes, olive oil, garlic, rosemary and seasoning. No double counting as raw potatoes."
+    "notes": "Chef confirmed leftovers Nov 28; use with Manwich sloppy joes. Made Nov 26; do not assume frozen. | AUDIT Nov 29: Produced Thanksgiving Nov 26 from red/gold potatoes, olive oil, garlic, rosemary and seasoning. No double counting as raw potatoes. | Dec 21 reconciliation: November leftovers cannot be treated as current refrigerated food; freezing not confirmed."
   },
   {
     "item": "Great Value Thin Spaghetti",
@@ -3919,10 +3919,10 @@
   },
   {
     "item": "Leftover broccoli-cheddar soup",
-    "amount": "Chef estimates 2–3 meals remaining Dec 5 in large glass container",
+    "amount": "0 safe refrigerated portions from Dec 2; frozen remainder not confirmed",
     "storage": "Freshly cooked; refrigerate promptly after cooling (Dec 2)",
     "priority": "Use now or freeze today",
-    "notes": "Dec 2, 2026: extra soup after filling five large baked russets; rich cheddar/broccoli with mustard, Worcestershire and paprika. Photo confirms large square glass storage container, nearly filled. Use for lunches or freeze portions. Do not count this as additional raw broccoli or cheese. | Dec 5: chef estimates 2–3 more meals; Dec 2 cook date is 3 days ago. Freeze portions now if not eating by Dec 6.",
+    "notes": "Dec 2, 2026: extra soup after filling five large baked russets; rich cheddar/broccoli with mustard, Worcestershire and paprika. Photo confirms large square glass storage container, nearly filled. Use for lunches or freeze portions. Do not count this as additional raw broccoli or cheese. | Dec 5: chef estimates 2–3 more meals; Dec 2 cook date is 3 days ago. Freeze portions now if not eating by Dec 6. | Dec 21 reconciliation: Dec 5 leftovers would be too old refrigerated by Dec 21; no confirmed freezing. Do not count as edible current stock.",
     "category": "Prepared leftovers",
     "location": "Kitchen; fridge after cooling",
     "staple": false
@@ -3969,10 +3969,10 @@
   },
   {
     "item": "Fresh apples for lunches/snacks",
-    "amount": "Covered — 1 bag Honeycrisp apples purchased Dec 5",
+    "amount": "0 confirmed Dec 20; restock",
     "storage": "Shopping list",
     "priority": "Purchased",
-    "notes": "Dec 5 chef: Fresh fruit needed; apples get eaten and keep better than bananas. | Dec 5 Honeycrisp bag replaces intended Granny Smith/Cosmic Crisp purchase.",
+    "notes": "Dec 5 chef: Fresh fruit needed; apples get eaten and keep better than bananas. | Dec 5 Honeycrisp bag replaces intended Granny Smith/Cosmic Crisp purchase. | Dec 21 reconciliation: Dec 5 Honeycrisp bag no longer covers current apple need; same apples as Honeycrisp row.",
     "category": "Pantry",
     "location": "Verify",
     "staple": false
@@ -4019,20 +4019,20 @@
   },
   {
     "item": "Honeycrisp apples",
-    "amount": "1 bag of Honeycrisp apples purchased Dec 5",
+    "amount": "Dec 5 bag remaining quantity unverified; Dec 20 chef reports out of apples",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 5 Sam's receipt: HONEYCRISP APPLE, Qty 1, $8.96. Selected Honeycrisp instead of Granny Smith/Cosmic Crisp.",
+    "notes": "Dec 5 Sam's receipt: HONEYCRISP APPLE, Qty 1, $8.96. Selected Honeycrisp instead of Granny Smith/Cosmic Crisp. | Dec 21 reconciliation: Dec 5 purchase historical; Dec 20 reports apples out. Do not treat prior bag as fresh stock.",
     "category": "Fridge",
     "location": "Verify",
     "staple": false
   },
   {
     "item": "Philadelphia Original Cream Cheese 4-pack",
-    "amount": "1 four-pack purchased Dec 5",
+    "amount": "Dec 5 four-pack purchase; remaining quantity unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 5 Sam's receipt: CREAM CHEESE 4PK, Qty 1, $6.36 after $1 instant savings.",
+    "notes": "Dec 5 Sam's receipt: CREAM CHEESE 4PK, Qty 1, $6.36 after $1 instant savings. | Dec 21 reconciliation: Receipt proves purchase but not current amount; not an ingredient for Cuban pinwheels.",
     "category": "Fridge",
     "location": "Verify",
     "staple": false
@@ -4089,10 +4089,10 @@
   },
   {
     "item": "Member's Mark Seasoned Beef Bites with Garlic & Herb Compound Butter",
-    "amount": "1 package, 1.5 lb, precooked",
+    "amount": "Dec 13 1.5 lb purchased; remaining quantity after Hunter's Table unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Sam's $15.94. Two-meat Hunter's Table second meat alongside existing frozen sausage.",
+    "notes": "Dec 13 2026 RECEIPT: Sam's $15.94. Two-meat Hunter's Table second meat alongside existing frozen sausage. | Dec 21 reconciliation: No reliable confirmed cooked portion to deduct; don't treat purchase as fully untouched.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -4159,40 +4159,40 @@
   },
   {
     "item": "Marketside Spinach Dijon Salad Bowl",
-    "amount": "1 ready-made bowl, 4.9 oz",
+    "amount": "0 from Dec 13 purchase; individual flavor eaten not tracked",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $2.97.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $2.97. | Dec 21 reconciliation: Four purchased Dec 13 ready-made salads eaten during week according to Dec 20 chef confirmation; one remaining to-go salad is recorded separately, flavor not identified.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
   },
   {
     "item": "Taylor Farms BLT Salad with Chicken and Bacon",
-    "amount": "1 ready-made bowl, 6.5 oz",
+    "amount": "0 from Dec 13 purchase; individual flavor eaten not tracked",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $3.47.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $3.47. | Dec 21 reconciliation: Dec 20 confirms only one to-go salad remains, identity unverified; do not count four old bowls plus the remaining one.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
   },
   {
     "item": "Marketside Chef Salad with Turkey and Uncured Ham",
-    "amount": "1 ready-made bowl, 7.25 oz",
+    "amount": "0 from Dec 13 purchase; individual flavor eaten not tracked",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $2.97; substituted item on order, no duplicate original item counted.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $2.97; substituted item on order, no duplicate original item counted. | Dec 21 reconciliation: Old Dec 13 purchased bowls are not additional current lunches; remaining one is a separate unidentified prepared to-go salad entry.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
   },
   {
     "item": "Marketside Santa Fe Style Salad with Chicken",
-    "amount": "1 ready-made bowl, 6.35 oz",
+    "amount": "0 from Dec 13 purchase; individual flavor eaten not tracked",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $2.97.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $2.97. | Dec 21 reconciliation: Do not count this historical purchased bowl separately from one remaining to-go salad.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -4239,10 +4239,10 @@
   },
   {
     "item": "Fresh red onion",
-    "amount": "1 onion, 0.5 lb",
+    "amount": "Dec 13 purchase; remaining quantity unverified",
     "storage": "Produce",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $0.70.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $0.70. | Dec 21 reconciliation: Used or available status not independently confirmed; do not assert whole onion still on hand.",
     "category": "Groceries",
     "location": "Produce",
     "staple": false
@@ -4279,10 +4279,10 @@
   },
   {
     "item": "Fresh romaine hearts",
-    "amount": "2 hearts remaining from purchased 3-heart pack",
+    "amount": "Up to 2 hearts after Dec 13 wraps; current amount unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $3.67. | Dec 13: whole leaves added to 5 wraps, amount unmeasured. | Dec 13 chef direct confirmation: One whole romaine heart used for five buffalo chicken wraps; two hearts left.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $3.67. | Dec 13: whole leaves added to 5 wraps, amount unmeasured. | Dec 13 chef direct confirmation: One whole romaine heart used for five buffalo chicken wraps; two hearts left. | Dec 21 reconciliation: One heart used for five wraps Dec 13. Dec 20 chef says fridge nearly empty; do not assert two hearts remain now.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -4329,10 +4329,10 @@
   },
   {
     "item": "Prepared to-go salad",
-    "amount": "1 container",
+    "amount": "1 container (Dec 20 chef confirmation)",
     "storage": "Refrigerator",
     "priority": "",
-    "notes": " | Dec 20 chef confirmation: Exactly one prepared salad left in refrigerator.",
+    "notes": " | Dec 20 chef confirmation: Exactly one prepared salad left in refrigerator. | Dec 21 reconciliation: This is the only confirmed current ready-made salad, rather than four individual Dec 13 bowls.",
     "category": "",
     "location": "",
     "staple": false
