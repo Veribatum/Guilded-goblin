@@ -501,10 +501,10 @@
   },
   {
     "item": "Butter",
-    "amount": "Used in Nov 26 Stove Top stuffing finish if added; quantity unverified",
+    "amount": "Remaining quantity unverified; 4 tbsp used Dec 2",
     "storage": "Refrigerator",
     "priority": "Verify",
-    "notes": "Used for soup, Elven Butter, and Traveler's Loaf batches | AUDIT Nov 29: Do not subtract guessed 1–2 tbsp because exact use was not confirmed. | Dec 2 broccoli-cheddar stuffed potato dinner: 4 tbsp butter used in soup roux; remaining not measured.",
+    "notes": "Used for soup, Elven Butter, and Traveler's Loaf batches | AUDIT Nov 29: Do not subtract guessed 1–2 tbsp because exact use was not confirmed. | Dec 2 broccoli-cheddar stuffed potato dinner: 4 tbsp butter used in soup roux; remaining not measured. | Dec 21 soup audit: Dec 2 soup roux used exactly 4 tbsp butter; no reliable starting quantity to calculate balance.",
     "category": "Fridge",
     "location": "Meat/cheese drawer",
     "staple": true
@@ -3071,10 +3071,10 @@
   },
   {
     "item": "Flour",
-    "amount": "Enough for a homemade bread batch",
+    "amount": "On hand; 1/4 cup used Dec 2; remainder not measured",
     "storage": "Pantry",
     "priority": "Normal",
-    "notes": "Dec 2 broccoli-cheddar stuffed potato dinner: 1/4 cup flour used for soup roux. | Dec 5 direct chef confirmation: Chef confirms ingredients for familiar family bread still available.",
+    "notes": "Dec 2 broccoli-cheddar stuffed potato dinner: 1/4 cup flour used for soup roux. | Dec 5 direct chef confirmation: Chef confirms ingredients for familiar family bread still available. | Dec 21 soup audit: Dec 2 soup roux used 1/4 cup; Dec 5 chef confirmed enough flour for homemade bread.",
     "category": "Pantry",
     "location": "Unconfirmed",
     "staple": false
@@ -3789,10 +3789,10 @@
   },
   {
     "item": "Publix whole milk",
-    "amount": "Partial container still on hand; no purchase needed",
+    "amount": "Partial container after 3 cups used Dec 2; current freshness/quantity unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: 3 cups milk added to soup. | Dec 5 direct chef confirmation: Chef confirms partial whole milk; do not include on list.",
+    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: 3 cups milk added to soup. | Dec 5 direct chef confirmation: Chef confirms partial whole milk; do not include on list. | Dec 21 soup audit: 3 cups used for soup; Dec 5 partial container confirmation is historical, not proof milk remains fresh Dec 21.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -3809,10 +3809,10 @@
   },
   {
     "item": "Publix shredded sharp cheddar",
-    "amount": "At least 1 entire 8 oz package used; remaining from second package needs verification",
+    "amount": "At least 8 oz used Dec 2; remainder of second 8 oz bag unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: Chef added cheddar in several rounds and is finishing last ~1/4–1/3 of an opened 8 oz bag; exact consumption across both purchased bags not verified.",
+    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: Chef added cheddar in several rounds and is finishing last ~1/4–1/3 of an opened 8 oz bag; exact consumption across both purchased bags not verified. | Dec 21 soup audit: Used cheddar in several rounds for broccoli cheddar soup; exact remaining amount not documented.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -3909,10 +3909,10 @@
   },
   {
     "item": "Chicken-flavor instant bouillon cubes",
-    "amount": "1 cube reported remaining Dec 2, before final confirmation after current soup use",
+    "amount": "Remaining count unverified after Dec 2 soup",
     "storage": "Pantry",
     "priority": "Low / verify after cooking",
-    "notes": "Yellow-lid chicken-flavor instant bouillon cubes photographed Dec 2. Chef reports one chicken bouillon cube left; dissolving cube(s) for broccoli cheddar soup. Do not assume two cubes available or double-deduct before confirming consumption. | Dec 2 broccoli-cheddar stuffed potato dinner: Chicken bouillon dissolved into 2 cups water for soup; final cube count still unconfirmed.",
+    "notes": "Yellow-lid chicken-flavor instant bouillon cubes photographed Dec 2. Chef reports one chicken bouillon cube left; dissolving cube(s) for broccoli cheddar soup. Do not assume two cubes available or double-deduct before confirming consumption. | Dec 2 broccoli-cheddar stuffed potato dinner: Chicken bouillon dissolved into 2 cups water for soup; final cube count still unconfirmed. | Dec 21 soup audit: Chicken bouillon used in Dec 2 broccoli-cheddar soup; prior 1-cube statement was before final use and must not be treated as current count.",
     "category": "Pantry",
     "location": "Bouillon shelf",
     "staple": false
