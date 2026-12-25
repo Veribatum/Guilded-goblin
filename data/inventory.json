@@ -181,10 +181,10 @@
   },
   {
     "item": "Carrots",
-    "amount": "Used in earlier cooking; current quantity unverified",
+    "amount": "Remaining quantity unverified after Dec 25 broth preparation",
     "storage": "Refrigerator",
     "priority": "Check stock",
-    "notes": "Some used in soup/broth; plenty remain | Do not double-count against baby carrots.",
+    "notes": "Some used in soup/broth; plenty remain | Do not double-count against baby carrots. | Carrots chopped into Dec 25 broth; count not specified; deducted from available uncommitted stock, exact count unknown.",
     "category": "Fridge",
     "location": "Middle left shelf",
     "staple": false
@@ -3011,10 +3011,10 @@
   },
   {
     "item": "Celery",
-    "amount": "About 1/3 bunch remaining after Nov 15 prep",
+    "amount": "Remaining quantity unverified after Dec 25 broth preparation",
     "storage": "Refrigerator",
     "priority": "Use soon",
-    "notes": "Chef confirmed approximately one-third bunch left after chopping celery for five buffalo wraps Nov 15.",
+    "notes": "Chef confirmed approximately one-third bunch left after chopping celery for five buffalo wraps Nov 15. | Celery chopped into Dec 25 broth; count not specified; deducted from available uncommitted stock, exact count unknown.",
     "category": "Fridge",
     "location": "Location unconfirmed",
     "staple": false
@@ -3121,10 +3121,10 @@
   },
   {
     "item": "Fresh onions",
-    "amount": "Nov 22 purchase partially used; amount remaining unverified",
+    "amount": "Remaining quantity unverified after Dec 25 broth preparation",
     "storage": "Produce",
     "priority": "Opened / verify",
-    "notes": "Fresh sweet onions; replaces previous 'out' status. | AUDIT Nov 29: Approximately half a yellow/sweet onion cooked with Mexican pizza meat, plus onion/other aromatics in soup prep; cannot claim 1.65 lb untouched. | Dec 2 broccoli-cheddar stuffed potato dinner: 1 medium yellow onion diced and cooked into soup; quantity remaining unverified.",
+    "notes": "Fresh sweet onions; replaces previous 'out' status. | AUDIT Nov 29: Approximately half a yellow/sweet onion cooked with Mexican pizza meat, plus onion/other aromatics in soup prep; cannot claim 1.65 lb untouched. | Dec 2 broccoli-cheddar stuffed potato dinner: 1 medium yellow onion diced and cooked into soup; quantity remaining unverified. | Onion added to Dec 25 broth; count not specified; deducted from available uncommitted stock, exact count unknown.",
     "category": "Produce",
     "location": "",
     "staple": true
@@ -4339,10 +4339,10 @@
   },
   {
     "item": "Frozen chicken carcasses for broth",
-    "amount": "3 carcasses confirmed Dec 25; at least 1 placed in crockpot, final count used not yet confirmed",
+    "amount": "3 carcasses total before Dec 25 broth; frozen carcass(es) added to crockpot, exact count used unconfirmed",
     "storage": "Freezer",
     "priority": "",
-    "notes": " | Dec 20 chef confirmation: Chef plans making homemade broth this week; carcass quantity not reconfirmed. | Dec 25 chef photo shows chicken carcass pieces in lined crockpot; chef confirms three total on hand. Do not deduct two or three until actually added.",
+    "notes": " | Dec 20 chef confirmation: Chef plans making homemade broth this week; carcass quantity not reconfirmed. | Dec 25 chef photo shows chicken carcass pieces in lined crockpot; chef confirms three total on hand. Do not deduct two or three until actually added. | Dec 25 chef explicitly confirms frozen carcass placed directly into slow cooker with onion, carrots, celery and water; number of carcasses used not confirmed.",
     "category": "",
     "location": "",
     "staple": false
