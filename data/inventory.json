@@ -4339,10 +4339,10 @@
   },
   {
     "item": "Frozen chicken carcasses for broth",
-    "amount": "Check freezer quantity",
+    "amount": "3 carcasses confirmed Dec 25; at least 1 placed in crockpot, final count used not yet confirmed",
     "storage": "Freezer",
     "priority": "",
-    "notes": " | Dec 20 chef confirmation: Chef plans making homemade broth this week; carcass quantity not reconfirmed.",
+    "notes": " | Dec 20 chef confirmation: Chef plans making homemade broth this week; carcass quantity not reconfirmed. | Dec 25 chef photo shows chicken carcass pieces in lined crockpot; chef confirms three total on hand. Do not deduct two or three until actually added.",
     "category": "",
     "location": "",
     "staple": false
