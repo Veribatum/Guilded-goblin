@@ -61,20 +61,20 @@
   },
   {
     "item": "Garden vegetable cream cheese",
-    "amount": "Low / restock cream cheese",
+    "amount": "1 newly purchased container + any previous remainder unverified",
     "storage": "Refrigerator",
-    "priority": "Restock",
-    "notes": "Snack/bagel/sandwich spread | Publix Nov 29 receipt; cream cheese for breakfast | Dec 5 direct chef confirmation: Chef requests more cream cheese; flavor/quantity to shop for flexible.",
+    "priority": "Normal",
+    "notes": "Snack/bagel/sandwich spread | Publix Nov 29 receipt; cream cheese for breakfast | Dec 5 direct chef confirmation: Chef requests more cream cheese; flavor/quantity to shop for flexible. | Dec 27 Publix receipt: Garden vegetable cream cheese, $2.29.",
     "category": "Fridge",
     "location": "Top left shelf",
     "staple": false
   },
   {
     "item": "Chive & onion cream cheese",
-    "amount": "Earlier ~1/4 container; restock cream cheese",
+    "amount": "1 new 8 oz container + any previous remainder unverified",
     "storage": "Refrigerator",
-    "priority": "Restock",
-    "notes": "Finish before rebuying | Dec 5 direct chef confirmation: Chef requests more cream cheese.",
+    "priority": "Normal",
+    "notes": "Finish before rebuying | Dec 5 direct chef confirmation: Chef requests more cream cheese. | Dec 27 Publix receipt: Chive/onion cream cheese, $2.29.",
     "category": "Fridge",
     "location": "Top left shelf",
     "staple": false
@@ -391,10 +391,10 @@
   },
   {
     "item": "Green onions",
-    "amount": "Some used as garnish Nov 15; remaining unconfirmed",
+    "amount": "1 new bunch + any previous remainder unverified",
     "storage": "Refrigerator",
     "priority": "Use soon",
-    "notes": "Used for rice bowls, shrimp boats, salads, and toppings | Green onions visible atop finished hash browns.",
+    "notes": "Used for rice bowls, shrimp boats, salads, and toppings | Green onions visible atop finished hash browns. | Dec 27 Publix receipt: Green scallions, $1.25.",
     "category": "Fridge",
     "location": "Right crisper",
     "staple": true
@@ -451,10 +451,10 @@
   },
   {
     "item": "Baby carrots",
-    "amount": "2 generous handfuls used; remaining unconfirmed",
+    "amount": "1 new package (weight not shown) + prior remainder unverified",
     "storage": "Refrigerator",
-    "priority": "Check stock",
-    "notes": "Snacks/lunch sides | Two handfuls used Nov 14; confirm remainder.",
+    "priority": "Use soon",
+    "notes": "Snacks/lunch sides | Two handfuls used Nov 14; confirm remainder. | Dec 27 Publix receipt: Baby-cut carrots, $3.89.",
     "category": "Fridge",
     "location": "Right crisper",
     "staple": true
@@ -501,10 +501,10 @@
   },
   {
     "item": "Butter",
-    "amount": "Remaining quantity unverified; 4 tbsp used Dec 2",
+    "amount": "6 new 4 oz Kerrygold salted butter sticks (24 oz total); previous stock unverified",
     "storage": "Refrigerator",
-    "priority": "Verify",
-    "notes": "Used for soup, Elven Butter, and Traveler's Loaf batches | AUDIT Nov 29: Do not subtract guessed 1–2 tbsp because exact use was not confirmed. | Dec 2 broccoli-cheddar stuffed potato dinner: 4 tbsp butter used in soup roux; remaining not measured. | Dec 21 soup audit: Dec 2 soup roux used exactly 4 tbsp butter; no reliable starting quantity to calculate balance.",
+    "priority": "Normal",
+    "notes": "Used for soup, Elven Butter, and Traveler's Loaf batches | AUDIT Nov 29: Do not subtract guessed 1–2 tbsp because exact use was not confirmed. | Dec 2 broccoli-cheddar stuffed potato dinner: 4 tbsp butter used in soup roux; remaining not measured. | Dec 21 soup audit: Dec 2 soup roux used exactly 4 tbsp butter; no reliable starting quantity to calculate balance. | Dec 26 Sam's Club order: Kerrygold salted Irish butter, qty 1 six-pack, $2 promo; final line price obscured.",
     "category": "Fridge",
     "location": "Meat/cheese drawer",
     "staple": true
@@ -571,10 +571,10 @@
   },
   {
     "item": "Merlot cheese",
-    "amount": "Not currently on hand — older inventory entry incorrect",
+    "amount": "1 new Sartori Merlot BellaVitano package",
     "storage": "Refrigerator",
-    "priority": "Out",
-    "notes": "Chef verified Nov 22 these prior charcuterie cheese entries are no longer in the kitchen; do not plan meals using them.",
+    "priority": "Normal",
+    "notes": "Chef verified Nov 22 these prior charcuterie cheese entries are no longer in the kitchen; do not plan meals using them. | Dec 27 Publix receipt: $6.99.",
     "category": "Fridge",
     "location": "Meat/cheese drawer",
     "staple": false
@@ -841,10 +841,10 @@
   },
   {
     "item": "Squeeze sour cream",
-    "amount": "Reduced / use soon",
+    "amount": "Alias: new Daisy pouches counted in Daisy sour cream 2-pack row; older remainder unverified",
     "storage": "Refrigerator door",
-    "priority": "Use soon",
-    "notes": "Some sour cream used for sriracha-lime crema",
+    "priority": "Alias / do not double count",
+    "notes": "Some sour cream used for sriracha-lime crema | Dec 26 Sam's Club order: Do not double-count the two new pouches.",
     "category": "Fridge Door",
     "location": "Right side",
     "staple": true
@@ -991,10 +991,10 @@
   },
   {
     "item": "Horseradish",
-    "amount": "Full jar",
+    "amount": "1 new Seminole horseradish container + any previous remainder unverified",
     "storage": "Refrigerator door",
     "priority": "Normal",
-    "notes": "Sauce/seafood",
+    "notes": "Sauce/seafood | Dec 27 Publix receipt: $2.69.",
     "category": "Fridge Door",
     "location": "Top right",
     "staple": false
@@ -1751,10 +1751,10 @@
   },
   {
     "item": "Coconut milk",
-    "amount": "Nov 22 two-can supply used/opened in Tom Kha prep; unopened can count unverified",
+    "amount": "1 new large Goya coconut milk unit (size not shown); older stock unverified",
     "storage": "Soup/Broth shelf",
-    "priority": "Opened / verify",
-    "notes": "Confirmed from pantry photo; reserved for Tom Kha Gai. | AUDIT Nov 29: Four Tom Kha portions were made; coconut milk was used. Exact cans added not documented, so can't declare two unopened cans still available.",
+    "priority": "Normal",
+    "notes": "Confirmed from pantry photo; reserved for Tom Kha Gai. | AUDIT Nov 29: Four Tom Kha portions were made; coconut milk was used. Exact cans added not documented, so can't declare two unopened cans still available. | Dec 27 Publix receipt: $6.99, Tom Kha Gai.",
     "category": "Pantry",
     "location": "Soup cabinet",
     "staple": false
@@ -2301,10 +2301,10 @@
   },
   {
     "item": "Smoked paprika",
-    "amount": "Not on hand — chef confirmed Dec 2",
+    "amount": "1 new container",
     "storage": "Spice cabinet",
-    "priority": "Out",
-    "notes": "Seasoning infrastructure | Dec 2 chef explicitly stated smoked paprika unavailable; used regular paprika instead.",
+    "priority": "Normal",
+    "notes": "Seasoning infrastructure | Dec 2 chef explicitly stated smoked paprika unavailable; used regular paprika instead. | Dec 27 Publix receipt: McCormick smoked paprika seasoning, $3.79.",
     "category": "Spices",
     "location": "Spice cabinet",
     "staple": false
@@ -2741,10 +2741,10 @@
   },
   {
     "item": "Daisy sour cream 2-pack",
-    "amount": "Opened, some used on breakfast Nov 15; remaining unconfirmed",
+    "amount": "2 new 14 oz Daisy squeeze pouches (28 oz total); older remainder unverified",
     "storage": "Refrigerator",
-    "priority": "Use soon",
-    "notes": "Used for sriracha-lime crema/tacos | Sour cream dollops visible; source container not confirmed against squeeze sour cream.",
+    "priority": "Normal",
+    "notes": "Used for sriracha-lime crema/tacos | Sour cream dollops visible; source container not confirmed against squeeze sour cream. | Dec 26 Sam's Club order: $4.97.",
     "category": "Fridge",
     "location": "Dairy area",
     "staple": true
@@ -2761,10 +2761,10 @@
   },
   {
     "item": "Silk unsweetened almond milk",
-    "amount": "1 new 3-pack of 64 fl oz cartons (plus any old stock unverified)",
+    "amount": "3 new 64 fl oz cartons (192 fl oz total); older remaining stock unverified",
     "storage": "Pantry (refrigerate after opening)",
     "priority": "Normal",
-    "notes": "Amy coffee staple | Dec 13 2026 RECEIPT: Sam's $8.88.",
+    "notes": "Amy coffee staple | Dec 13 2026 RECEIPT: Sam's $8.88. | Dec 26 Sam's Club order: Silk unsweetened original almond, $8.88.",
     "category": "Fridge",
     "location": "Dairy area",
     "staple": true
@@ -2911,10 +2911,10 @@
   },
   {
     "item": "Coca-Cola Original",
-    "amount": "Dec 13 purchase historical; new Coke purchased Dec 21, quantity not provided",
+    "amount": "35 new 12 fl oz cans; previous remaining stock unverified",
     "storage": "Pantry",
     "priority": "Normal",
-    "notes": "Sam's Club Nov 22 new Coke 35-can flat; prior Nov 14 purchase separate. | Sam's Club receipt Nov 29 2026; do not count two full flats if some consumed | Dec 12 chef report: Need new Coke for household weekly grocery run. | Dec 13 2026 RECEIPT: Sam's Coca-Cola 35 × 12 oz cans $18.48; separately 24 glass-bottle Coke Mexico $36.48. Avoid treating as one purchase. | Dec 21 reconciliation: Chef reports Coke bought for current shopping. Do not assume full Dec 13 flat remains.",
+    "notes": "Sam's Club Nov 22 new Coke 35-can flat; prior Nov 14 purchase separate. | Sam's Club receipt Nov 29 2026; do not count two full flats if some consumed | Dec 12 chef report: Need new Coke for household weekly grocery run. | Dec 13 2026 RECEIPT: Sam's Coca-Cola 35 × 12 oz cans $18.48; separately 24 glass-bottle Coke Mexico $36.48. Avoid treating as one purchase. | Dec 21 reconciliation: Chef reports Coke bought for current shopping. Do not assume full Dec 13 flat remains. | Dec 26 Sam's Club order: $18.48.",
     "category": "Pantry",
     "location": "Beverage storage",
     "staple": true
@@ -3001,10 +3001,10 @@
   },
   {
     "item": "Publix gourmet mushroom blend",
-    "amount": "0 trays remaining",
+    "amount": "3 new 4 oz trays (12 oz total)",
     "storage": "Refrigerator",
-    "priority": "Out",
-    "notes": "Baby bella, shiitake, oyster; for Hobbit beef mushroom stew | Both trays used in Nov 14 Hobbit beef-and-mushroom stew.",
+    "priority": "Use soon",
+    "notes": "Baby bella, shiitake, oyster; for Hobbit beef mushroom stew | Both trays used in Nov 14 Hobbit beef-and-mushroom stew. | Dec 27 Publix receipt: Three separate $3.99 mushroom blend lines; planned Tom Kha Gai.",
     "category": "Fridge",
     "location": "Location unconfirmed",
     "staple": false
@@ -3051,10 +3051,10 @@
   },
   {
     "item": "Potatoes",
-    "amount": "Cubed potatoes used; remaining unconfirmed",
+    "amount": "New russets counted in Extra-large russet potatoes row; older other potatoes unverified",
     "storage": "Pantry",
-    "priority": "Check stock",
-    "notes": "Exact quantity not recorded for Hobbit stew Nov 14",
+    "priority": "Alias / do not double count",
+    "notes": "Exact quantity not recorded for Hobbit stew Nov 14 | Dec 27 Publix receipt: Do not double-count 4.73 lb russets.",
     "category": "",
     "location": "",
     "staple": false
@@ -3121,10 +3121,10 @@
   },
   {
     "item": "Fresh onions",
-    "amount": "Remaining quantity unverified after Dec 25 broth preparation",
+    "amount": "0.91 lb newly purchased yellow onions; previous remainder unverified",
     "storage": "Produce",
-    "priority": "Opened / verify",
-    "notes": "Fresh sweet onions; replaces previous 'out' status. | AUDIT Nov 29: Approximately half a yellow/sweet onion cooked with Mexican pizza meat, plus onion/other aromatics in soup prep; cannot claim 1.65 lb untouched. | Dec 2 broccoli-cheddar stuffed potato dinner: 1 medium yellow onion diced and cooked into soup; quantity remaining unverified. | Onion added to Dec 25 broth; count not specified; deducted from available uncommitted stock, exact count unknown.",
+    "priority": "Normal",
+    "notes": "Fresh sweet onions; replaces previous 'out' status. | AUDIT Nov 29: Approximately half a yellow/sweet onion cooked with Mexican pizza meat, plus onion/other aromatics in soup prep; cannot claim 1.65 lb untouched. | Dec 2 broccoli-cheddar stuffed potato dinner: 1 medium yellow onion diced and cooked into soup; quantity remaining unverified. | Onion added to Dec 25 broth; count not specified; deducted from available uncommitted stock, exact count unknown. | Dec 27 Publix receipt: $1.81.",
     "category": "Produce",
     "location": "",
     "staple": true
@@ -3343,10 +3343,10 @@
   },
   {
     "item": "Fresh lemongrass",
-    "amount": "Nov 22 purchase used in Tom Kha; remainder unverified",
+    "amount": "Still needs purchase; not yet received",
     "storage": "Refrigerator",
-    "priority": "Used / verify",
-    "notes": "Asian-market fresh lemongrass stalks, seen in store photo; for Tom Kha. | AUDIT Nov 29: Lemongrass added to 4 Tom Kha portions; pieces removed before packing."
+    "priority": "Restock",
+    "notes": "Asian-market fresh lemongrass stalks, seen in store photo; for Tom Kha. | AUDIT Nov 29: Lemongrass added to 4 Tom Kha portions; pieces removed before packing. | Dec 27 chef confirms lemongrass is the only outstanding shopping item."
   },
   {
     "item": "Fresh galangal",
@@ -3406,10 +3406,10 @@
   },
   {
     "item": "LaCroix or similar sparkling water",
-    "amount": "Replenished with bubbly purchase Dec 21; exact count unverified",
+    "amount": "Alias: see Bubly sparkling water variety pack for 24 new cans",
     "storage": "Shopping — Sam's Club",
-    "priority": "Restock",
-    "notes": "Purchased Bubly variety pack at Sam's Nov 22; no additional sparkling water needed. | Dec 12 chef report: Prior stock consumed; avoid double-counting with Bubly entry. | Dec 21 reconciliation: Chef confirms bubbly purchased; do not count as out or double-count with Bubly row."
+    "priority": "Alias / do not double count",
+    "notes": "Purchased Bubly variety pack at Sam's Nov 22; no additional sparkling water needed. | Dec 12 chef report: Prior stock consumed; avoid double-counting with Bubly entry. | Dec 21 reconciliation: Chef confirms bubbly purchased; do not count as out or double-count with Bubly row. | Dec 26 Sam's Club order: Do not double-count."
   },
   {
     "item": "Fruit snacks",
@@ -3455,10 +3455,10 @@
   },
   {
     "item": "Ham lunchmeat",
-    "amount": "0 — out",
+    "amount": "1 new Publix Black Forest sliced ham 16 oz package",
     "storage": "Refrigerator",
-    "notes": "Approximately half pound used in four Cuban-style pinwheel rolls Nov 22. | AUDIT Nov 29: About half of 1 lb package used in four Cuban-style pinwheel rolls. NEW Member's Mark Black Forest ham purchased Nov 29 is separate. | Nov 29 live prep: Chef used all remaining previous-week Aldi ham in four new Cuban pinwheel rolls; distinct new Member's Mark ham pack remains sealed. | Dec 21 chef correction: All ham and Swiss used in last Cuban pinwheels; zero remaining. Must repurchase for next batch.",
-    "priority": "Restock for Cuban pinwheels"
+    "notes": "Approximately half pound used in four Cuban-style pinwheel rolls Nov 22. | AUDIT Nov 29: About half of 1 lb package used in four Cuban-style pinwheel rolls. NEW Member's Mark Black Forest ham purchased Nov 29 is separate. | Nov 29 live prep: Chef used all remaining previous-week Aldi ham in four new Cuban pinwheel rolls; distinct new Member's Mark ham pack remains sealed. | Dec 21 chef correction: All ham and Swiss used in last Cuban pinwheels; zero remaining. Must repurchase for next batch. | Dec 27 Publix receipt: $6.99; distinct from exhausted Member's Mark ham.",
+    "priority": "Normal"
   },
   {
     "item": "Fajita flour tortillas (20 ct)",
@@ -3469,10 +3469,10 @@
   },
   {
     "item": "Salami collection",
-    "amount": "1 package purchased Aldi Nov 22 ($5.99)",
+    "amount": "1 new Boar's Head salami charcuterie tray; older assortment remainder unverified",
     "storage": "Refrigerator",
-    "notes": "For Ami's charcuterie lunches; previous salami ~6 slices was separate older inventory. | Nov 29: Portions from the Aldi three-flavor salami assortment packed into six charcuterie lunches; exact slices/package remainder not counted.",
-    "priority": "Partly used / remaining verify"
+    "notes": "For Ami's charcuterie lunches; previous salami ~6 slices was separate older inventory. | Nov 29: Portions from the Aldi three-flavor salami assortment packed into six charcuterie lunches; exact slices/package remainder not counted. | Dec 27 Publix receipt: $9.99.",
+    "priority": "Normal"
   },
   {
     "item": "Smoked Gouda round",
@@ -3504,9 +3504,9 @@
   },
   {
     "item": "Brussels sprouts",
-    "amount": "2 units purchased Aldi Nov 22 (2 × $1.99 = $3.98)",
+    "amount": "2 newly purchased units/packages; weights not shown",
     "storage": "Refrigerator",
-    "notes": "Aldi receipt: 2 Brussels sprouts packages/units; amount/weight unspecified.",
+    "notes": "Aldi receipt: 2 Brussels sprouts packages/units; amount/weight unspecified. | Dec 27 Publix receipt: $3.00 each.",
     "priority": "Use soon"
   },
   {
@@ -3595,9 +3595,9 @@
   },
   {
     "item": "Bubly sparkling water variety pack",
-    "amount": "Dec 13 purchase historical; new bubbly purchased Dec 21, quantity not provided",
+    "amount": "24 new 12 fl oz cans; previous remaining stock unverified",
     "storage": "Pantry",
-    "notes": "Sparkling water replaces LaCroix need. | Sam's Club receipt Nov 29 2026, Qty 1, $10.48 | Dec 12 chef report: Need bubbly/fizzy water; Bubly or LaCroix acceptable. | Dec 13 2026 RECEIPT: Sam's $10.48. | Dec 21 reconciliation: Chef reports bubbly purchased for current shopping. Do not assume full Dec 13 pack remains.",
+    "notes": "Sparkling water replaces LaCroix need. | Sam's Club receipt Nov 29 2026, Qty 1, $10.48 | Dec 12 chef report: Need bubbly/fizzy water; Bubly or LaCroix acceptable. | Dec 13 2026 RECEIPT: Sam's $10.48. | Dec 21 reconciliation: Chef reports bubbly purchased for current shopping. Do not assume full Dec 13 pack remains. | Dec 26 Sam's Club order: $10.48.",
     "priority": "Normal"
   },
   {
@@ -3749,10 +3749,10 @@
   },
   {
     "item": "Broccoli florets",
-    "amount": "0 remaining — full 2 lb pack cooked",
+    "amount": "4 lb newly purchased (two 2 lb packages, one from each store)",
     "storage": "Refrigerator",
-    "priority": "Normal",
-    "notes": "Sam's Club receipt; broccoli cheddar soup stuffed baked potatoes | Dec 2 broccoli-cheddar stuffed potato dinner: Entire 2 lb pack chopped and simmered in soup.",
+    "priority": "Use soon",
+    "notes": "Sam's Club receipt; broccoli cheddar soup stuffed baked potatoes | Dec 2 broccoli-cheddar stuffed potato dinner: Entire 2 lb pack chopped and simmered in soup. | Dec 26 Sam's Club order: Taylor Farms broccoli florets 2 lb, $1.84/lb; Dec 27 Publix receipt: Broccoli florets 2 lb, $7.99.",
     "category": "Grocery",
     "location": "Refrigerator",
     "staple": false
@@ -3779,20 +3779,20 @@
   },
   {
     "item": "Extra-large russet potatoes",
-    "amount": "0 remaining; all 5 baked potatoes eaten by Dec 5",
+    "amount": "4.73 lb newly purchased",
     "storage": "Pantry",
     "priority": "Normal",
-    "notes": "Publix Nov 29 receipt; large baked potatoes for broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: All 5 extra-large russets baked at 425°F; potatoes reserved to serve with broccoli-cheddar soup. | Dec 5: chef explicitly confirms all five stuffed potatoes eaten.",
+    "notes": "Publix Nov 29 receipt; large baked potatoes for broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: All 5 extra-large russets baked at 425°F; potatoes reserved to serve with broccoli-cheddar soup. | Dec 5: chef explicitly confirms all five stuffed potatoes eaten. | Dec 27 Publix receipt: Extra-large russet potatoes, $8.47.",
     "category": "Groceries",
     "location": "Pantry",
     "staple": false
   },
   {
     "item": "Publix whole milk",
-    "amount": "Partial container after 3 cups used Dec 2; current freshness/quantity unverified",
+    "amount": "1 new quart whole milk; old remainder unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: 3 cups milk added to soup. | Dec 5 direct chef confirmation: Chef confirms partial whole milk; do not include on list. | Dec 21 soup audit: 3 cups used for soup; Dec 5 partial container confirmation is historical, not proof milk remains fresh Dec 21.",
+    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: 3 cups milk added to soup. | Dec 5 direct chef confirmation: Chef confirms partial whole milk; do not include on list. | Dec 21 soup audit: 3 cups used for soup; Dec 5 partial container confirmation is historical, not proof milk remains fresh Dec 21. | Dec 27 Publix receipt: $2.69.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -4249,10 +4249,10 @@
   },
   {
     "item": "Roma tomatoes",
-    "amount": "4 tomatoes, total 0.6 lb",
+    "amount": "0.78 lb new plum/Roma tomatoes; previous remainder unverified",
     "storage": "Produce",
-    "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $0.72.",
+    "priority": "Use soon",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $0.72. | Dec 27 Publix receipt: $2.72.",
     "category": "Groceries",
     "location": "Produce",
     "staple": false
@@ -4345,6 +4345,206 @@
     "notes": " | Dec 20 chef confirmation: Chef plans making homemade broth this week; carcass quantity not reconfirmed. | Dec 25 chef photo shows chicken carcass pieces in lined crockpot; chef confirms three total on hand. Do not deduct two or three until actually added. | Dec 25 chef explicitly confirms frozen carcass placed directly into slow cooker with onion, carrots, celery and water; number of carcasses used not confirmed.",
     "category": "",
     "location": "",
+    "staple": false
+  },
+  {
+    "item": "Homemade chicken stock — Dec 27",
+    "amount": "3 refrigerated jars (fill volumes unmeasured)",
+    "storage": "Refrigerator",
+    "priority": "Use first",
+    "notes": "Dec 27 chef confirms stock finished and refrigerated; photo shows three jars of stock, made from Dec 25 slow-cooker batch. Carcass, onion, carrot, celery usage already logged Dec 25; exact amounts unknown. Separate from older frozen broth bags.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Spice World fresh peeled garlic",
+    "amount": "1 new 3 lb bag",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 26 Sam's Club order: $10.47.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Publix whole peeled garlic",
+    "amount": "1 new package (weight not shown)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $3.99; separate from Sam's 3 lb bag.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Fresh whole garlic",
+    "amount": "0.28 lb new purchase",
+    "storage": "Produce",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $1.40; separate from peeled garlic.",
+    "category": "Groceries",
+    "location": "Produce",
+    "staple": false
+  },
+  {
+    "item": "Member's Mark Yukon Gold mashed potatoes",
+    "amount": "2 × 32 oz tubs (64 oz total)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 26 Sam's Club order: $7.87.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Utz Pub Mix",
+    "amount": "1 new 44 oz container",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 26 Sam's Club order: $9.48.",
+    "category": "Groceries",
+    "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Beef for stir-fry",
+    "amount": "1 new package (weight not shown)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $17.75.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Castello Danish blue cheese crumbles",
+    "amount": "2 new packages (weights not shown)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $5.89 each.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Sargento Off the Block shredded extra-sharp cheddar",
+    "amount": "3 new packages (weights not shown)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: Three $4.99 lines; distinct from older Publix-brand cheddar.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Oriental stir-fry blend (receipt: BE Orient Stir Fry)",
+    "amount": "1 new package (size not shown)",
+    "storage": "Freezer",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $9.49; likely Birds Eye frozen blend, exact brand/size unverified.",
+    "category": "Freezer",
+    "location": "Freezer",
+    "staple": false
+  },
+  {
+    "item": "Fresh Express shredded lettuce",
+    "amount": "1 new package (weight not shown)",
+    "storage": "Refrigerator",
+    "priority": "Use soon",
+    "notes": "Dec 27 Publix receipt: FE Lettuce Shreds, $3.79.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Yucatan mild guacamole squares",
+    "amount": "2 new packages (counts not shown)",
+    "storage": "Refrigerator",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $6.59 + free BOGO package.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Dave's Killer Bread bagels",
+    "amount": "2 new packages (flavor/count not fully shown)",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $6.59 + free BOGO package; previous bagels separate.",
+    "category": "Groceries",
+    "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Frito-Lay Doritos cheese variety pack",
+    "amount": "1 new 10-count package",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $7.49.",
+    "category": "Groceries",
+    "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Navel oranges",
+    "amount": "1.18 lb new purchase",
+    "storage": "Produce",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $2.35.",
+    "category": "Groceries",
+    "location": "Produce",
+    "staple": false
+  },
+  {
+    "item": "Iberia baby corn",
+    "amount": "1 new unit (size not shown)",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $2.17.",
+    "category": "Groceries",
+    "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Medjool pitted dates",
+    "amount": "1 new package (size not shown)",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $7.49.",
+    "category": "Groceries",
+    "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Red seedless grapes",
+    "amount": "1.83 lb new purchase",
+    "storage": "Refrigerator",
+    "priority": "Use soon",
+    "notes": "Dec 27 Publix receipt: $5.47.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Red bell peppers",
+    "amount": "1.00 lb newly purchased",
+    "storage": "Refrigerator",
+    "priority": "Use soon",
+    "notes": "Dec 27 Publix receipt: $4.99.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Publix reduced-sodium black beans",
+    "amount": "2 new cans (size not shown)",
+    "storage": "Pantry",
+    "priority": "Normal",
+    "notes": "Dec 27 Publix receipt: $0.99 each.",
+    "category": "Groceries",
+    "location": "Pantry",
     "staple": false
   }
 ]
