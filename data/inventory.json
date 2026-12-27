@@ -981,10 +981,10 @@
   },
   {
     "item": "Minced garlic",
-    "amount": "Used for Thanksgiving potato wedges and Nov 22 soups; jar remainder unmeasured",
+    "amount": "On hand; remaining quantity unmeasured",
     "storage": "Refrigerator door",
     "priority": "Verify",
-    "notes": "One container fully used; second jar mostly full | Used in Hobbit stew. | AUDIT Nov 29: Earlier Nov 14 use recorded, more used in soups and rosemary-garlic wedges. | Dec 2 broccoli-cheddar stuffed potato dinner: 1 tbsp jarred minced garlic used in soup.",
+    "notes": "One container fully used; second jar mostly full | Used in Hobbit stew. | AUDIT Nov 29: Earlier Nov 14 use recorded, more used in soups and rosemary-garlic wedges. | Dec 2 broccoli-cheddar stuffed potato dinner: 1 tbsp jarred minced garlic used in soup. | Dec 27 ramen: 1 teaspoon used.",
     "category": "Fridge Door",
     "location": "Top right",
     "staple": true
@@ -2771,10 +2771,10 @@
   },
   {
     "item": "Soy sauce",
-    "amount": "Full/stocked bottle",
+    "amount": "On hand; remaining quantity unmeasured",
     "storage": "Sauce cabinet",
     "priority": "Normal",
-    "notes": "Asian meals and dressings",
+    "notes": "Asian meals and dressings | Dec 27 ramen: 2 tablespoons used.",
     "category": "Pantry",
     "location": "Sauce cabinet",
     "staple": true
