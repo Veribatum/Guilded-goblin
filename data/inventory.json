@@ -1741,10 +1741,10 @@
   },
   {
     "item": "Ramen soup base paste",
-    "amount": "Almost full jar",
+    "amount": "0 — out of stock",
     "storage": "Soup/Broth shelf",
     "priority": "Normal",
-    "notes": "Ramen base",
+    "notes": "Ramen base | Dec 27: all remaining paste used in ramen; empty jar discarded. Exact quantity unknown.",
     "category": "Pantry",
     "location": "Soup cabinet",
     "staple": true
