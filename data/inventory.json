@@ -3336,10 +3336,10 @@
   },
   {
     "item": "Baby bok choy",
-    "amount": "Nov 22 purchase used in wonton soup; remaining fresh amount unverified",
+    "amount": "0 remaining from Dec 27 ramen prep",
     "storage": "Refrigerator",
     "priority": "Used / verify",
-    "notes": "Asian market receipt; for wonton soup. Do not buy again this trip. | AUDIT Nov 29: Cooked in 4 wonton soup portions. Do not plan fresh bok choy as if unopened 1.08 lb remains."
+    "notes": "Asian market receipt; for wonton soup. Do not buy again this trip. | AUDIT Nov 29: Cooked in 4 wonton soup portions. Do not plan fresh bok choy as if unopened 1.08 lb remains. | Dec 27: entire prepared portion used in ramen (photo confirmed); bok choy count unmeasured."
   },
   {
     "item": "Fresh lemongrass",
@@ -4579,10 +4579,10 @@
   },
   {
     "item": "Bamboo shoots — Dec 27",
-    "amount": "1 opened can, staged for ramen; amount remaining after cooking unconfirmed",
+    "amount": "0 remaining from Dec 27 ramen prep",
     "storage": "Opened for meal prep",
     "priority": "Use first",
-    "notes": "Chef confirmed can opened Dec 27; not yet confirmed added to soup.",
+    "notes": "Chef confirmed can opened Dec 27; not yet confirmed added to soup. | Dec 27: entire prepared portion used in ramen (photo confirmed); bok choy count unmeasured.",
     "category": "Pantry",
     "location": "Kitchen",
     "staple": false
