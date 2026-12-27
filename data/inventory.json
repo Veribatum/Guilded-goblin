@@ -161,10 +161,10 @@
   },
   {
     "item": "Buffalo chicken wraps",
-    "amount": "0 remaining",
+    "amount": "New batch completed; five planned, actual count unconfirmed",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Five smaller buffalo wraps from one entire Publix pre-shredded chicken pack, buffalo sauce, celery and tortillas, no cheese; ranch separately. Made Nov 15; refrigerated and consume/freeze within safe leftover window. Older wrap stock still unverified. | Dec 13 photo confirms FIVE finished buffalo chicken wraps in individual black meal-prep trays, with ranch cups packed separately; ~2 cups shredded Dec 13 rotisserie chicken, Frank's Buffalo Wings Sauce and butter, whole romaine leaves, large sun-dried tomato basil tortillas. | Dec 20 chef confirmation: Dec 13 five wraps all eaten.",
+    "notes": "Five smaller buffalo wraps from one entire Publix pre-shredded chicken pack, buffalo sauce, celery and tortillas, no cheese; ranch separately. Made Nov 15; refrigerated and consume/freeze within safe leftover window. Older wrap stock still unverified. | Dec 13 photo confirms FIVE finished buffalo chicken wraps in individual black meal-prep trays, with ranch cups packed separately; ~2 cups shredded Dec 13 rotisserie chicken, Frank's Buffalo Wings Sauce and butter, whole romaine leaves, large sun-dried tomato basil tortillas. | Dec 20 chef confirmation: Dec 13 five wraps all eaten. | Dec 27: Chef confirms completed wraps, refrigerated in meal prep containers.",
     "category": "Fridge",
     "location": "Middle left shelf",
     "staple": false
@@ -424,7 +424,7 @@
     "amount": "No usable remainder confirmed",
     "storage": "Refrigerator",
     "priority": "Use soon",
-    "notes": "Used for shrimp boats and wraps; good for spring roll cucumber salads | Dec 20 chef confirmation: Chef reports fridge essentially empty except one to-go salad.",
+    "notes": "Used for shrimp boats and wraps; good for spring roll cucumber salads | Dec 20 chef confirmation: Chef reports fridge essentially empty except one to-go salad. | Dec 27 meal prep completed; possible use in wraps/pinwheels, exact product and quantity not confirmed; verify before relying on prior count.",
     "category": "Fridge",
     "location": "Right crisper",
     "staple": true
@@ -3457,7 +3457,7 @@
     "item": "Ham lunchmeat",
     "amount": "1 new Publix Black Forest sliced ham 16 oz package",
     "storage": "Refrigerator",
-    "notes": "Approximately half pound used in four Cuban-style pinwheel rolls Nov 22. | AUDIT Nov 29: About half of 1 lb package used in four Cuban-style pinwheel rolls. NEW Member's Mark Black Forest ham purchased Nov 29 is separate. | Nov 29 live prep: Chef used all remaining previous-week Aldi ham in four new Cuban pinwheel rolls; distinct new Member's Mark ham pack remains sealed. | Dec 21 chef correction: All ham and Swiss used in last Cuban pinwheels; zero remaining. Must repurchase for next batch. | Dec 27 Publix receipt: $6.99; distinct from exhausted Member's Mark ham.",
+    "notes": "Approximately half pound used in four Cuban-style pinwheel rolls Nov 22. | AUDIT Nov 29: About half of 1 lb package used in four Cuban-style pinwheel rolls. NEW Member's Mark Black Forest ham purchased Nov 29 is separate. | Nov 29 live prep: Chef used all remaining previous-week Aldi ham in four new Cuban pinwheel rolls; distinct new Member's Mark ham pack remains sealed. | Dec 21 chef correction: All ham and Swiss used in last Cuban pinwheels; zero remaining. Must repurchase for next batch. | Dec 27 Publix receipt: $6.99; distinct from exhausted Member's Mark ham. | Dec 27 meal prep completed; possible use in wraps/pinwheels, exact product and quantity not confirmed; verify before relying on prior count.",
     "priority": "Normal"
   },
   {
@@ -3665,10 +3665,10 @@
   },
   {
     "item": "Prepared Cuban-style pinwheel rolls",
-    "amount": "0 remaining from previous batches; new batch planned",
+    "amount": "New batch completed; count and exact filling unconfirmed",
     "storage": "Refrigerator",
     "priority": "Historical",
-    "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending. | AUDIT Nov 29: The four rolls were made from Aldi ham, all then-available Swiss, and the last homestyle wrap tortillas; user may have eaten portions. NEW Nov 29 Swiss and wraps are separate. | Nov 29 live prep: Made Nov 29 using 4 Mission wraps, all remaining older Aldi ham, approx half 2 lb Member's Mark Baby Swiss, mustard and dill pickles. | Dec 5 direct chef confirmation: Chef plans to make new wraps later in week using remaining ham and Baby Swiss; prior Nov 29 batch not assumed still available. | Dec 21 two-week audit: Prior batches consumed; ham and Swiss confirmed exhausted by chef. No current prepared Cuban rolls counted."
+    "notes": "Assembled Nov 22: mustard, ham, all Aldi Baby Swiss, petite dill pickles; used all large regular flour wraps, including one to patch torn tortilla. Slice after chilling and use refrigerated promptly; quantity of pinwheel pieces pending. | AUDIT Nov 29: The four rolls were made from Aldi ham, all then-available Swiss, and the last homestyle wrap tortillas; user may have eaten portions. NEW Nov 29 Swiss and wraps are separate. | Nov 29 live prep: Made Nov 29 using 4 Mission wraps, all remaining older Aldi ham, approx half 2 lb Member's Mark Baby Swiss, mustard and dill pickles. | Dec 5 direct chef confirmation: Chef plans to make new wraps later in week using remaining ham and Baby Swiss; prior Nov 29 batch not assumed still available. | Dec 21 two-week audit: Prior batches consumed; ham and Swiss confirmed exhausted by chef. No current prepared Cuban rolls counted. | Dec 27: Chef confirms pinwheels completed and refrigerated; recipe variant not confirmed."
   },
   {
     "item": "Leftover roasted Thanksgiving potato wedges",
@@ -3722,7 +3722,7 @@
     "amount": "8 tortillas remain from new 12-count package",
     "storage": "Pantry / refrigerate per package",
     "priority": "Normal",
-    "notes": "Sam's Club receipt Nov 29 2026; work wraps and Cuban pinwheel | Nov 29 live prep: 4 tortillas used for four Cuban pinwheel rolls.",
+    "notes": "Sam's Club receipt Nov 29 2026; work wraps and Cuban pinwheel | Nov 29 live prep: 4 tortillas used for four Cuban pinwheel rolls. | Dec 27 meal prep completed; possible use in wraps/pinwheels, exact product and quantity not confirmed; verify before relying on prior count.",
     "category": "Grocery",
     "location": "Pantry / refrigerate per package",
     "staple": false
@@ -4202,7 +4202,7 @@
     "amount": "7 wraps remaining: 1 unopened 6-count pack plus 1 wrap in opened pack",
     "storage": "Pantry / refrigerate after opening",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $7.96 total; ideal for buffalo wraps. | Dec 13: 5 used to assemble 5 buffalo chicken lunches. | Dec 13 chef direct confirmation: Exactly one full 6-count package plus one wrap in the opened package remain after five buffalo wraps.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $7.96 total; ideal for buffalo wraps. | Dec 13: 5 used to assemble 5 buffalo chicken lunches. | Dec 13 chef direct confirmation: Exactly one full 6-count package plus one wrap in the opened package remain after five buffalo wraps. | Dec 27 meal prep completed; possible use in wraps/pinwheels, exact product and quantity not confirmed; verify before relying on prior count.",
     "category": "Groceries",
     "location": "Pantry / refrigerate after opening",
     "staple": false
@@ -4282,7 +4282,7 @@
     "amount": "Up to 2 hearts after Dec 13 wraps; current amount unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 13 2026 RECEIPT: Walmart $3.67. | Dec 13: whole leaves added to 5 wraps, amount unmeasured. | Dec 13 chef direct confirmation: One whole romaine heart used for five buffalo chicken wraps; two hearts left. | Dec 21 reconciliation: One heart used for five wraps Dec 13. Dec 20 chef says fridge nearly empty; do not assert two hearts remain now.",
+    "notes": "Dec 13 2026 RECEIPT: Walmart $3.67. | Dec 13: whole leaves added to 5 wraps, amount unmeasured. | Dec 13 chef direct confirmation: One whole romaine heart used for five buffalo chicken wraps; two hearts left. | Dec 21 reconciliation: One heart used for five wraps Dec 13. Dec 20 chef says fridge nearly empty; do not assert two hearts remain now. | Dec 27 meal prep completed; possible use in wraps/pinwheels, exact product and quantity not confirmed; verify before relying on prior count.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -4559,20 +4559,20 @@
   },
   {
     "item": "Sam's Club rotisserie chicken — Dec 27 prep",
-    "amount": "2 cups plain shredded chicken reserved for ramen; remaining shredded chicken in prep bowl, quantity unmeasured",
+    "amount": "2 cups reserved for ramen; buffalo wrap portion used; any surplus unverified",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Dec 27 chef confirms two Sam's rotisserie chickens for shredding. Planned allocation: 1.5 cups ramen, 2.5 cups five buffalo wraps; no rotisserie chicken for Tom Kha Gai. Actual usage and surplus pending. | Chef confirms 2 cups set aside; buffalo bowl quantity not measured.",
+    "notes": "Dec 27 chef confirms two Sam's rotisserie chickens for shredding. Planned allocation: 1.5 cups ramen, 2.5 cups five buffalo wraps; no rotisserie chicken for Tom Kha Gai. Actual usage and surplus pending. | Chef confirms 2 cups set aside; buffalo bowl quantity not measured. | Dec 27: Buffalo chicken wraps completed; deduct bowl of chicken used, exact volume not measured.",
     "category": "Fridge",
     "location": "Refrigerator",
     "staple": false
   },
   {
     "item": "Kinder's Buttery Buffalo Wing Sauce & Dip",
-    "amount": "23.5 oz bottle on hand; remaining quantity unmeasured",
+    "amount": "Opened bottle less sauce used for wraps; remainder unmeasured",
     "storage": "Condiments",
     "priority": "Normal",
-    "notes": "Dec 27 photo confirms bottle for buffalo wraps; sauce amount not yet confirmed.",
+    "notes": "Dec 27 photo confirms bottle for buffalo wraps; sauce amount not yet confirmed. | Dec 27: Buffalo wraps completed after sauce selection; 1/3 cup recommended, actual amount unconfirmed.",
     "category": "Condiments",
     "location": "Unverified",
     "staple": false
