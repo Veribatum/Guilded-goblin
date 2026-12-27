@@ -4546,5 +4546,25 @@
     "category": "Groceries",
     "location": "Pantry",
     "staple": false
+  },
+  {
+    "item": "Frozen boneless skinless chicken breasts",
+    "amount": "4 breasts",
+    "storage": "Freezer",
+    "priority": "Reserved",
+    "notes": "Dec 27 chef confirms four frozen breasts reserved for Tom Kha Gai for four people; not yet used.",
+    "category": "Freezer",
+    "location": "Freezer",
+    "staple": false
+  },
+  {
+    "item": "Sam's Club rotisserie chicken — Dec 27 prep",
+    "amount": "2 whole chickens worth of meat before shredding; yield unmeasured",
+    "storage": "Refrigerator",
+    "priority": "Use first",
+    "notes": "Dec 27 chef confirms two Sam's rotisserie chickens for shredding. Planned allocation: 1.5 cups ramen, 2.5 cups five buffalo wraps; no rotisserie chicken for Tom Kha Gai. Actual usage and surplus pending.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
   }
 ]
