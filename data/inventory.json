@@ -501,10 +501,10 @@
   },
   {
     "item": "Butter",
-    "amount": "6 new 4 oz Kerrygold salted butter sticks (24 oz total); previous stock unverified",
+    "amount": "Previous recorded stock less 1 tbsp used Dec 27; exact current total unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Used for soup, Elven Butter, and Traveler's Loaf batches | AUDIT Nov 29: Do not subtract guessed 1–2 tbsp because exact use was not confirmed. | Dec 2 broccoli-cheddar stuffed potato dinner: 4 tbsp butter used in soup roux; remaining not measured. | Dec 21 soup audit: Dec 2 soup roux used exactly 4 tbsp butter; no reliable starting quantity to calculate balance. | Dec 26 Sam's Club order: Kerrygold salted Irish butter, qty 1 six-pack, $2 promo; final line price obscured.",
+    "notes": "Used for soup, Elven Butter, and Traveler's Loaf batches | AUDIT Nov 29: Do not subtract guessed 1–2 tbsp because exact use was not confirmed. | Dec 2 broccoli-cheddar stuffed potato dinner: 4 tbsp butter used in soup roux; remaining not measured. | Dec 21 soup audit: Dec 2 soup roux used exactly 4 tbsp butter; no reliable starting quantity to calculate balance. | Dec 26 Sam's Club order: Kerrygold salted Irish butter, qty 1 six-pack, $2 promo; final line price obscured. | Dec 27: 1 tbsp melted for buffalo wrap prep; remaining quantity unmeasured.",
     "category": "Fridge",
     "location": "Meat/cheese drawer",
     "staple": true
@@ -4559,12 +4559,22 @@
   },
   {
     "item": "Sam's Club rotisserie chicken — Dec 27 prep",
-    "amount": "2 whole chickens worth of meat before shredding; yield unmeasured",
+    "amount": "2 cups plain shredded chicken reserved for ramen; remaining shredded chicken in prep bowl, quantity unmeasured",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Dec 27 chef confirms two Sam's rotisserie chickens for shredding. Planned allocation: 1.5 cups ramen, 2.5 cups five buffalo wraps; no rotisserie chicken for Tom Kha Gai. Actual usage and surplus pending.",
+    "notes": "Dec 27 chef confirms two Sam's rotisserie chickens for shredding. Planned allocation: 1.5 cups ramen, 2.5 cups five buffalo wraps; no rotisserie chicken for Tom Kha Gai. Actual usage and surplus pending. | Chef confirms 2 cups set aside; buffalo bowl quantity not measured.",
     "category": "Fridge",
     "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Kinder's Buttery Buffalo Wing Sauce & Dip",
+    "amount": "23.5 oz bottle on hand; remaining quantity unmeasured",
+    "storage": "Condiments",
+    "priority": "Normal",
+    "notes": "Dec 27 photo confirms bottle for buffalo wraps; sauce amount not yet confirmed.",
+    "category": "Condiments",
+    "location": "Unverified",
     "staple": false
   }
 ]
