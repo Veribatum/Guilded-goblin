@@ -4349,10 +4349,10 @@
   },
   {
     "item": "Homemade chicken stock — Dec 27",
-    "amount": "3 refrigerated quart-size jars, approximately 10 cups total (photo estimate; not measured)",
+    "amount": "Approximately 8 cups remaining (estimated starting volume minus 2 measured cups)",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Dec 27 chef confirms stock finished and refrigerated; photo shows three jars of stock, made from Dec 25 slow-cooker batch. Carcass, onion, carrot, celery usage already logged Dec 25; exact amounts unknown. Separate from older frozen broth bags. | Dec 27 follow-up photo shows graduated jar near 28 fl oz and two other jars; reserve stock across ramen, Tom Kha Gai and broccoli cheddar soup. No stock used yet.",
+    "notes": "Dec 27 chef confirms stock finished and refrigerated; photo shows three jars of stock, made from Dec 25 slow-cooker batch. Carcass, onion, carrot, celery usage already logged Dec 25; exact amounts unknown. Separate from older frozen broth bags. | Dec 27 follow-up photo shows graduated jar near 28 fl oz and two other jars; reserve stock across ramen, Tom Kha Gai and broccoli cheddar soup. Dec 27: 2 cups used in ramen; remaining stock reserved for Tom Kha Gai and broccoli cheddar.",
     "category": "Fridge",
     "location": "Refrigerator",
     "staple": false
@@ -4575,6 +4575,16 @@
     "notes": "Dec 27 photo confirms bottle for buffalo wraps; sauce amount not yet confirmed. | Dec 27: Buffalo wraps completed after sauce selection; 1/3 cup recommended, actual amount unconfirmed.",
     "category": "Condiments",
     "location": "Unverified",
+    "staple": false
+  },
+  {
+    "item": "Bamboo shoots — Dec 27",
+    "amount": "1 opened can, staged for ramen; amount remaining after cooking unconfirmed",
+    "storage": "Opened for meal prep",
+    "priority": "Use first",
+    "notes": "Chef confirmed can opened Dec 27; not yet confirmed added to soup.",
+    "category": "Pantry",
+    "location": "Kitchen",
     "staple": false
   }
 ]
