@@ -1084,7 +1084,7 @@
     "amount": "On hand; quantity verify",
     "storage": "Freezer",
     "priority": "Normal",
-    "notes": "Gyoza/dumpling nights | Chef reconfirmed Nov 22: full frozen bag on hand. Keep for another meal; do not buy duplicates. | AUDIT Nov 29: Wonton soup used *mini wontons* rather than claiming this separate full chicken potsticker bag was used; avoid conflating items. | Audit correction: no evidence this separate chicken potsticker bag was cooked on Nov 22; preserve prior confirmed count. | Dec 20 chef confirmation: Chef confirms potstickers available.",
+    "notes": "Gyoza/dumpling nights | Chef reconfirmed Nov 22: full frozen bag on hand. Keep for another meal; do not buy duplicates. | AUDIT Nov 29: Wonton soup used *mini wontons* rather than claiming this separate full chicken potsticker bag was used; avoid conflating items. | Audit correction: no evidence this separate chicken potsticker bag was cooked on Nov 22; preserve prior confirmed count. | Dec 20 chef confirmation: Chef confirms potstickers available. | Dec 27: gyoza bag used; 1/5–1/4 bag remains, see Dec 27 gyoza record; possible overlap, do not double count.",
     "category": "Freezer",
     "location": "Bottom shelf",
     "staple": true
@@ -3290,7 +3290,7 @@
     "amount": "One frozen bag visible; remaining quantity unverified",
     "storage": "Freezer",
     "priority": "Normal",
-    "notes": "Nov 22 freezer photo shows chicken/vegetable filled dumplings/potstickers; may overlap earlier Chicken potstickers and Bibigo mini wontons inventory. Don't double count."
+    "notes": "Nov 22 freezer photo shows chicken/vegetable filled dumplings/potstickers; may overlap earlier Chicken potstickers and Bibigo mini wontons inventory. Don't double count. | Dec 27: gyoza bag used; 1/5–1/4 bag remains, see Dec 27 gyoza record; possible overlap, do not double count."
   },
   {
     "item": "Member's Mark mini chicken and vegetable wontons",
@@ -4589,20 +4589,20 @@
   },
   {
     "item": "Frozen ramen noodles — Dec 27",
-    "amount": "3 individual packages cooked; remaining packages unverified",
+    "amount": "2 individual packages remaining",
     "storage": "Freezer",
     "priority": "Verify",
-    "notes": "Dec 27 ramen dinner, chef confirmed three portions cooked.",
+    "notes": "Dec 27 ramen dinner, chef confirmed three portions cooked. | Chef confirmed 2 remaining.",
     "category": "Freezer",
     "location": "Freezer",
     "staple": false
   },
   {
     "item": "Gyoza — Dec 27 dinner usage",
-    "amount": "Quantity and variety unconfirmed",
+    "amount": "Approximately 1/5–1/4 bag remaining",
     "storage": "Meal usage record",
     "priority": "Verify",
-    "notes": "Pan-fried gyoza completed Dec 27; reconcile against existing potsticker entries when variety and count known; not additional stock.",
+    "notes": "Pan-fried gyoza completed Dec 27; reconcile against existing potsticker entries when variety and count known; not additional stock. | Chef confirmed remaining fraction; variety not specified. This is the remaining stock of the bag used tonight, not an additional bag.",
     "category": "Meal usage",
     "location": "Kitchen",
     "staple": false
