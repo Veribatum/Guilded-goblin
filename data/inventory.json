@@ -4559,10 +4559,10 @@
   },
   {
     "item": "Sam's Club rotisserie chicken — Dec 27 prep",
-    "amount": "2 cups reserved for ramen; buffalo wrap portion used; any surplus unverified",
+    "amount": "Ramen and buffalo portions used; any surplus unverified",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Dec 27 chef confirms two Sam's rotisserie chickens for shredding. Planned allocation: 1.5 cups ramen, 2.5 cups five buffalo wraps; no rotisserie chicken for Tom Kha Gai. Actual usage and surplus pending. | Chef confirms 2 cups set aside; buffalo bowl quantity not measured. | Dec 27: Buffalo chicken wraps completed; deduct bowl of chicken used, exact volume not measured.",
+    "notes": "Dec 27 chef confirms two Sam's rotisserie chickens for shredding. Planned allocation: 1.5 cups ramen, 2.5 cups five buffalo wraps; no rotisserie chicken for Tom Kha Gai. Actual usage and surplus pending. | Chef confirms 2 cups set aside; buffalo bowl quantity not measured. | Dec 27: Buffalo chicken wraps completed; deduct bowl of chicken used, exact volume not measured. | Dec 27 ramen completed: 2 cups allocated to broth.",
     "category": "Fridge",
     "location": "Refrigerator",
     "staple": false
@@ -4584,6 +4584,26 @@
     "priority": "Use first",
     "notes": "Chef confirmed can opened Dec 27; not yet confirmed added to soup. | Dec 27: entire prepared portion used in ramen (photo confirmed); bok choy count unmeasured.",
     "category": "Pantry",
+    "location": "Kitchen",
+    "staple": false
+  },
+  {
+    "item": "Frozen ramen noodles — Dec 27",
+    "amount": "3 individual packages cooked; remaining packages unverified",
+    "storage": "Freezer",
+    "priority": "Verify",
+    "notes": "Dec 27 ramen dinner, chef confirmed three portions cooked.",
+    "category": "Freezer",
+    "location": "Freezer",
+    "staple": false
+  },
+  {
+    "item": "Gyoza — Dec 27 dinner usage",
+    "amount": "Quantity and variety unconfirmed",
+    "storage": "Meal usage record",
+    "priority": "Verify",
+    "notes": "Pan-fried gyoza completed Dec 27; reconcile against existing potsticker entries when variety and count known; not additional stock.",
+    "category": "Meal usage",
     "location": "Kitchen",
     "staple": false
   }
