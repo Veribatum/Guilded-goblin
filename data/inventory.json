@@ -1281,10 +1281,10 @@
   },
   {
     "item": "Long grain rice",
-    "amount": "Remaining quantity unverified; Dec 30 rice planned",
+    "amount": "0 — white rice out",
     "storage": "Snack/Dry shelf",
-    "priority": "Verify",
-    "notes": "Check before more rice bowls/deconstructed spring rolls | Dec 30: 2 cups recommended; actual quantity and rice type not yet confirmed.",
+    "priority": "Restock next shopping trip",
+    "notes": "Check before more rice bowls/deconstructed spring rolls | Dec 30: 2 cups recommended; actual quantity and rice type not yet confirmed. | Dec 30 chef confirms out of white rice; no rice used for stir-fry.",
     "category": "Pantry",
     "location": "Snack/pasta shelf",
     "staple": true
@@ -4629,10 +4629,10 @@
   },
   {
     "item": "Cooking oil — Dec 30 stir-fry usage",
-    "amount": "Amount and oil type unconfirmed",
+    "amount": "Cooking oil sufficient; pictured bottle roughly 3/4 full",
     "storage": "Meal usage record",
     "priority": "Verify",
-    "notes": "Oil visible in wok; do not deduct from a specific oil bottle without identification.",
+    "notes": "Oil visible in wok; do not deduct from a specific oil bottle without identification. | Dec 30 chef confirms oil sufficient; bottle type not visible, exact usage unknown; no restock needed.",
     "category": "Meal usage",
     "location": "Kitchen",
     "staple": false
