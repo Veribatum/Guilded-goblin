@@ -1081,10 +1081,10 @@
   },
   {
     "item": "Chicken potstickers",
-    "amount": "On hand; quantity verify",
+    "amount": "Possible overlap with Dec 30 potsticker bag; verify separate stock",
     "storage": "Freezer",
     "priority": "Normal",
-    "notes": "Gyoza/dumpling nights | Chef reconfirmed Nov 22: full frozen bag on hand. Keep for another meal; do not buy duplicates. | AUDIT Nov 29: Wonton soup used *mini wontons* rather than claiming this separate full chicken potsticker bag was used; avoid conflating items. | Audit correction: no evidence this separate chicken potsticker bag was cooked on Nov 22; preserve prior confirmed count. | Dec 20 chef confirmation: Chef confirms potstickers available. | Dec 27: gyoza bag used; 1/5–1/4 bag remains, see Dec 27 gyoza record; possible overlap, do not double count.",
+    "notes": "Gyoza/dumpling nights | Chef reconfirmed Nov 22: full frozen bag on hand. Keep for another meal; do not buy duplicates. | AUDIT Nov 29: Wonton soup used *mini wontons* rather than claiming this separate full chicken potsticker bag was used; avoid conflating items. | Audit correction: no evidence this separate chicken potsticker bag was cooked on Nov 22; preserve prior confirmed count. | Dec 20 chef confirmation: Chef confirms potstickers available. | Dec 27: gyoza bag used; 1/5–1/4 bag remains, see Dec 27 gyoza record; possible overlap, do not double count. | Dec 30: Chef reports 12 potstickers cooked and approximately 1/5 bag remaining; variety unconfirmed, do not double count.",
     "category": "Freezer",
     "location": "Bottom shelf",
     "staple": true
@@ -1281,10 +1281,10 @@
   },
   {
     "item": "Long grain rice",
-    "amount": "Reduced after 3 cups cooked for broth rice bowls",
+    "amount": "Remaining quantity unverified; Dec 30 rice planned",
     "storage": "Snack/Dry shelf",
     "priority": "Verify",
-    "notes": "Check before more rice bowls/deconstructed spring rolls",
+    "notes": "Check before more rice bowls/deconstructed spring rolls | Dec 30: 2 cups recommended; actual quantity and rice type not yet confirmed.",
     "category": "Pantry",
     "location": "Snack/pasta shelf",
     "staple": true
@@ -3287,10 +3287,10 @@
   },
   {
     "item": "Frozen chicken potstickers",
-    "amount": "One frozen bag visible; remaining quantity unverified",
+    "amount": "Possible overlap with Dec 30 potsticker bag; verify separate stock",
     "storage": "Freezer",
     "priority": "Normal",
-    "notes": "Nov 22 freezer photo shows chicken/vegetable filled dumplings/potstickers; may overlap earlier Chicken potstickers and Bibigo mini wontons inventory. Don't double count. | Dec 27: gyoza bag used; 1/5–1/4 bag remains, see Dec 27 gyoza record; possible overlap, do not double count."
+    "notes": "Nov 22 freezer photo shows chicken/vegetable filled dumplings/potstickers; may overlap earlier Chicken potstickers and Bibigo mini wontons inventory. Don't double count. | Dec 27: gyoza bag used; 1/5–1/4 bag remains, see Dec 27 gyoza record; possible overlap, do not double count. | Dec 30: Chef reports 12 potstickers cooked and approximately 1/5 bag remaining; variety unconfirmed, do not double count."
   },
   {
     "item": "Member's Mark mini chicken and vegetable wontons",
@@ -4409,10 +4409,10 @@
   },
   {
     "item": "Beef for stir-fry",
-    "amount": "1 new package (weight not shown)",
+    "amount": "0 remaining from Dec 27 package",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 27 Publix receipt: $17.75.",
+    "notes": "Dec 27 Publix receipt: $17.75. | Dec 30: Entire package used for dinner for four.",
     "category": "Fridge",
     "location": "Refrigerator",
     "staple": false
@@ -4439,10 +4439,10 @@
   },
   {
     "item": "Oriental stir-fry blend (receipt: BE Orient Stir Fry)",
-    "amount": "1 new package (size not shown)",
+    "amount": "0 remaining from Dec 27 package",
     "storage": "Freezer",
     "priority": "Normal",
-    "notes": "Dec 27 Publix receipt: $9.49; likely Birds Eye frozen blend, exact brand/size unverified.",
+    "notes": "Dec 27 Publix receipt: $9.49; likely Birds Eye frozen blend, exact brand/size unverified. | Dec 30: Entire Birds Eye bag and both sauce pouches allocated to dinner.",
     "category": "Freezer",
     "location": "Freezer",
     "staple": false
@@ -4599,10 +4599,40 @@
   },
   {
     "item": "Gyoza — Dec 27 dinner usage",
-    "amount": "Approximately 1/5–1/4 bag remaining",
+    "amount": "Historical Dec 27 observation; see Dec 30 potsticker usage",
     "storage": "Meal usage record",
     "priority": "Verify",
-    "notes": "Pan-fried gyoza completed Dec 27; reconcile against existing potsticker entries when variety and count known; not additional stock. | Chef confirmed remaining fraction; variety not specified. This is the remaining stock of the bag used tonight, not an additional bag.",
+    "notes": "Pan-fried gyoza completed Dec 27; reconcile against existing potsticker entries when variety and count known; not additional stock. | Chef confirmed remaining fraction; variety not specified. This is the remaining stock of the bag used tonight, not an additional bag. | Dec 30: Do not count separately without bag identity confirmation.",
+    "category": "Meal usage",
+    "location": "Kitchen",
+    "staple": false
+  },
+  {
+    "item": "Potstickers — Dec 30",
+    "amount": "Approximately 1/5 bag remaining (about one more batch)",
+    "storage": "Freezer",
+    "priority": "Use first",
+    "notes": "12 cooked Dec 30; variety unconfirmed; reconcile aliases, not additional stock.",
+    "category": "Freezer",
+    "location": "Freezer",
+    "staple": false
+  },
+  {
+    "item": "Asian Best sliced water chestnuts",
+    "amount": "0 remaining from this 8 oz can; other stock unverified",
+    "storage": "Pantry",
+    "priority": "Verify",
+    "notes": "Dec 30 entire can allocated to stir-fry.",
+    "category": "Pantry",
+    "location": "Pantry",
+    "staple": false
+  },
+  {
+    "item": "Cooking oil — Dec 30 stir-fry usage",
+    "amount": "Amount and oil type unconfirmed",
+    "storage": "Meal usage record",
+    "priority": "Verify",
+    "notes": "Oil visible in wok; do not deduct from a specific oil bottle without identification.",
     "category": "Meal usage",
     "location": "Kitchen",
     "staple": false
