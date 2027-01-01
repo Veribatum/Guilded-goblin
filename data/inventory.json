@@ -3121,10 +3121,10 @@
   },
   {
     "item": "Fresh onions",
-    "amount": "0.91 lb newly purchased yellow onions; previous remainder unverified",
+    "amount": "0.91 lb Dec 27 purchase less 1 medium onion; prior remainder unverified",
     "storage": "Produce",
     "priority": "Normal",
-    "notes": "Fresh sweet onions; replaces previous 'out' status. | AUDIT Nov 29: Approximately half a yellow/sweet onion cooked with Mexican pizza meat, plus onion/other aromatics in soup prep; cannot claim 1.65 lb untouched. | Dec 2 broccoli-cheddar stuffed potato dinner: 1 medium yellow onion diced and cooked into soup; quantity remaining unverified. | Onion added to Dec 25 broth; count not specified; deducted from available uncommitted stock, exact count unknown. | Dec 27 Publix receipt: $1.81.",
+    "notes": "Fresh sweet onions; replaces previous 'out' status. | AUDIT Nov 29: Approximately half a yellow/sweet onion cooked with Mexican pizza meat, plus onion/other aromatics in soup prep; cannot claim 1.65 lb untouched. | Dec 2 broccoli-cheddar stuffed potato dinner: 1 medium yellow onion diced and cooked into soup; quantity remaining unverified. | Onion added to Dec 25 broth; count not specified; deducted from available uncommitted stock, exact count unknown. | Dec 27 Publix receipt: $1.81. | Jan 1, 2027: One medium onion diced for broccoli-cheddar stuffed potatoes.",
     "category": "Produce",
     "location": "",
     "staple": true
