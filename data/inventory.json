@@ -3749,10 +3749,10 @@
   },
   {
     "item": "Broccoli florets",
-    "amount": "4 lb newly purchased (two 2 lb packages, one from each store)",
+    "amount": "2 lb remaining (one 2 lb package)",
     "storage": "Refrigerator",
     "priority": "Use soon",
-    "notes": "Sam's Club receipt; broccoli cheddar soup stuffed baked potatoes | Dec 2 broccoli-cheddar stuffed potato dinner: Entire 2 lb pack chopped and simmered in soup. | Dec 26 Sam's Club order: Taylor Farms broccoli florets 2 lb, $1.84/lb; Dec 27 Publix receipt: Broccoli florets 2 lb, $7.99.",
+    "notes": "Sam's Club receipt; broccoli cheddar soup stuffed baked potatoes | Dec 2 broccoli-cheddar stuffed potato dinner: Entire 2 lb pack chopped and simmered in soup. | Dec 26 Sam's Club order: Taylor Farms broccoli florets 2 lb, $1.84/lb; Dec 27 Publix receipt: Broccoli florets 2 lb, $7.99. | Jan 1, 2027: Chef chopped one entire 2 lb bag for broccoli-cheddar stuffed potatoes; deducted from available stock.",
     "category": "Grocery",
     "location": "Refrigerator",
     "staple": false
