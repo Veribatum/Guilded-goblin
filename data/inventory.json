@@ -501,10 +501,10 @@
   },
   {
     "item": "Butter",
-    "amount": "Previous recorded stock less 1 tbsp used Dec 27; exact current total unverified",
+    "amount": "Previous stock less 4 tbsp used Jan 1; remaining unmeasured",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Used for soup, Elven Butter, and Traveler's Loaf batches | AUDIT Nov 29: Do not subtract guessed 1–2 tbsp because exact use was not confirmed. | Dec 2 broccoli-cheddar stuffed potato dinner: 4 tbsp butter used in soup roux; remaining not measured. | Dec 21 soup audit: Dec 2 soup roux used exactly 4 tbsp butter; no reliable starting quantity to calculate balance. | Dec 26 Sam's Club order: Kerrygold salted Irish butter, qty 1 six-pack, $2 promo; final line price obscured. | Dec 27: 1 tbsp melted for buffalo wrap prep; remaining quantity unmeasured.",
+    "notes": "Used for soup, Elven Butter, and Traveler's Loaf batches | AUDIT Nov 29: Do not subtract guessed 1–2 tbsp because exact use was not confirmed. | Dec 2 broccoli-cheddar stuffed potato dinner: 4 tbsp butter used in soup roux; remaining not measured. | Dec 21 soup audit: Dec 2 soup roux used exactly 4 tbsp butter; no reliable starting quantity to calculate balance. | Dec 26 Sam's Club order: Kerrygold salted Irish butter, qty 1 six-pack, $2 promo; final line price obscured. | Dec 27: 1 tbsp melted for buffalo wrap prep; remaining quantity unmeasured. | Jan 1, 2027: 4 tbsp used in soup base.",
     "category": "Fridge",
     "location": "Meat/cheese drawer",
     "staple": true
@@ -981,10 +981,10 @@
   },
   {
     "item": "Minced garlic",
-    "amount": "On hand; remaining quantity unmeasured",
+    "amount": "Previous stock less 1 tbsp used Jan 1; remaining unmeasured",
     "storage": "Refrigerator door",
     "priority": "Verify",
-    "notes": "One container fully used; second jar mostly full | Used in Hobbit stew. | AUDIT Nov 29: Earlier Nov 14 use recorded, more used in soups and rosemary-garlic wedges. | Dec 2 broccoli-cheddar stuffed potato dinner: 1 tbsp jarred minced garlic used in soup. | Dec 27 ramen: 1 teaspoon used.",
+    "notes": "One container fully used; second jar mostly full | Used in Hobbit stew. | AUDIT Nov 29: Earlier Nov 14 use recorded, more used in soups and rosemary-garlic wedges. | Dec 2 broccoli-cheddar stuffed potato dinner: 1 tbsp jarred minced garlic used in soup. | Dec 27 ramen: 1 teaspoon used. | Jan 1, 2027: 1 tbsp used in soup base.",
     "category": "Fridge Door",
     "location": "Top right",
     "staple": true
@@ -3779,10 +3779,10 @@
   },
   {
     "item": "Extra-large russet potatoes",
-    "amount": "4.73 lb newly purchased",
+    "amount": "Dec 27 purchase less potatoes currently baking Jan 1; remaining unverified",
     "storage": "Pantry",
     "priority": "Normal",
-    "notes": "Publix Nov 29 receipt; large baked potatoes for broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: All 5 extra-large russets baked at 425°F; potatoes reserved to serve with broccoli-cheddar soup. | Dec 5: chef explicitly confirms all five stuffed potatoes eaten. | Dec 27 Publix receipt: Extra-large russet potatoes, $8.47.",
+    "notes": "Publix Nov 29 receipt; large baked potatoes for broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: All 5 extra-large russets baked at 425°F; potatoes reserved to serve with broccoli-cheddar soup. | Dec 5: chef explicitly confirms all five stuffed potatoes eaten. | Dec 27 Publix receipt: Extra-large russet potatoes, $8.47. | Jan 1, 2027: Potatoes in oven for stuffed potato dinner; count/weight not confirmed.",
     "category": "Groceries",
     "location": "Pantry",
     "staple": false
