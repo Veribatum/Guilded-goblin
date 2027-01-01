@@ -99,6 +99,14 @@
       "priority": "Purchased",
       "checked": true,
       "notes": "Purchased: 1 × 1.5 lb pack"
+    },
+    {
+      "item": "Quart-size freezer zip-top bags (Ziploc or equivalent)",
+      "quantity": "1 box",
+      "store": "Sam's Club / Walmart",
+      "priority": "Needed this week",
+      "checked": false,
+      "notes": "Jan 1, 2027: Chef is out of freezer bags. Needed for freezing homemade stock in 2-cup portions."
     }
   ],
   "doNotBuy": [
@@ -134,7 +142,8 @@
     "Dec 13: Chef plans to strip new rotisserie chicken and freeze carcass/bones/skin/scraps in labeled gallon bag for future slow-cooker stock. NOT yet confirmed frozen — do not add completed stock/carcass to inventory until chef confirms.",
     "Future stock batch: frozen carcass, onion, carrots, celery, garlic, water; slow cooker LOW 10–12 hours overnight, then strain and cool promptly before freezing in bags. Chef says onion and aromatics not on hand for this batch; schedule for another evening. Two previously frozen stock bags remain listed.",
     "Before next soup/wonton recipe, remind chef to thaw frozen stock from freezer in advance.",
-    "Dec 13 live prep: For ~2 cups shredded rotisserie chicken, Chef is using existing Frank's RedHot Buffalo Wings Sauce (¼ cup) mixed with 1 tbsp melted butter, optional ¼ tsp garlic powder. Kinder's Buttery Buffalo was ordered for shipping and NOT yet arrived; do not list as available or deduct it. Actual sauce usage pending confirmation."
+    "Dec 13 live prep: For ~2 cups shredded rotisserie chicken, Chef is using existing Frank's RedHot Buffalo Wings Sauce (¼ cup) mixed with 1 tbsp melted butter, optional ¼ tsp garlic powder. Kinder's Buttery Buffalo was ordered for shipping and NOT yet arrived; do not list as available or deduct it. Actual sauce usage pending confirmation.",
+    "Jan 1, 2027: Freeze future homemade stock in 2-cup portions; label date and remind chef at 7 AM on planned stock-use days to thaw."
   ],
   "themeDinner": {
     "id": "hunters-table",
