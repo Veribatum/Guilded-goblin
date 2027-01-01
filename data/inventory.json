@@ -4429,10 +4429,10 @@
   },
   {
     "item": "Sargento Off the Block shredded extra-sharp cheddar",
-    "amount": "Approximately 1 cup remaining (chef estimate Jan 1)",
+    "amount": "0 cups remaining (chef used final estimated cup Jan 1)",
     "storage": "Refrigerator",
-    "priority": "Normal",
-    "notes": "Dec 27 Publix receipt: Three $4.99 lines; distinct from older Publix-brand cheddar. | Jan 1: 4 cups used in broccoli-cheddar soup; approximately 1 cup remains.",
+    "priority": "Out",
+    "notes": "Dec 27 Publix receipt: Three $4.99 lines; distinct from older Publix-brand cheddar. | Jan 1: 4 cups used in broccoli-cheddar soup; approximately 1 cup remains. | Jan 1: Chef confirmed adding the final approximately 1 cup, total approximately 5 cups used.",
     "category": "Fridge",
     "location": "Refrigerator",
     "staple": false
