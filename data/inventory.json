@@ -1164,7 +1164,7 @@
     "amount": "2 frozen bags confirmed Nov 22; each bag volume unknown",
     "storage": "Freezer",
     "priority": "Normal",
-    "notes": "Chef confirms 2 bags remaining in freezer for soup prep; prior four bags were already used for Nov 14 stew.",
+    "notes": "Chef confirms 2 bags remaining in freezer for soup prep; prior four bags were already used for Nov 14 stew. | Jan 1: Chef confirms some older frozen stock available for Tom Kha Gai tomorrow; current bag count and volume not reconfirmed.",
     "category": "Freezer",
     "location": "Bottom shelf",
     "staple": true
@@ -4349,10 +4349,10 @@
   },
   {
     "item": "Homemade chicken stock — Dec 27",
-    "amount": "~6 cups visually estimated (one nearly full jar and one partly full jar; assuming quart jars)",
+    "amount": "~6 cups pending disposal; unavailable for meal planning",
     "storage": "Refrigerator",
-    "priority": "Use first",
-    "notes": "Dec 27 chef confirms stock finished and refrigerated; photo shows three jars of stock, made from Dec 25 slow-cooker batch. Carcass, onion, carrot, celery usage already logged Dec 25; exact amounts unknown. Separate from older frozen broth bags. | Dec 27 follow-up photo shows graduated jar near 28 fl oz and two other jars; reserve stock across ramen, Tom Kha Gai and broccoli cheddar soup. Dec 27: 2 cups used in ramen; remaining stock reserved for Tom Kha Gai and broccoli cheddar. | Jan 1, 2027: Chef confirmed 2 cups homemade chicken stock used in soup; deducted from prior estimate. | Jan 1 photo confirms two jars remaining; estimate approximately 6 cups. Refrigeration/freezing history after Dec 27 not verified.",
+    "priority": "Discard",
+    "notes": "Dec 27 chef confirms stock finished and refrigerated; photo shows three jars of stock, made from Dec 25 slow-cooker batch. Carcass, onion, carrot, celery usage already logged Dec 25; exact amounts unknown. Separate from older frozen broth bags. | Dec 27 follow-up photo shows graduated jar near 28 fl oz and two other jars; reserve stock across ramen, Tom Kha Gai and broccoli cheddar soup. Dec 27: 2 cups used in ramen; remaining stock reserved for Tom Kha Gai and broccoli cheddar. | Jan 1, 2027: Chef confirmed 2 cups homemade chicken stock used in soup; deducted from prior estimate. | Jan 1 photo confirms two jars remaining; estimate approximately 6 cups. Refrigeration/freezing history after Dec 27 not verified. | Jan 1: Chef confirmed continuously refrigerated, plans to discard remaining stock. Disposal not yet confirmed.",
     "category": "Fridge",
     "location": "Refrigerator",
     "staple": false
