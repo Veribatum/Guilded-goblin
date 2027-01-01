@@ -3071,10 +3071,10 @@
   },
   {
     "item": "Flour",
-    "amount": "On hand; 1/4 cup used Dec 2; remainder not measured",
+    "amount": "On hand; previous stock less 1/4 cup used Jan 1; remainder unmeasured",
     "storage": "Pantry",
     "priority": "Normal",
-    "notes": "Dec 2 broccoli-cheddar stuffed potato dinner: 1/4 cup flour used for soup roux. | Dec 5 direct chef confirmation: Chef confirms ingredients for familiar family bread still available. | Dec 21 soup audit: Dec 2 soup roux used 1/4 cup; Dec 5 chef confirmed enough flour for homemade bread.",
+    "notes": "Dec 2 broccoli-cheddar stuffed potato dinner: 1/4 cup flour used for soup roux. | Dec 5 direct chef confirmation: Chef confirms ingredients for familiar family bread still available. | Dec 21 soup audit: Dec 2 soup roux used 1/4 cup; Dec 5 chef confirmed enough flour for homemade bread. | Jan 1, 2027: 1/4 cup used in soup roux.",
     "category": "Pantry",
     "location": "Unconfirmed",
     "staple": false
@@ -3789,10 +3789,10 @@
   },
   {
     "item": "Publix whole milk",
-    "amount": "1 new quart whole milk; old remainder unverified",
+    "amount": "Previous stock less 3 cups used Jan 1; exact remaining unverified",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: 3 cups milk added to soup. | Dec 5 direct chef confirmation: Chef confirms partial whole milk; do not include on list. | Dec 21 soup audit: 3 cups used for soup; Dec 5 partial container confirmation is historical, not proof milk remains fresh Dec 21. | Dec 27 Publix receipt: $2.69.",
+    "notes": "Publix Nov 29 receipt; broccoli-cheddar soup | Dec 2 broccoli-cheddar stuffed potato dinner: 3 cups milk added to soup. | Dec 5 direct chef confirmation: Chef confirms partial whole milk; do not include on list. | Dec 21 soup audit: 3 cups used for soup; Dec 5 partial container confirmation is historical, not proof milk remains fresh Dec 21. | Dec 27 Publix receipt: $2.69. | Jan 1, 2027: 3 cups whole milk added to soup.",
     "category": "Groceries",
     "location": "Refrigerator",
     "staple": false
@@ -4352,7 +4352,7 @@
     "amount": "Approximately 8 cups remaining (estimated starting volume minus 2 measured cups)",
     "storage": "Refrigerator",
     "priority": "Use first",
-    "notes": "Dec 27 chef confirms stock finished and refrigerated; photo shows three jars of stock, made from Dec 25 slow-cooker batch. Carcass, onion, carrot, celery usage already logged Dec 25; exact amounts unknown. Separate from older frozen broth bags. | Dec 27 follow-up photo shows graduated jar near 28 fl oz and two other jars; reserve stock across ramen, Tom Kha Gai and broccoli cheddar soup. Dec 27: 2 cups used in ramen; remaining stock reserved for Tom Kha Gai and broccoli cheddar.",
+    "notes": "Dec 27 chef confirms stock finished and refrigerated; photo shows three jars of stock, made from Dec 25 slow-cooker batch. Carcass, onion, carrot, celery usage already logged Dec 25; exact amounts unknown. Separate from older frozen broth bags. | Dec 27 follow-up photo shows graduated jar near 28 fl oz and two other jars; reserve stock across ramen, Tom Kha Gai and broccoli cheddar soup. Dec 27: 2 cups used in ramen; remaining stock reserved for Tom Kha Gai and broccoli cheddar. | Jan 1, 2027: 2 cups chicken broth used in soup; source not confirmed yet, pending reconciliation.",
     "category": "Fridge",
     "location": "Refrigerator",
     "staple": false
