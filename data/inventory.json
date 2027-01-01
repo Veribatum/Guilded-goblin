@@ -821,10 +821,10 @@
   },
   {
     "item": "Worcestershire",
-    "amount": "1 tbsp used Nov 14; remaining amount unconfirmed",
+    "amount": "On hand; Jan 1 use deducted qualitatively, remaining unmeasured",
     "storage": "Refrigerator door",
     "priority": "Normal",
-    "notes": "Meat/sauces | Used in Hobbit stew. | Dec 2 broccoli-cheddar stuffed potato dinner: At least 1/2 tsp added to soup, further small addition planned.",
+    "notes": "Meat/sauces | Used in Hobbit stew. | Dec 2 broccoli-cheddar stuffed potato dinner: At least 1/2 tsp added to soup, further small addition planned. | Jan 1: Used in broccoli-cheddar soup, more than original recipe starting quantity; exact amount unmeasured.",
     "category": "Fridge Door",
     "location": "Right side",
     "staple": true
@@ -931,10 +931,10 @@
   },
   {
     "item": "Yellow mustard",
-    "amount": "Partially used; amount not measured",
+    "amount": "On hand; Jan 1 use deducted qualitatively, remaining unmeasured",
     "storage": "Refrigerator door",
     "priority": "Normal",
-    "notes": "Major staple; pretzels/popcorn/random | Nov 29: thin mustard spread for 4 Cuban pinwheel rolls. | Dec 2 broccoli-cheddar stuffed potato dinner: At least 3/4 tsp yellow mustard added to soup, further small addition planned.",
+    "notes": "Major staple; pretzels/popcorn/random | Nov 29: thin mustard spread for 4 Cuban pinwheel rolls. | Dec 2 broccoli-cheddar stuffed potato dinner: At least 3/4 tsp yellow mustard added to soup, further small addition planned. | Jan 1: Used in broccoli-cheddar soup, more than original recipe starting quantity; exact amount unmeasured.",
     "category": "Fridge Door",
     "location": "Metal shelf",
     "staple": true
@@ -2251,10 +2251,10 @@
   },
   {
     "item": "Garlic powder",
-    "amount": "On hand",
+    "amount": "On hand; Jan 1 use deducted qualitatively, remaining unmeasured",
     "storage": "Spice cabinet",
     "priority": "Normal",
-    "notes": "Seasoning infrastructure | Dec 2 broccoli-cheddar stuffed potato dinner: 1/2 tsp used in soup.",
+    "notes": "Seasoning infrastructure | Dec 2 broccoli-cheddar stuffed potato dinner: 1/2 tsp used in soup. | Jan 1: Used in broccoli-cheddar soup, more than original recipe starting quantity; exact amount unmeasured.",
     "category": "Spices",
     "location": "Spice cabinet",
     "staple": false
@@ -4429,10 +4429,10 @@
   },
   {
     "item": "Sargento Off the Block shredded extra-sharp cheddar",
-    "amount": "3 new packages (weights not shown)",
+    "amount": "Approximately 1 cup remaining (chef estimate Jan 1)",
     "storage": "Refrigerator",
     "priority": "Normal",
-    "notes": "Dec 27 Publix receipt: Three $4.99 lines; distinct from older Publix-brand cheddar.",
+    "notes": "Dec 27 Publix receipt: Three $4.99 lines; distinct from older Publix-brand cheddar. | Jan 1: 4 cups used in broccoli-cheddar soup; approximately 1 cup remains.",
     "category": "Fridge",
     "location": "Refrigerator",
     "staple": false
