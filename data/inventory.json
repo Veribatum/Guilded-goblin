@@ -1161,10 +1161,10 @@
   },
   {
     "item": "Homemade chicken broth bags",
-    "amount": "2 frozen bags confirmed Nov 22; each bag volume unknown",
+    "amount": "All remaining frozen stock allocated to Jan 2 Tom Kha Gai; none unallocated",
     "storage": "Freezer",
-    "priority": "Normal",
-    "notes": "Chef confirms 2 bags remaining in freezer for soup prep; prior four bags were already used for Nov 14 stew. | Jan 1: Chef confirms some older frozen stock available for Tom Kha Gai tomorrow; current bag count and volume not reconfirmed.",
+    "priority": "Restock",
+    "notes": "Chef confirms 2 bags remaining in freezer for soup prep; prior four bags were already used for Nov 14 stew. | Jan 1: Chef confirms some older frozen stock available for Tom Kha Gai tomorrow; current bag count and volume not reconfirmed. | Jan 2: Chef confirms thawing all remaining frozen stock for soup; volume unknown, actual addition pending.",
     "category": "Freezer",
     "location": "Bottom shelf",
     "staple": true
@@ -4339,20 +4339,20 @@
   },
   {
     "item": "Frozen chicken carcasses for broth",
-    "amount": "3 carcasses total before Dec 25 broth; frozen carcass(es) added to crockpot, exact count used unconfirmed",
+    "amount": "1 carcass",
     "storage": "Freezer",
     "priority": "",
-    "notes": " | Dec 20 chef confirmation: Chef plans making homemade broth this week; carcass quantity not reconfirmed. | Dec 25 chef photo shows chicken carcass pieces in lined crockpot; chef confirms three total on hand. Do not deduct two or three until actually added. | Dec 25 chef explicitly confirms frozen carcass placed directly into slow cooker with onion, carrots, celery and water; number of carcasses used not confirmed.",
+    "notes": " | Dec 20 chef confirmation: Chef plans making homemade broth this week; carcass quantity not reconfirmed. | Dec 25 chef photo shows chicken carcass pieces in lined crockpot; chef confirms three total on hand. Do not deduct two or three until actually added. | Dec 25 chef explicitly confirms frozen carcass placed directly into slow cooker with onion, carrots, celery and water; number of carcasses used not confirmed. | Jan 2: Chef confirms one remains.",
     "category": "",
     "location": "",
     "staple": false
   },
   {
     "item": "Homemade chicken stock — Dec 27",
-    "amount": "~6 cups pending disposal; unavailable for meal planning",
+    "amount": "0 — discarded",
     "storage": "Refrigerator",
-    "priority": "Discard",
-    "notes": "Dec 27 chef confirms stock finished and refrigerated; photo shows three jars of stock, made from Dec 25 slow-cooker batch. Carcass, onion, carrot, celery usage already logged Dec 25; exact amounts unknown. Separate from older frozen broth bags. | Dec 27 follow-up photo shows graduated jar near 28 fl oz and two other jars; reserve stock across ramen, Tom Kha Gai and broccoli cheddar soup. Dec 27: 2 cups used in ramen; remaining stock reserved for Tom Kha Gai and broccoli cheddar. | Jan 1, 2027: Chef confirmed 2 cups homemade chicken stock used in soup; deducted from prior estimate. | Jan 1 photo confirms two jars remaining; estimate approximately 6 cups. Refrigeration/freezing history after Dec 27 not verified. | Jan 1: Chef confirmed continuously refrigerated, plans to discard remaining stock. Disposal not yet confirmed.",
+    "priority": "Out",
+    "notes": "Dec 27 chef confirms stock finished and refrigerated; photo shows three jars of stock, made from Dec 25 slow-cooker batch. Carcass, onion, carrot, celery usage already logged Dec 25; exact amounts unknown. Separate from older frozen broth bags. | Dec 27 follow-up photo shows graduated jar near 28 fl oz and two other jars; reserve stock across ramen, Tom Kha Gai and broccoli cheddar soup. Dec 27: 2 cups used in ramen; remaining stock reserved for Tom Kha Gai and broccoli cheddar. | Jan 1, 2027: Chef confirmed 2 cups homemade chicken stock used in soup; deducted from prior estimate. | Jan 1 photo confirms two jars remaining; estimate approximately 6 cups. Refrigeration/freezing history after Dec 27 not verified. | Jan 1: Chef confirmed continuously refrigerated, plans to discard remaining stock. Disposal not yet confirmed. | Jan 2: Chef confirms all remaining refrigerated stock discarded.",
     "category": "Fridge",
     "location": "Refrigerator",
     "staple": false
@@ -4645,6 +4645,16 @@
     "notes": "Jan 2 chef confirms received; considering using in Tom Kha Gai and reserving equivalent chicken for HelloFresh meal. No consumption yet.",
     "category": "Fridge",
     "location": "Refrigerator",
+    "staple": false
+  },
+  {
+    "item": "Prime rib bone for beef stock",
+    "amount": "1 bone",
+    "storage": "Unconfirmed",
+    "priority": "Reserved for stock",
+    "notes": "Jan 2 chef confirms on hand for future beef stock.",
+    "category": "Stock ingredients",
+    "location": "Unconfirmed",
     "staple": false
   }
 ]
