@@ -4636,5 +4636,15 @@
     "category": "Meal usage",
     "location": "Kitchen",
     "staple": false
+  },
+  {
+    "item": "HelloFresh chopped chicken breast",
+    "amount": "10 oz",
+    "storage": "Refrigerator",
+    "priority": "Use first",
+    "notes": "Jan 2 chef confirms received; considering using in Tom Kha Gai and reserving equivalent chicken for HelloFresh meal. No consumption yet.",
+    "category": "Fridge",
+    "location": "Refrigerator",
+    "staple": false
   }
 ]
