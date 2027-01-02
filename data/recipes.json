@@ -974,5 +974,43 @@
       "Reheat per packaging or serve as desired with prepared potato side and vegetables."
     ],
     "notes": "Menu confirmed by original Riders of Rohan Night artwork; full original from-scratch Rohan Chicken recipe not supplied. Quick Christmas week adaptation is chef-approved plan, not claimed as historical original."
+  },
+  {
+    "id": "tom-kha-gai",
+    "title": "Ami's Tom Kha Gai",
+    "collection": "Thai",
+    "emoji": "🍲",
+    "description": "Thai coconut chicken soup adapted for Ami without fish sauce.",
+    "yield": "4 generous portions",
+    "time": "Approximately 30 minutes",
+    "keyIngredients": [
+      "chicken",
+      "shiitake mushrooms",
+      "coconut milk",
+      "chicken broth",
+      "lemongrass",
+      "galangal"
+    ],
+    "ingredients": [
+      "1¼ lb chicken (original recipe thighs; breast can substitute)",
+      "10–12 oz shiitake mushrooms",
+      "2 cans full-fat coconut milk",
+      "4 cups chicken stock",
+      "2 lemongrass stalks",
+      "8–10 slices galangal",
+      "4 makrut lime leaves or lime zest",
+      "12 Thai chilies (previous batch used 8 initially plus 4; heat 6–7/10)",
+      "Optional: 1 tbsp red curry paste",
+      "1 tbsp brown sugar",
+      "3–4 tbsp lime juice",
+      "1–2 tbsp soy sauce; NO fish sauce"
+    ],
+    "steps": [
+      "Simmer stock with lemongrass, galangal, lime leaves or zest, and initial chilies for 8–10 minutes.",
+      "Add coconut milk, chicken and mushrooms; gently simmer 8–12 minutes or until chicken is cooked through.",
+      "Season with brown sugar, lime juice and soy sauce; adjust chili heat to taste.",
+      "Remove lemongrass and galangal before serving or portioning."
+    ],
+    "notes": "Recovered from Nov 22–23 cooking conversation Jan 2. Ingredient quantities reflect original recipe guidance; actual batch confirmed 12 chilies, no fish sauce, four generous portions. Exact measured quantities of other ingredients used in finished batch were not independently confirmed."
   }
 ]
